@@ -1,0 +1,185 @@
+21/01/2025 18:50:59	********** INICIA APLICACION **********
+21/01/2025 18:54:34	********** INICIA APLICACION **********
+21/01/2025 18:55:56	Inicia proceso gestion de hilos
+21/01/2025 18:55:56	Monitoreo de hilos
+21/01/2025 18:55:56	Ultima interaccion actualizada
+21/01/2025 18:55:56	Cargando configuracion actual de cada hilos
+21/01/2025 18:55:56	Termina carfa de configuracion de cada hilo
+21/01/2025 18:55:56	Inicia ciclo procesamiento de cada hilo
+21/01/2025 18:55:56	Hilo Alertas
+21/01/2025 18:55:57	Hillo Tickets
+21/01/2025 18:55:57	Hilo Acumulados
+21/01/2025 18:55:57	Hilo Cierres
+21/01/2025 18:55:57	Hilo Campañas
+21/01/2025 18:55:57	Hilo Documentosm de pago
+21/01/2025 18:55:57	Hilo Posciones hoy
+21/01/2025 18:55:57	Hilo Olimpiadas
+21/01/2025 18:55:57	Hilo Egresos
+21/01/2025 18:55:57	Hilo Resurtido
+21/01/2025 18:55:57	Hilo Abasto
+21/01/2025 18:55:57	Termina ciclo procesamiento de cada hilo
+21/01/2025 18:55:57	Termina hilo gestion de hilos
+21/01/2025 18:56:42	Inicia proceso gestion de hilos
+21/01/2025 18:56:42	Monitoreo de hilos
+21/01/2025 18:56:49	Ultima interaccion actualizada
+21/01/2025 18:56:49	Cargando configuracion actual de cada hilos
+21/01/2025 18:56:50	Termina carfa de configuracion de cada hilo
+21/01/2025 18:56:50	Inicia ciclo procesamiento de cada hilo
+21/01/2025 18:56:50	Hilo Alertas
+21/01/2025 18:56:50	Hillo Tickets
+21/01/2025 18:56:50	Hilo Acumulados
+21/01/2025 18:56:50	Hilo Cierres
+21/01/2025 18:56:50	Hilo Campañas
+21/01/2025 18:56:50	Hilo Documentosm de pago
+21/01/2025 18:56:50	Hilo Posciones hoy
+21/01/2025 18:56:50	Hilo Olimpiadas
+21/01/2025 18:56:50	Hilo Egresos
+21/01/2025 18:56:50	Hilo Resurtido
+21/01/2025 18:56:50	Hilo Abasto
+21/01/2025 18:56:50	Termina ciclo procesamiento de cada hilo
+21/01/2025 18:56:50	Termina hilo gestion de hilos
+21/01/2025 18:57:44	********** INICIA APLICACION **********
+21/01/2025 18:58:00	********** INICIA APLICACION **********
+21/01/2025 18:58:26	Inicia proceso gestion de hilos
+21/01/2025 18:58:26	Monitoreo de hilos
+21/01/2025 18:58:26	Ultima interaccion actualizada
+21/01/2025 18:58:26	Cargando configuracion actual de cada hilos
+21/01/2025 18:58:26	Termina carfa de configuracion de cada hilo
+21/01/2025 18:58:26	Inicia ciclo procesamiento de cada hilo
+21/01/2025 18:58:26	Hilo Alertas
+21/01/2025 18:58:26	Hillo Tickets
+21/01/2025 18:58:26	Hilo Acumulados
+21/01/2025 18:58:26	Hilo Cierres
+21/01/2025 18:58:26	Hilo Campañas
+21/01/2025 18:58:26	Hilo Documentosm de pago
+21/01/2025 18:58:26	Hilo Posciones hoy
+21/01/2025 18:58:26	Hilo Olimpiadas
+21/01/2025 18:58:26	Hilo Egresos
+21/01/2025 18:58:26	Hilo Resurtido
+21/01/2025 18:58:26	Hilo Abasto
+21/01/2025 18:58:26	Termina ciclo procesamiento de cada hilo
+21/01/2025 18:58:27	Termina hilo gestion de hilos
+21/01/2025 18:59:18	********** INICIA APLICACION **********
+21/01/2025 18:59:46	Inicia proceso gestion de hilos
+21/01/2025 18:59:46	Monitoreo de hilos
+21/01/2025 18:59:46	Ultima interaccion actualizada
+21/01/2025 18:59:46	Cargando configuracion actual de cada hilos
+21/01/2025 18:59:47	Termina carfa de configuracion de cada hilo
+21/01/2025 18:59:47	Inicia ciclo procesamiento de cada hilo
+21/01/2025 18:59:47	Hilo Alertas
+21/01/2025 18:59:47	Hillo Tickets
+21/01/2025 18:59:47	Hilo Acumulados
+21/01/2025 18:59:47	Hilo Cierres
+21/01/2025 18:59:47	Hilo Campañas
+21/01/2025 18:59:47	Hilo Documentosm de pago
+21/01/2025 18:59:47	Hilo Posciones hoy
+21/01/2025 18:59:47	Hilo Olimpiadas
+21/01/2025 18:59:47	Hilo Egresos
+21/01/2025 18:59:47	Hilo Resurtido
+21/01/2025 18:59:47	Hilo Abasto
+21/01/2025 18:59:47	Termina ciclo procesamiento de cada hilo
+21/01/2025 18:59:47	Termina hilo gestion de hilos
+21/01/2025 19:00:57	Inicia proceso gestion de hilos
+21/01/2025 19:00:57	Monitoreo de hilos
+21/01/2025 19:00:57	Ultima interaccion actualizada
+21/01/2025 19:00:57	Cargando configuracion actual de cada hilos
+21/01/2025 19:00:58	Termina carfa de configuracion de cada hilo
+21/01/2025 19:00:58	Inicia ciclo procesamiento de cada hilo
+21/01/2025 19:00:58	Hilo Alertas
+21/01/2025 19:00:58	Hillo Tickets
+21/01/2025 19:00:58	Hilo Acumulados
+21/01/2025 19:00:58	Hilo Cierres
+21/01/2025 19:00:58	Hilo Campañas
+21/01/2025 19:00:58	Hilo Documentosm de pago
+21/01/2025 19:00:58	Hilo Posciones hoy
+21/01/2025 19:00:58	Hilo Olimpiadas
+21/01/2025 19:00:58	Hilo Egresos
+21/01/2025 19:00:58	Hilo Resurtido
+21/01/2025 19:00:58	Hilo Abasto
+21/01/2025 19:00:58	Termina ciclo procesamiento de cada hilo
+21/01/2025 19:00:58	Termina hilo gestion de hilos
+21/01/2025 19:01:15	********** INICIA APLICACION **********
+21/01/2025 19:01:41	Inicia proceso gestion de hilos
+21/01/2025 19:01:41	Monitoreo de hilos
+21/01/2025 19:01:41	Ultima interaccion actualizada
+21/01/2025 19:01:41	Cargando configuracion actual de cada hilos
+21/01/2025 19:01:42	Termina carfa de configuracion de cada hilo
+21/01/2025 19:01:42	Inicia ciclo procesamiento de cada hilo
+21/01/2025 19:01:42	Hilo Alertas
+21/01/2025 19:01:42	Hillo Tickets
+21/01/2025 19:01:42	Hilo Acumulados
+21/01/2025 19:01:42	Hilo Cierres
+21/01/2025 19:01:42	Hilo Campañas
+21/01/2025 19:01:42	Hilo Documentosm de pago
+21/01/2025 19:01:42	Hilo Posciones hoy
+21/01/2025 19:01:42	Hilo Olimpiadas
+21/01/2025 19:01:42	Hilo Egresos
+21/01/2025 19:01:42	Hilo Resurtido
+21/01/2025 19:01:42	Hilo Abasto
+21/01/2025 19:01:42	Termina ciclo procesamiento de cada hilo
+21/01/2025 19:01:42	Termina hilo gestion de hilos
+21/01/2025 19:03:18	Inicia proceso gestion de hilos
+21/01/2025 19:03:18	Monitoreo de hilos
+21/01/2025 19:03:18	Ultima interaccion actualizada
+21/01/2025 19:03:18	Cargando configuracion actual de cada hilos
+21/01/2025 19:04:29	********** INICIA APLICACION **********
+21/01/2025 19:05:05	Inicia proceso gestion de hilos
+21/01/2025 19:05:05	Monitoreo de hilos
+21/01/2025 19:05:05	Ultima interaccion actualizada
+21/01/2025 19:05:05	Cargando configuracion actual de cada hilos
+21/01/2025 19:05:06	Termina carfa de configuracion de cada hilo
+21/01/2025 19:05:06	Inicia ciclo procesamiento de cada hilo
+21/01/2025 19:05:06	Hilo Alertas
+21/01/2025 19:05:06	Hillo Tickets
+21/01/2025 19:05:06	Hilo Acumulados
+21/01/2025 19:05:06	Hilo Cierres
+21/01/2025 19:05:06	Hilo Campañas
+21/01/2025 19:05:06	Hilo Documentosm de pago
+21/01/2025 19:05:06	Hilo Posciones hoy
+21/01/2025 19:05:06	Hilo Olimpiadas
+21/01/2025 19:05:06	Hilo Egresos
+21/01/2025 19:05:06	Hilo Resurtido
+21/01/2025 19:05:06	Hilo Abasto
+21/01/2025 19:05:06	Termina ciclo procesamiento de cada hilo
+21/01/2025 19:05:06	Termina hilo gestion de hilos
+21/01/2025 19:05:30	Inicia proceso gestion de hilos
+21/01/2025 19:05:30	Monitoreo de hilos
+21/01/2025 19:05:33	Ultima interaccion actualizada
+21/01/2025 19:05:33	Cargando configuracion actual de cada hilos
+21/01/2025 19:05:33	Termina carfa de configuracion de cada hilo
+21/01/2025 19:05:33	Inicia ciclo procesamiento de cada hilo
+21/01/2025 19:05:33	Hilo Alertas
+21/01/2025 19:05:33	Hillo Tickets
+21/01/2025 19:05:33	Hilo Acumulados
+21/01/2025 19:05:33	Hilo Cierres
+21/01/2025 19:05:33	Hilo Campañas
+21/01/2025 19:05:33	Hilo Documentosm de pago
+21/01/2025 19:05:33	Hilo Posciones hoy
+21/01/2025 19:05:33	Hilo Olimpiadas
+21/01/2025 19:05:33	Hilo Egresos
+21/01/2025 19:05:33	Hilo Resurtido
+21/01/2025 19:05:33	Hilo Abasto
+21/01/2025 19:05:33	Termina ciclo procesamiento de cada hilo
+21/01/2025 19:05:33	Termina hilo gestion de hilos
+21/01/2025 19:06:56	********** INICIA APLICACION **********
+21/01/2025 19:07:22	Inicia proceso gestion de hilos
+21/01/2025 19:07:22	Monitoreo de hilos
+21/01/2025 19:07:22	Ultima interaccion actualizada
+21/01/2025 19:07:22	Cargando configuracion actual de cada hilos
+21/01/2025 19:07:22	Termina carfa de configuracion de cada hilo
+21/01/2025 19:07:22	Inicia ciclo procesamiento de cada hilo
+21/01/2025 19:07:22	Hilo Alertas
+21/01/2025 19:07:22	Hillo Tickets
+21/01/2025 19:07:22	Hilo Acumulados
+21/01/2025 19:07:22	Hilo Cierres
+21/01/2025 19:07:22	Hilo Campañas
+21/01/2025 19:07:22	Hilo Documentosm de pago
+21/01/2025 19:07:22	Hilo Posciones hoy
+21/01/2025 19:07:22	Hilo Olimpiadas
+21/01/2025 19:07:22	Hilo Egresos
+21/01/2025 19:07:22	Hilo Resurtido
+21/01/2025 19:07:22	Hilo Abasto
+21/01/2025 19:07:22	Termina ciclo procesamiento de cada hilo
+21/01/2025 19:07:22	Termina hilo gestion de hilos
+21/01/2025 19:08:04	Inicia proceso gestion de hilos
+21/01/2025 19:08:05	Monitoreo de hilos

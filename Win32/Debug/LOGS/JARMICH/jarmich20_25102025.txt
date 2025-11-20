@@ -1,0 +1,222 @@
+25/10/2025 16:08:30	********** INICIA APLICACION **********
+25/10/2025 16:08:30	A1
+25/10/2025 16:08:30	Esperando para iniciar 5 segundos
+25/10/2025 16:08:30	A2
+25/10/2025 16:08:30	A3
+25/10/2025 16:08:30	A4
+25/10/2025 16:08:30	T1
+25/10/2025 16:08:30	T2
+25/10/2025 16:08:31	A FIN
+25/10/2025 16:08:35	B1
+25/10/2025 16:08:35	B2
+25/10/2025 16:08:35	Creando hilos
+25/10/2025 16:08:35	Inicializando la configuracion
+25/10/2025 16:08:35	Validar el archivo de conexion TNSNAMES
+25/10/2025 16:08:35	Creando conexiones
+25/10/2025 16:08:36	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/10/2025 16:08:36	La tabla TJM_JSON_TEMP ya existe
+25/10/2025 16:08:36	Descargfar guardian
+25/10/2025 16:08:36	Tarea terminada
+25/10/2025 16:08:36	Descargando
+25/10/2025 16:08:45	Descargado
+25/10/2025 16:08:45	Guardian Iniciado
+25/10/2025 16:08:46	AutoActualizador iniciado
+25/10/2025 16:08:46	Conexiones creadas
+25/10/2025 16:08:46	Configuraciones iniciales cargadas
+25/10/2025 16:08:46	Creando Hilos
+25/10/2025 16:08:46	Hilo en cola
+25/10/2025 16:08:46	Hilo de Alertas Creado
+25/10/2025 16:08:46	Hilo en cola
+25/10/2025 16:08:46	Hilo de Alertas Creado
+25/10/2025 16:08:46	Hilo en cola
+25/10/2025 16:08:46	Hilo de Tickets Creado
+25/10/2025 16:08:46	Hilo en cola
+25/10/2025 16:08:46	Hilo de Acumulados Creado
+25/10/2025 16:08:46	Hilo en cola
+25/10/2025 16:08:46	Hilo de Sincronizacion Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Sincronizacion Acum CreadoCreado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo en cola
+25/10/2025 16:08:47	Hilo de Acumulados Creado
+25/10/2025 16:08:47	Hilo de Resurtido Creado
+25/10/2025 16:08:48	Hilo en cola
+25/10/2025 16:08:48	Hilo de Acumulados Creado
+25/10/2025 16:08:48	Hilo en cola
+25/10/2025 16:08:48	Hilo de Alertas Creado
+25/10/2025 16:08:48	Termina Timer Inicial
+25/10/2025 16:08:48	B FIN
+25/10/2025 16:08:48	Auto Actualzar
+25/10/2025 16:08:48	Esperando siguiente ejeucion de autoactualizar
+25/10/2025 16:08:48	Ocurrio un error al enviar la notificacion jarmich: Socket Error # 11001
+Host not found.
+25/10/2025 16:08:48	Ocurrio un error al enviar la notificacion jarmich: Socket Error # 11001
+Host not found.
+25/10/2025 16:09:08	Inicia proceso gestion de hilos
+25/10/2025 16:09:08	Monitoreo de hilos
+25/10/2025 16:09:08	Ultima interaccion actualizada
+25/10/2025 16:09:08	Cargando configuracion actual de cada hilos
+25/10/2025 16:09:10	Termina carga de configuracion de cada hilo
+25/10/2025 16:09:10	Inicia ciclo procesamiento de cada hilo
+25/10/2025 16:09:10	Hilo Alertas
+25/10/2025 16:09:10	Hilo Eventos
+25/10/2025 16:09:10	Hillo Tickets
+25/10/2025 16:09:10	Hilo Acumulados
+25/10/2025 16:09:10	Hilo Cierres
+25/10/2025 16:09:10	Hilo Campañas
+25/10/2025 16:09:11	Hilo Documentosm de pago
+25/10/2025 16:09:11	Hilo Posciones hoy
+25/10/2025 16:09:11	Hilo Olimpiadas
+25/10/2025 16:09:11	Hilo Egresos
+25/10/2025 16:09:11	Hilo Resurtido
+25/10/2025 16:09:11	Hilo Abasto
+25/10/2025 16:09:11	Hilo Agente
+25/10/2025 16:09:11	Termina ciclo procesamiento de cada hilo
+25/10/2025 16:09:11	Termina hilo gestion de hilos
+25/10/2025 16:09:37	Ocurrio un error al enviar la notificacion jarmich: Socket Error # 11001
+Host not found.
+25/10/2025 16:09:37	Ocurrio un error al enviar la notificacion jarmich: Socket Error # 11001
+Host not found.
+25/10/2025 16:10:02	Terminando hilo TSincroAbasto
+25/10/2025 16:10:11	Inicinado actualizacion de conteo
+25/10/2025 16:10:11	Obteniendo informacion de conteo de: 2025-10-25
+25/10/2025 16:10:32	INICIA SINCRONIZACION DE CONTEO
+25/10/2025 16:10:33	ERROR: ERROR sin datos de sitio
+25/10/2025 16:10:33	TERMINAL SINCRONIZACION DE CONTEO
+25/10/2025 16:11:14	Inicia proceso gestion de hilos
+25/10/2025 16:11:14	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/10/2025 16:17:00	********** INICIA APLICACION **********
+25/10/2025 16:17:00	A1
+25/10/2025 16:17:00	Esperando para iniciar 5 segundos
+25/10/2025 16:17:00	A2
+25/10/2025 16:17:00	A3
+25/10/2025 16:17:00	A4
+25/10/2025 16:17:00	T1
+25/10/2025 16:17:00	T2
+25/10/2025 16:17:00	A FIN
+25/10/2025 16:17:05	B1
+25/10/2025 16:17:05	B2
+25/10/2025 16:17:05	Creando hilos
+25/10/2025 16:17:05	Inicializando la configuracion
+25/10/2025 16:17:05	Validar el archivo de conexion TNSNAMES
+25/10/2025 16:17:05	Creando conexiones
+25/10/2025 16:17:05	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/10/2025 16:17:05	La tabla TJM_JSON_TEMP ya existe
+25/10/2025 16:17:05	Descargfar guardian
+25/10/2025 16:17:05	Tarea terminada
+25/10/2025 16:17:05	Descargando
+25/10/2025 16:17:07	Descargado
+25/10/2025 16:17:07	Guardian Iniciado
+25/10/2025 16:17:07	AutoActualizador iniciado
+25/10/2025 16:17:07	Conexiones creadas
+25/10/2025 16:17:07	Configuraciones iniciales cargadas
+25/10/2025 16:17:07	Creando Hilos
+25/10/2025 16:17:07	Hilo en cola
+25/10/2025 16:17:07	Hilo de Alertas Creado
+25/10/2025 16:17:07	Hilo en cola
+25/10/2025 16:17:07	Hilo de Alertas Creado
+25/10/2025 16:17:07	Hilo en cola
+25/10/2025 16:17:07	Hilo de Tickets Creado
+25/10/2025 16:17:07	Hilo en cola
+25/10/2025 16:17:07	Hilo de Acumulados Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Sincronizacion Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Sincronizacion Acum CreadoCreado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Acumulados Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Acumulados Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Acumulados Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Acumulados Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Acumulados Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Acumulados Creado
+25/10/2025 16:17:08	Hilo en cola
+25/10/2025 16:17:08	Hilo de Acumulados Creado
+25/10/2025 16:17:09	Hilo en cola
+25/10/2025 16:17:09	Hilo de Acumulados Creado
+25/10/2025 16:17:09	Hilo de Resurtido Creado
+25/10/2025 16:17:09	Hilo en cola
+25/10/2025 16:17:09	Hilo de Acumulados Creado
+25/10/2025 16:17:09	Hilo en cola
+25/10/2025 16:17:09	Hilo de Alertas Creado
+25/10/2025 16:17:09	Termina Timer Inicial
+25/10/2025 16:17:09	B FIN
+25/10/2025 16:17:09	Auto Actualzar
+25/10/2025 16:17:09	Esperando siguiente ejeucion de autoactualizar
+25/10/2025 16:17:29	Inicia proceso gestion de hilos
+25/10/2025 16:17:29	Monitoreo de hilos
+25/10/2025 16:17:29	Ultima interaccion actualizada
+25/10/2025 16:17:29	Cargando configuracion actual de cada hilos
+25/10/2025 16:17:32	Termina carga de configuracion de cada hilo
+25/10/2025 16:17:32	Inicia ciclo procesamiento de cada hilo
+25/10/2025 16:17:32	Hilo Alertas
+25/10/2025 16:17:32	Hilo Eventos
+25/10/2025 16:17:32	Hillo Tickets
+25/10/2025 16:17:32	Hilo Acumulados
+25/10/2025 16:17:32	Hilo Cierres
+25/10/2025 16:17:32	Hilo Campañas
+25/10/2025 16:17:32	Hilo Documentosm de pago
+25/10/2025 16:17:32	Hilo Posciones hoy
+25/10/2025 16:17:32	Hilo Olimpiadas
+25/10/2025 16:17:32	Hilo Egresos
+25/10/2025 16:17:32	Hilo Resurtido
+25/10/2025 16:17:32	Hilo Abasto
+25/10/2025 16:17:32	Hilo Agente
+25/10/2025 16:17:32	Termina ciclo procesamiento de cada hilo
+25/10/2025 16:17:32	Termina hilo gestion de hilos
+25/10/2025 16:17:33	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/10/2025 16:20:32	Inicia proceso gestion de hilos
+25/10/2025 16:20:32	Monitoreo de hilos
+25/10/2025 16:20:32	Ultima interaccion actualizada
+25/10/2025 16:20:32	Cargando configuracion actual de cada hilos
+25/10/2025 16:20:33	Termina carga de configuracion de cada hilo
+25/10/2025 16:20:33	Inicia ciclo procesamiento de cada hilo
+25/10/2025 16:20:33	Hilo Alertas
+25/10/2025 16:20:33	Hilo Eventos
+25/10/2025 16:20:33	Hillo Tickets
+25/10/2025 16:20:33	Hilo Acumulados
+25/10/2025 16:20:33	Hilo Cierres
+25/10/2025 16:20:33	Hilo Campañas
+25/10/2025 16:20:33	Hilo Documentosm de pago
+25/10/2025 16:20:33	Hilo Posciones hoy
+25/10/2025 16:20:33	Hilo Olimpiadas
+25/10/2025 16:20:33	Hilo Egresos
+25/10/2025 16:20:33	Hilo Resurtido
+25/10/2025 16:20:33	Hilo Abasto
+25/10/2025 16:20:33	Hilo Agente
+25/10/2025 16:20:33	Termina ciclo procesamiento de cada hilo
+25/10/2025 16:20:33	Termina hilo gestion de hilos
+25/10/2025 16:20:36	Inicinado actualizacion de conteo
+25/10/2025 16:20:36	Obteniendo informacion de conteo de: 2025-10-25
+25/10/2025 16:20:36	No se pudo conectar a SISTEMA: Error al conectar con la base SISTEMA: I/O error during "CreateFile (open)" operation for file "SISTEMA"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+25/10/2025 16:20:36	INICIA SINCRONIZACION DE CONTEO
+25/10/2025 16:20:37	ERROR: ERROR sin datos de sitio
+25/10/2025 16:20:37	TERMINAL SINCRONIZACION DE CONTEO
+25/10/2025 16:20:37	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/10/2025 16:20:37	Terminando hilo TTResurtido
+25/10/2025 16:20:37	Terminando hilo TSincroAbasto

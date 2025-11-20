@@ -1,0 +1,1900 @@
+06/10/2025 17:00:21	********** INICIA APLICACION **********
+06/10/2025 17:00:21	A1
+06/10/2025 17:00:21	Esperando para iniciar 5 segundos
+06/10/2025 17:00:21	A2
+06/10/2025 17:00:21	A3
+06/10/2025 17:00:22	A4
+06/10/2025 17:00:22	T1
+06/10/2025 17:00:22	T2
+06/10/2025 17:00:22	A FIN
+06/10/2025 17:00:26	B1
+06/10/2025 17:00:26	B2
+06/10/2025 17:00:26	Creando hilos
+06/10/2025 17:00:26	Inicializando la configuracion
+06/10/2025 17:00:26	Validar el archivo de conexion TNSNAMES
+06/10/2025 17:00:26	Creando conexiones
+06/10/2025 17:00:27	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+06/10/2025 17:00:27	La tabla TJM_JSON_TEMP ya existe
+06/10/2025 17:00:27	Descargfar guardian
+06/10/2025 17:00:27	Tarea terminada
+06/10/2025 17:00:27	Descargando
+06/10/2025 17:00:29	Descargado
+06/10/2025 17:00:29	Guardian Iniciado
+06/10/2025 17:00:29	AutoActualizador iniciado
+06/10/2025 17:00:29	Conexiones creadas
+06/10/2025 17:00:29	Configuraciones iniciales cargadas
+06/10/2025 17:00:29	Creando Hilos
+06/10/2025 17:00:29	Hilo en cola
+06/10/2025 17:00:29	Hilo de Alertas Creado
+06/10/2025 17:00:29	Hilo en cola
+06/10/2025 17:00:29	Hilo de Alertas Creado
+06/10/2025 17:00:29	Hilo en cola
+06/10/2025 17:00:29	Hilo de Tickets Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Sincronizacion Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Sincronizacion Acum CreadoCreado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:30	Hilo en cola
+06/10/2025 17:00:30	Hilo de Acumulados Creado
+06/10/2025 17:00:31	Hilo de Resurtido Creado
+06/10/2025 17:00:31	Hilo en cola
+06/10/2025 17:00:31	Hilo de Acumulados Creado
+06/10/2025 17:00:31	Hilo en cola
+06/10/2025 17:00:31	Hilo de Alertas Creado
+06/10/2025 17:00:31	Termina Timer Inicial
+06/10/2025 17:00:31	B FIN
+06/10/2025 17:00:31	Auto Actualzar
+06/10/2025 17:00:31	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 17:00:51	Inicia proceso gestion de hilos
+06/10/2025 17:00:51	Monitoreo de hilos
+06/10/2025 17:00:51	Ultima interaccion actualizada
+06/10/2025 17:00:51	Cargando configuracion actual de cada hilos
+06/10/2025 17:00:53	Termina carga de configuracion de cada hilo
+06/10/2025 17:00:53	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:00:53	Hilo Olimpiadas
+06/10/2025 17:00:53	Hilo Agente
+06/10/2025 17:00:53	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:00:53	Termina hilo gestion de hilos
+06/10/2025 17:01:13	Inicia proceso gestion de hilos
+06/10/2025 17:01:13	Monitoreo de hilos
+06/10/2025 17:01:13	Ultima interaccion actualizada
+06/10/2025 17:01:13	Cargando configuracion actual de cada hilos
+06/10/2025 17:01:14	Termina carga de configuracion de cada hilo
+06/10/2025 17:01:14	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:01:14	Hilo Olimpiadas
+06/10/2025 17:01:14	Hilo Agente
+06/10/2025 17:01:14	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:01:14	Termina hilo gestion de hilos
+06/10/2025 17:01:29	Inicinado actualizacion de conteo
+06/10/2025 17:01:29	Obteniendo informacion de conteo de: 2025-10-03
+06/10/2025 17:01:50	Obteniendo informacion de conteo de: 2025-10-04
+06/10/2025 17:03:19	********** INICIA APLICACION **********
+06/10/2025 17:03:19	A1
+06/10/2025 17:03:19	Esperando para iniciar 5 segundos
+06/10/2025 17:03:19	A2
+06/10/2025 17:03:19	A3
+06/10/2025 17:03:19	A4
+06/10/2025 17:03:19	T1
+06/10/2025 17:03:19	T2
+06/10/2025 17:03:19	A FIN
+06/10/2025 17:03:23	B1
+06/10/2025 17:03:23	B2
+06/10/2025 17:03:23	Creando hilos
+06/10/2025 17:03:23	Inicializando la configuracion
+06/10/2025 17:03:23	Validar el archivo de conexion TNSNAMES
+06/10/2025 17:03:23	Creando conexiones
+06/10/2025 17:03:24	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+06/10/2025 17:03:24	La tabla TJM_JSON_TEMP ya existe
+06/10/2025 17:03:24	Descargfar guardian
+06/10/2025 17:03:24	Tarea terminada
+06/10/2025 17:03:24	Descargando
+06/10/2025 17:03:25	Descargado
+06/10/2025 17:03:25	Guardian Iniciado
+06/10/2025 17:03:26	AutoActualizador iniciado
+06/10/2025 17:03:26	Conexiones creadas
+06/10/2025 17:03:26	Configuraciones iniciales cargadas
+06/10/2025 17:03:26	Creando Hilos
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Alertas Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Alertas Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Tickets Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Sincronizacion Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Sincronizacion Acum CreadoCreado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:26	Hilo en cola
+06/10/2025 17:03:26	Hilo de Acumulados Creado
+06/10/2025 17:03:27	Hilo en cola
+06/10/2025 17:03:27	Hilo de Acumulados Creado
+06/10/2025 17:03:27	Hilo de Resurtido Creado
+06/10/2025 17:03:27	Hilo en cola
+06/10/2025 17:03:27	Hilo de Acumulados Creado
+06/10/2025 17:03:27	Hilo en cola
+06/10/2025 17:03:27	Hilo de Alertas Creado
+06/10/2025 17:03:27	Termina Timer Inicial
+06/10/2025 17:03:27	B FIN
+06/10/2025 17:03:27	Auto Actualzar
+06/10/2025 17:03:27	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 17:03:47	Inicia proceso gestion de hilos
+06/10/2025 17:03:47	Monitoreo de hilos
+06/10/2025 17:03:47	Ultima interaccion actualizada
+06/10/2025 17:03:47	Cargando configuracion actual de cada hilos
+06/10/2025 17:03:52	Termina carga de configuracion de cada hilo
+06/10/2025 17:03:52	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:03:52	Hilo Olimpiadas
+06/10/2025 17:03:52	Hilo Agente
+06/10/2025 17:03:52	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:03:52	Termina hilo gestion de hilos
+06/10/2025 17:08:57	Inicia proceso gestion de hilos
+06/10/2025 17:08:57	Monitoreo de hilos
+06/10/2025 17:09:17	Ultima interaccion actualizada
+06/10/2025 17:09:17	Cargando configuracion actual de cada hilos
+06/10/2025 17:09:18	Termina carga de configuracion de cada hilo
+06/10/2025 17:09:18	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:09:18	Hilo Olimpiadas
+06/10/2025 17:09:18	Hilo Agente
+06/10/2025 17:09:18	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:09:18	Termina hilo gestion de hilos
+06/10/2025 17:09:18	Inicinado actualizacion de conteo
+06/10/2025 17:09:18	Obteniendo informacion de conteo de: 2025-10-03
+06/10/2025 17:09:39	Obteniendo informacion de conteo de: 2025-10-04
+06/10/2025 17:10:00	Obteniendo informacion de conteo de: 2025-10-05
+06/10/2025 17:10:22	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 17:10:43	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 17:10:43	ERROR: ERROR sin datos de sitio
+06/10/2025 17:10:43	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 17:10:43	Validacion de version
+06/10/2025 17:10:43	No hay versiones nuevas
+06/10/2025 17:10:43	Inicia proceso gestion de hilos
+06/10/2025 17:10:43	Monitoreo de hilos
+06/10/2025 17:10:43	Ultima interaccion actualizada
+06/10/2025 17:10:43	Cargando configuracion actual de cada hilos
+06/10/2025 17:10:44	Termina carga de configuracion de cada hilo
+06/10/2025 17:10:44	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:10:44	Hilo Olimpiadas
+06/10/2025 17:10:44	Hilo Agente
+06/10/2025 17:10:44	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:10:44	Termina hilo gestion de hilos
+06/10/2025 17:11:04	Inicia proceso gestion de hilos
+06/10/2025 17:11:04	Monitoreo de hilos
+06/10/2025 17:11:05	Ultima interaccion actualizada
+06/10/2025 17:11:05	Cargando configuracion actual de cada hilos
+06/10/2025 17:11:05	Termina carga de configuracion de cada hilo
+06/10/2025 17:11:05	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:11:05	Hilo Olimpiadas
+06/10/2025 17:11:05	Hilo Agente
+06/10/2025 17:11:05	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:11:06	Termina hilo gestion de hilos
+06/10/2025 17:11:26	Inicia proceso gestion de hilos
+06/10/2025 17:11:26	Monitoreo de hilos
+06/10/2025 17:11:26	Ultima interaccion actualizada
+06/10/2025 17:11:26	Cargando configuracion actual de cada hilos
+06/10/2025 17:11:27	Termina carga de configuracion de cada hilo
+06/10/2025 17:11:27	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:11:27	Hilo Olimpiadas
+06/10/2025 17:11:27	Hilo Agente
+06/10/2025 17:11:27	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:11:27	Termina hilo gestion de hilos
+06/10/2025 17:11:47	Inicia proceso gestion de hilos
+06/10/2025 17:11:47	Monitoreo de hilos
+06/10/2025 17:11:47	Ultima interaccion actualizada
+06/10/2025 17:11:47	Cargando configuracion actual de cada hilos
+06/10/2025 17:11:48	Termina carga de configuracion de cada hilo
+06/10/2025 17:11:48	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:11:48	Hilo Olimpiadas
+06/10/2025 17:11:48	Hilo Agente
+06/10/2025 17:11:48	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:11:48	Termina hilo gestion de hilos
+06/10/2025 17:24:39	********** INICIA APLICACION **********
+06/10/2025 17:24:39	A1
+06/10/2025 17:24:39	Esperando para iniciar 5 segundos
+06/10/2025 17:24:39	A2
+06/10/2025 17:24:39	A3
+06/10/2025 17:24:39	A4
+06/10/2025 17:24:39	T1
+06/10/2025 17:24:39	T2
+06/10/2025 17:24:39	A FIN
+06/10/2025 17:24:44	B1
+06/10/2025 17:24:44	B2
+06/10/2025 17:24:44	Creando hilos
+06/10/2025 17:24:44	Inicializando la configuracion
+06/10/2025 17:24:44	Validar el archivo de conexion TNSNAMES
+06/10/2025 17:24:44	Creando conexiones
+06/10/2025 17:24:45	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+06/10/2025 17:24:45	La tabla TJM_JSON_TEMP ya existe
+06/10/2025 17:24:45	Descargfar guardian
+06/10/2025 17:24:45	Tarea terminada
+06/10/2025 17:24:45	Descargando
+06/10/2025 17:24:46	Descargado
+06/10/2025 17:24:46	Guardian Iniciado
+06/10/2025 17:24:46	AutoActualizador iniciado
+06/10/2025 17:24:46	Conexiones creadas
+06/10/2025 17:24:47	Configuraciones iniciales cargadas
+06/10/2025 17:24:47	Creando Hilos
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Alertas Creado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Alertas Creado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Tickets Creado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Acumulados Creado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Sincronizacion Creado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Sincronizacion Acum CreadoCreado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Acumulados Creado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Acumulados Creado
+06/10/2025 17:24:47	Hilo en cola
+06/10/2025 17:24:47	Hilo de Acumulados Creado
+06/10/2025 17:24:48	Hilo en cola
+06/10/2025 17:24:48	Hilo de Acumulados Creado
+06/10/2025 17:24:48	Hilo en cola
+06/10/2025 17:24:48	Hilo de Acumulados Creado
+06/10/2025 17:24:48	Hilo en cola
+06/10/2025 17:24:48	Hilo de Acumulados Creado
+06/10/2025 17:24:48	Hilo en cola
+06/10/2025 17:24:48	Hilo de Acumulados Creado
+06/10/2025 17:24:48	Hilo en cola
+06/10/2025 17:24:48	Hilo de Acumulados Creado
+06/10/2025 17:24:48	Hilo de Resurtido Creado
+06/10/2025 17:24:48	Hilo en cola
+06/10/2025 17:24:48	Hilo de Acumulados Creado
+06/10/2025 17:24:48	Hilo en cola
+06/10/2025 17:24:48	Hilo de Alertas Creado
+06/10/2025 17:24:48	Termina Timer Inicial
+06/10/2025 17:24:48	B FIN
+06/10/2025 17:24:48	Auto Actualzar
+06/10/2025 17:24:48	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 17:25:08	Inicia proceso gestion de hilos
+06/10/2025 17:25:08	Monitoreo de hilos
+06/10/2025 17:25:08	Ultima interaccion actualizada
+06/10/2025 17:25:08	Cargando configuracion actual de cada hilos
+06/10/2025 17:25:10	Termina carga de configuracion de cada hilo
+06/10/2025 17:25:10	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:25:10	Hilo Olimpiadas
+06/10/2025 17:25:11	Hilo Agente
+06/10/2025 17:25:11	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:25:11	Termina hilo gestion de hilos
+06/10/2025 17:27:23	Inicia proceso gestion de hilos
+06/10/2025 17:27:23	Monitoreo de hilos
+06/10/2025 17:27:31	Ultima interaccion actualizada
+06/10/2025 17:27:31	Cargando configuracion actual de cada hilos
+06/10/2025 17:27:32	Termina carga de configuracion de cada hilo
+06/10/2025 17:27:32	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:27:32	Hilo Olimpiadas
+06/10/2025 17:27:32	Hilo Agente
+06/10/2025 17:27:32	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:27:32	Termina hilo gestion de hilos
+06/10/2025 17:27:32	Inicinado actualizacion de conteo
+06/10/2025 17:27:32	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 17:27:53	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 17:27:54	ERROR: ERROR sin datos de sitio
+06/10/2025 17:27:54	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 17:27:54	Inicia proceso gestion de hilos
+06/10/2025 17:27:54	Monitoreo de hilos
+06/10/2025 17:27:54	Ultima interaccion actualizada
+06/10/2025 17:27:54	Cargando configuracion actual de cada hilos
+06/10/2025 17:27:54	Termina carga de configuracion de cada hilo
+06/10/2025 17:27:54	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:27:54	Hilo Olimpiadas
+06/10/2025 17:27:54	Hilo Agente
+06/10/2025 17:27:54	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:27:54	Termina hilo gestion de hilos
+06/10/2025 17:28:14	Inicia proceso gestion de hilos
+06/10/2025 17:28:14	Monitoreo de hilos
+06/10/2025 17:28:14	Ultima interaccion actualizada
+06/10/2025 17:28:14	Cargando configuracion actual de cada hilos
+06/10/2025 17:28:15	Termina carga de configuracion de cada hilo
+06/10/2025 17:28:15	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:28:15	Hilo Olimpiadas
+06/10/2025 17:28:15	Hilo Agente
+06/10/2025 17:28:15	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:28:15	Termina hilo gestion de hilos
+06/10/2025 17:28:35	Inicia proceso gestion de hilos
+06/10/2025 17:28:35	Monitoreo de hilos
+06/10/2025 17:28:35	Ultima interaccion actualizada
+06/10/2025 17:28:35	Cargando configuracion actual de cada hilos
+06/10/2025 17:28:36	Termina carga de configuracion de cada hilo
+06/10/2025 17:28:36	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:28:36	Hilo Olimpiadas
+06/10/2025 17:28:36	Hilo Agente
+06/10/2025 17:28:36	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:28:36	Termina hilo gestion de hilos
+06/10/2025 17:28:56	Inicia proceso gestion de hilos
+06/10/2025 17:28:56	Monitoreo de hilos
+06/10/2025 17:28:56	Ultima interaccion actualizada
+06/10/2025 17:28:56	Cargando configuracion actual de cada hilos
+06/10/2025 17:28:57	Termina carga de configuracion de cada hilo
+06/10/2025 17:28:57	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:28:57	Hilo Olimpiadas
+06/10/2025 17:28:57	Hilo Agente
+06/10/2025 17:28:57	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:28:57	Termina hilo gestion de hilos
+06/10/2025 17:29:17	Inicia proceso gestion de hilos
+06/10/2025 17:29:17	Monitoreo de hilos
+06/10/2025 17:29:17	Ultima interaccion actualizada
+06/10/2025 17:29:17	Cargando configuracion actual de cada hilos
+06/10/2025 17:29:17	Termina carga de configuracion de cada hilo
+06/10/2025 17:29:17	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:29:17	Hilo Olimpiadas
+06/10/2025 17:29:17	Hilo Agente
+06/10/2025 17:29:17	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:29:17	Termina hilo gestion de hilos
+06/10/2025 17:29:37	Inicia proceso gestion de hilos
+06/10/2025 17:29:37	Monitoreo de hilos
+06/10/2025 17:29:37	Ultima interaccion actualizada
+06/10/2025 17:29:37	Cargando configuracion actual de cada hilos
+06/10/2025 17:29:38	Termina carga de configuracion de cada hilo
+06/10/2025 17:29:38	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:29:38	Hilo Olimpiadas
+06/10/2025 17:29:38	Hilo Agente
+06/10/2025 17:29:38	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:29:38	Termina hilo gestion de hilos
+06/10/2025 17:29:46	Validacion de version
+06/10/2025 17:29:46	No hay versiones nuevas
+06/10/2025 17:29:58	Inicia proceso gestion de hilos
+06/10/2025 17:29:58	Monitoreo de hilos
+06/10/2025 17:29:58	Ultima interaccion actualizada
+06/10/2025 17:29:58	Cargando configuracion actual de cada hilos
+06/10/2025 17:29:59	Termina carga de configuracion de cada hilo
+06/10/2025 17:29:59	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:29:59	Hilo Olimpiadas
+06/10/2025 17:29:59	Hilo Agente
+06/10/2025 17:29:59	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:29:59	Termina hilo gestion de hilos
+06/10/2025 17:30:19	Inicia proceso gestion de hilos
+06/10/2025 17:30:19	Monitoreo de hilos
+06/10/2025 17:30:19	Ultima interaccion actualizada
+06/10/2025 17:30:19	Cargando configuracion actual de cada hilos
+06/10/2025 17:30:20	Termina carga de configuracion de cada hilo
+06/10/2025 17:30:20	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:30:20	Hilo Olimpiadas
+06/10/2025 17:30:20	Hilo Agente
+06/10/2025 17:30:20	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:30:20	Termina hilo gestion de hilos
+06/10/2025 17:30:40	Inicia proceso gestion de hilos
+06/10/2025 17:30:40	Monitoreo de hilos
+06/10/2025 17:30:40	Ultima interaccion actualizada
+06/10/2025 17:30:40	Cargando configuracion actual de cada hilos
+06/10/2025 17:30:40	Termina carga de configuracion de cada hilo
+06/10/2025 17:30:40	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:30:40	Hilo Olimpiadas
+06/10/2025 17:30:40	Hilo Agente
+06/10/2025 17:30:40	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:30:40	Termina hilo gestion de hilos
+06/10/2025 17:30:54	Inicinado actualizacion de conteo
+06/10/2025 17:30:54	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 17:31:15	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 17:31:15	ERROR: ERROR sin datos de sitio
+06/10/2025 17:31:15	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 17:31:15	Inicia proceso gestion de hilos
+06/10/2025 17:31:15	Monitoreo de hilos
+06/10/2025 17:31:15	Ultima interaccion actualizada
+06/10/2025 17:31:15	Cargando configuracion actual de cada hilos
+06/10/2025 17:31:16	Termina carga de configuracion de cada hilo
+06/10/2025 17:31:16	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:31:16	Hilo Olimpiadas
+06/10/2025 17:31:16	Hilo Agente
+06/10/2025 17:31:16	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:31:16	Termina hilo gestion de hilos
+06/10/2025 17:31:36	Inicia proceso gestion de hilos
+06/10/2025 17:31:36	Monitoreo de hilos
+06/10/2025 17:31:36	Ultima interaccion actualizada
+06/10/2025 17:31:36	Cargando configuracion actual de cada hilos
+06/10/2025 17:31:37	Termina carga de configuracion de cada hilo
+06/10/2025 17:31:37	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:31:37	Hilo Olimpiadas
+06/10/2025 17:31:37	Hilo Agente
+06/10/2025 17:31:37	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:31:37	Termina hilo gestion de hilos
+06/10/2025 17:31:57	Inicia proceso gestion de hilos
+06/10/2025 17:31:57	Monitoreo de hilos
+06/10/2025 17:31:57	Ultima interaccion actualizada
+06/10/2025 17:31:57	Cargando configuracion actual de cada hilos
+06/10/2025 17:31:58	Termina carga de configuracion de cada hilo
+06/10/2025 17:31:58	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:31:58	Hilo Olimpiadas
+06/10/2025 17:31:58	Hilo Agente
+06/10/2025 17:31:58	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:31:58	Termina hilo gestion de hilos
+06/10/2025 17:32:18	Inicia proceso gestion de hilos
+06/10/2025 17:32:18	Monitoreo de hilos
+06/10/2025 17:32:18	Ultima interaccion actualizada
+06/10/2025 17:32:18	Cargando configuracion actual de cada hilos
+06/10/2025 17:32:18	Termina carga de configuracion de cada hilo
+06/10/2025 17:32:18	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:32:18	Hilo Olimpiadas
+06/10/2025 17:32:18	Hilo Agente
+06/10/2025 17:32:18	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:32:18	Termina hilo gestion de hilos
+06/10/2025 17:32:38	Inicia proceso gestion de hilos
+06/10/2025 17:32:38	Monitoreo de hilos
+06/10/2025 17:32:38	Ultima interaccion actualizada
+06/10/2025 17:32:38	Cargando configuracion actual de cada hilos
+06/10/2025 17:32:39	Termina carga de configuracion de cada hilo
+06/10/2025 17:32:39	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:32:39	Hilo Olimpiadas
+06/10/2025 17:32:39	Hilo Agente
+06/10/2025 17:32:39	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:32:39	Termina hilo gestion de hilos
+06/10/2025 17:32:59	Inicia proceso gestion de hilos
+06/10/2025 17:32:59	Monitoreo de hilos
+06/10/2025 17:32:59	Ultima interaccion actualizada
+06/10/2025 17:32:59	Cargando configuracion actual de cada hilos
+06/10/2025 17:33:00	Termina carga de configuracion de cada hilo
+06/10/2025 17:33:00	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:33:00	Hilo Olimpiadas
+06/10/2025 17:33:00	Hilo Agente
+06/10/2025 17:33:00	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:33:00	Termina hilo gestion de hilos
+06/10/2025 17:33:20	Inicia proceso gestion de hilos
+06/10/2025 17:33:20	Monitoreo de hilos
+06/10/2025 17:33:20	Ultima interaccion actualizada
+06/10/2025 17:33:20	Cargando configuracion actual de cada hilos
+06/10/2025 17:33:21	Termina carga de configuracion de cada hilo
+06/10/2025 17:33:21	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:33:21	Hilo Olimpiadas
+06/10/2025 17:33:21	Hilo Agente
+06/10/2025 17:33:21	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:33:21	Termina hilo gestion de hilos
+06/10/2025 17:33:41	Inicia proceso gestion de hilos
+06/10/2025 17:33:41	Monitoreo de hilos
+06/10/2025 17:33:41	Ultima interaccion actualizada
+06/10/2025 17:33:41	Cargando configuracion actual de cada hilos
+06/10/2025 17:33:41	Termina carga de configuracion de cada hilo
+06/10/2025 17:33:41	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:33:41	Hilo Olimpiadas
+06/10/2025 17:33:41	Hilo Agente
+06/10/2025 17:33:41	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:33:41	Termina hilo gestion de hilos
+06/10/2025 17:34:01	Inicia proceso gestion de hilos
+06/10/2025 17:34:01	Monitoreo de hilos
+06/10/2025 17:34:01	Ultima interaccion actualizada
+06/10/2025 17:34:01	Cargando configuracion actual de cada hilos
+06/10/2025 17:34:02	Termina carga de configuracion de cada hilo
+06/10/2025 17:34:02	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:34:02	Hilo Olimpiadas
+06/10/2025 17:34:02	Hilo Agente
+06/10/2025 17:34:02	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:34:02	Termina hilo gestion de hilos
+06/10/2025 17:34:15	Inicinado actualizacion de conteo
+06/10/2025 17:34:15	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 17:34:36	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 17:34:37	ERROR: ERROR sin datos de sitio
+06/10/2025 17:34:37	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 17:34:37	Inicia proceso gestion de hilos
+06/10/2025 17:34:37	Monitoreo de hilos
+06/10/2025 17:34:37	Ultima interaccion actualizada
+06/10/2025 17:34:37	Cargando configuracion actual de cada hilos
+06/10/2025 17:34:38	Termina carga de configuracion de cada hilo
+06/10/2025 17:34:38	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:34:38	Hilo Olimpiadas
+06/10/2025 17:34:38	Hilo Agente
+06/10/2025 17:34:38	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:34:38	Termina hilo gestion de hilos
+06/10/2025 17:34:46	Validacion de version
+06/10/2025 17:34:46	No hay versiones nuevas
+06/10/2025 17:34:58	Inicia proceso gestion de hilos
+06/10/2025 17:34:58	Monitoreo de hilos
+06/10/2025 17:34:58	Ultima interaccion actualizada
+06/10/2025 17:34:58	Cargando configuracion actual de cada hilos
+06/10/2025 17:34:58	Termina carga de configuracion de cada hilo
+06/10/2025 17:34:58	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:34:58	Hilo Olimpiadas
+06/10/2025 17:34:58	Hilo Agente
+06/10/2025 17:34:58	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:34:58	Termina hilo gestion de hilos
+06/10/2025 17:35:18	Inicia proceso gestion de hilos
+06/10/2025 17:35:18	Monitoreo de hilos
+06/10/2025 17:35:19	Ultima interaccion actualizada
+06/10/2025 17:35:19	Cargando configuracion actual de cada hilos
+06/10/2025 17:35:19	Termina carga de configuracion de cada hilo
+06/10/2025 17:35:19	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:35:19	Hilo Olimpiadas
+06/10/2025 17:35:19	Hilo Agente
+06/10/2025 17:35:19	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:35:19	Termina hilo gestion de hilos
+06/10/2025 17:35:39	Inicia proceso gestion de hilos
+06/10/2025 17:35:39	Monitoreo de hilos
+06/10/2025 17:35:39	Ultima interaccion actualizada
+06/10/2025 17:35:39	Cargando configuracion actual de cada hilos
+06/10/2025 17:35:40	Termina carga de configuracion de cada hilo
+06/10/2025 17:35:40	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:35:40	Hilo Olimpiadas
+06/10/2025 17:35:40	Hilo Agente
+06/10/2025 17:35:40	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:35:40	Termina hilo gestion de hilos
+06/10/2025 17:36:00	Inicia proceso gestion de hilos
+06/10/2025 17:36:00	Monitoreo de hilos
+06/10/2025 17:36:00	Ultima interaccion actualizada
+06/10/2025 17:36:00	Cargando configuracion actual de cada hilos
+06/10/2025 17:36:01	Termina carga de configuracion de cada hilo
+06/10/2025 17:36:01	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:36:01	Hilo Olimpiadas
+06/10/2025 17:36:01	Hilo Agente
+06/10/2025 17:36:01	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:36:01	Termina hilo gestion de hilos
+06/10/2025 17:36:21	Inicia proceso gestion de hilos
+06/10/2025 17:36:21	Monitoreo de hilos
+06/10/2025 17:36:21	Ultima interaccion actualizada
+06/10/2025 17:36:21	Cargando configuracion actual de cada hilos
+06/10/2025 17:36:21	Termina carga de configuracion de cada hilo
+06/10/2025 17:36:21	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:36:21	Hilo Olimpiadas
+06/10/2025 17:36:22	Hilo Agente
+06/10/2025 17:36:22	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:36:22	Termina hilo gestion de hilos
+06/10/2025 17:36:42	Inicia proceso gestion de hilos
+06/10/2025 17:36:42	Monitoreo de hilos
+06/10/2025 17:36:42	Ultima interaccion actualizada
+06/10/2025 17:36:42	Cargando configuracion actual de cada hilos
+06/10/2025 17:36:42	Termina carga de configuracion de cada hilo
+06/10/2025 17:36:42	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:36:42	Hilo Olimpiadas
+06/10/2025 17:36:42	Hilo Agente
+06/10/2025 17:36:42	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:36:42	Termina hilo gestion de hilos
+06/10/2025 17:37:02	Inicia proceso gestion de hilos
+06/10/2025 17:37:02	Monitoreo de hilos
+06/10/2025 17:37:02	Ultima interaccion actualizada
+06/10/2025 17:37:02	Cargando configuracion actual de cada hilos
+06/10/2025 17:37:03	Termina carga de configuracion de cada hilo
+06/10/2025 17:37:03	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:37:03	Hilo Olimpiadas
+06/10/2025 17:37:03	Hilo Agente
+06/10/2025 17:37:03	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:37:03	Termina hilo gestion de hilos
+06/10/2025 17:37:23	Inicia proceso gestion de hilos
+06/10/2025 17:37:23	Monitoreo de hilos
+06/10/2025 17:37:23	Ultima interaccion actualizada
+06/10/2025 17:37:23	Cargando configuracion actual de cada hilos
+06/10/2025 17:37:24	Termina carga de configuracion de cada hilo
+06/10/2025 17:37:24	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:37:24	Hilo Olimpiadas
+06/10/2025 17:37:24	Hilo Agente
+06/10/2025 17:37:24	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:37:24	Termina hilo gestion de hilos
+06/10/2025 17:37:37	Inicinado actualizacion de conteo
+06/10/2025 17:37:37	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 17:37:58	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 17:37:59	ERROR: ERROR sin datos de sitio
+06/10/2025 17:37:59	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 17:37:59	Inicia proceso gestion de hilos
+06/10/2025 17:37:59	Monitoreo de hilos
+06/10/2025 17:37:59	Ultima interaccion actualizada
+06/10/2025 17:37:59	Cargando configuracion actual de cada hilos
+06/10/2025 17:38:00	Termina carga de configuracion de cada hilo
+06/10/2025 17:38:00	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:38:00	Hilo Olimpiadas
+06/10/2025 17:38:00	Hilo Agente
+06/10/2025 17:38:00	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:38:00	Termina hilo gestion de hilos
+06/10/2025 17:38:20	Inicia proceso gestion de hilos
+06/10/2025 17:38:20	Monitoreo de hilos
+06/10/2025 17:38:20	Ultima interaccion actualizada
+06/10/2025 17:38:20	Cargando configuracion actual de cada hilos
+06/10/2025 17:38:21	Termina carga de configuracion de cada hilo
+06/10/2025 17:38:21	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:38:21	Hilo Olimpiadas
+06/10/2025 17:38:21	Hilo Agente
+06/10/2025 17:38:21	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:38:21	Termina hilo gestion de hilos
+06/10/2025 17:38:41	Inicia proceso gestion de hilos
+06/10/2025 17:38:41	Monitoreo de hilos
+06/10/2025 17:38:41	Ultima interaccion actualizada
+06/10/2025 17:38:41	Cargando configuracion actual de cada hilos
+06/10/2025 17:38:41	Termina carga de configuracion de cada hilo
+06/10/2025 17:38:41	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:38:41	Hilo Olimpiadas
+06/10/2025 17:38:41	Hilo Agente
+06/10/2025 17:38:41	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:38:41	Termina hilo gestion de hilos
+06/10/2025 17:39:01	Inicia proceso gestion de hilos
+06/10/2025 17:39:01	Monitoreo de hilos
+06/10/2025 17:39:02	Ultima interaccion actualizada
+06/10/2025 17:39:02	Cargando configuracion actual de cada hilos
+06/10/2025 17:39:02	Termina carga de configuracion de cada hilo
+06/10/2025 17:39:02	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:39:02	Hilo Olimpiadas
+06/10/2025 17:39:02	Hilo Agente
+06/10/2025 17:39:02	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:39:02	Termina hilo gestion de hilos
+06/10/2025 17:39:22	Inicia proceso gestion de hilos
+06/10/2025 17:39:22	Monitoreo de hilos
+06/10/2025 17:39:22	Ultima interaccion actualizada
+06/10/2025 17:39:22	Cargando configuracion actual de cada hilos
+06/10/2025 17:39:23	Termina carga de configuracion de cada hilo
+06/10/2025 17:39:23	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:39:23	Hilo Olimpiadas
+06/10/2025 17:39:23	Hilo Agente
+06/10/2025 17:39:23	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:39:23	Termina hilo gestion de hilos
+06/10/2025 17:39:43	Inicia proceso gestion de hilos
+06/10/2025 17:39:43	Monitoreo de hilos
+06/10/2025 17:39:43	Ultima interaccion actualizada
+06/10/2025 17:39:43	Cargando configuracion actual de cada hilos
+06/10/2025 17:39:44	Termina carga de configuracion de cada hilo
+06/10/2025 17:39:44	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:39:44	Hilo Olimpiadas
+06/10/2025 17:39:44	Hilo Agente
+06/10/2025 17:39:44	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:39:44	Termina hilo gestion de hilos
+06/10/2025 17:39:46	Validacion de version
+06/10/2025 17:39:46	No hay versiones nuevas
+06/10/2025 17:39:53	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 17:40:04	Inicia proceso gestion de hilos
+06/10/2025 17:40:04	Monitoreo de hilos
+06/10/2025 17:40:04	Ultima interaccion actualizada
+06/10/2025 17:40:04	Cargando configuracion actual de cada hilos
+06/10/2025 17:40:05	Termina carga de configuracion de cada hilo
+06/10/2025 17:40:05	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:40:05	Hilo Olimpiadas
+06/10/2025 17:40:05	Hilo Agente
+06/10/2025 17:40:05	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:40:05	Termina hilo gestion de hilos
+06/10/2025 17:40:25	Inicia proceso gestion de hilos
+06/10/2025 17:40:25	Monitoreo de hilos
+06/10/2025 17:40:25	Ultima interaccion actualizada
+06/10/2025 17:40:25	Cargando configuracion actual de cada hilos
+06/10/2025 17:40:25	Termina carga de configuracion de cada hilo
+06/10/2025 17:40:25	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:40:25	Hilo Olimpiadas
+06/10/2025 17:40:26	Hilo Agente
+06/10/2025 17:40:26	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:40:26	Termina hilo gestion de hilos
+06/10/2025 17:40:46	Inicia proceso gestion de hilos
+06/10/2025 17:40:46	Monitoreo de hilos
+06/10/2025 17:40:46	Ultima interaccion actualizada
+06/10/2025 17:40:46	Cargando configuracion actual de cada hilos
+06/10/2025 17:40:46	Termina carga de configuracion de cada hilo
+06/10/2025 17:40:46	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:40:46	Hilo Olimpiadas
+06/10/2025 17:40:46	Hilo Agente
+06/10/2025 17:40:46	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:40:46	Termina hilo gestion de hilos
+06/10/2025 17:40:59	Inicinado actualizacion de conteo
+06/10/2025 17:40:59	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 17:41:20	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 17:41:21	ERROR: ERROR sin datos de sitio
+06/10/2025 17:41:21	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 17:41:21	Inicia proceso gestion de hilos
+06/10/2025 17:41:21	Monitoreo de hilos
+06/10/2025 17:41:21	Ultima interaccion actualizada
+06/10/2025 17:41:21	Cargando configuracion actual de cada hilos
+06/10/2025 17:41:21	Termina carga de configuracion de cada hilo
+06/10/2025 17:41:21	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:41:22	Hilo Olimpiadas
+06/10/2025 17:41:22	Hilo Agente
+06/10/2025 17:41:22	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:41:22	Termina hilo gestion de hilos
+06/10/2025 17:41:42	Inicia proceso gestion de hilos
+06/10/2025 17:41:42	Monitoreo de hilos
+06/10/2025 17:41:42	Ultima interaccion actualizada
+06/10/2025 17:41:42	Cargando configuracion actual de cada hilos
+06/10/2025 17:41:42	Termina carga de configuracion de cada hilo
+06/10/2025 17:41:42	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:41:42	Hilo Olimpiadas
+06/10/2025 17:41:42	Hilo Agente
+06/10/2025 17:41:42	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:41:42	Termina hilo gestion de hilos
+06/10/2025 17:42:02	Inicia proceso gestion de hilos
+06/10/2025 17:42:02	Monitoreo de hilos
+06/10/2025 17:42:02	Ultima interaccion actualizada
+06/10/2025 17:42:02	Cargando configuracion actual de cada hilos
+06/10/2025 17:42:03	Termina carga de configuracion de cada hilo
+06/10/2025 17:42:03	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:42:03	Hilo Olimpiadas
+06/10/2025 17:42:03	Hilo Agente
+06/10/2025 17:42:03	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:42:03	Termina hilo gestion de hilos
+06/10/2025 17:42:23	Inicia proceso gestion de hilos
+06/10/2025 17:42:23	Monitoreo de hilos
+06/10/2025 17:42:23	Ultima interaccion actualizada
+06/10/2025 17:42:23	Cargando configuracion actual de cada hilos
+06/10/2025 17:42:24	Termina carga de configuracion de cada hilo
+06/10/2025 17:42:24	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:42:24	Hilo Olimpiadas
+06/10/2025 17:42:24	Hilo Agente
+06/10/2025 17:42:24	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:42:24	Termina hilo gestion de hilos
+06/10/2025 17:42:44	Inicia proceso gestion de hilos
+06/10/2025 17:42:44	Monitoreo de hilos
+06/10/2025 17:42:44	Ultima interaccion actualizada
+06/10/2025 17:42:44	Cargando configuracion actual de cada hilos
+06/10/2025 17:42:45	Termina carga de configuracion de cada hilo
+06/10/2025 17:42:45	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:42:45	Hilo Olimpiadas
+06/10/2025 17:42:45	Hilo Agente
+06/10/2025 17:42:45	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:42:45	Termina hilo gestion de hilos
+06/10/2025 17:43:05	Inicia proceso gestion de hilos
+06/10/2025 17:43:05	Monitoreo de hilos
+06/10/2025 17:43:05	Ultima interaccion actualizada
+06/10/2025 17:43:05	Cargando configuracion actual de cada hilos
+06/10/2025 17:43:06	Termina carga de configuracion de cada hilo
+06/10/2025 17:43:06	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:43:06	Hilo Olimpiadas
+06/10/2025 17:43:06	Hilo Agente
+06/10/2025 17:43:06	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:43:06	Termina hilo gestion de hilos
+06/10/2025 17:43:26	Inicia proceso gestion de hilos
+06/10/2025 17:43:26	Monitoreo de hilos
+06/10/2025 17:43:26	Ultima interaccion actualizada
+06/10/2025 17:43:26	Cargando configuracion actual de cada hilos
+06/10/2025 17:43:26	Termina carga de configuracion de cada hilo
+06/10/2025 17:43:26	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:43:26	Hilo Olimpiadas
+06/10/2025 17:43:26	Hilo Agente
+06/10/2025 17:43:26	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:43:26	Termina hilo gestion de hilos
+06/10/2025 17:43:46	Inicia proceso gestion de hilos
+06/10/2025 17:43:46	Monitoreo de hilos
+06/10/2025 17:43:47	Ultima interaccion actualizada
+06/10/2025 17:43:47	Cargando configuracion actual de cada hilos
+06/10/2025 17:43:47	Termina carga de configuracion de cada hilo
+06/10/2025 17:43:47	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:43:47	Hilo Olimpiadas
+06/10/2025 17:43:47	Hilo Agente
+06/10/2025 17:43:47	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:43:47	Termina hilo gestion de hilos
+06/10/2025 17:44:07	Inicia proceso gestion de hilos
+06/10/2025 17:44:07	Monitoreo de hilos
+06/10/2025 17:44:07	Ultima interaccion actualizada
+06/10/2025 17:44:07	Cargando configuracion actual de cada hilos
+06/10/2025 17:44:08	Termina carga de configuracion de cada hilo
+06/10/2025 17:44:08	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:44:08	Hilo Olimpiadas
+06/10/2025 17:44:08	Hilo Agente
+06/10/2025 17:44:08	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:44:08	Termina hilo gestion de hilos
+06/10/2025 17:44:21	Inicinado actualizacion de conteo
+06/10/2025 17:44:21	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 17:44:42	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 17:44:42	ERROR: ERROR sin datos de sitio
+06/10/2025 17:44:42	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 17:44:42	Inicia proceso gestion de hilos
+06/10/2025 17:44:42	Monitoreo de hilos
+06/10/2025 17:44:42	Ultima interaccion actualizada
+06/10/2025 17:44:42	Cargando configuracion actual de cada hilos
+06/10/2025 17:44:43	Termina carga de configuracion de cada hilo
+06/10/2025 17:44:43	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:44:43	Hilo Olimpiadas
+06/10/2025 17:44:43	Hilo Agente
+06/10/2025 17:44:43	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:44:43	Termina hilo gestion de hilos
+06/10/2025 17:44:46	Validacion de version
+06/10/2025 17:44:46	No hay versiones nuevas
+06/10/2025 17:45:03	Inicia proceso gestion de hilos
+06/10/2025 17:45:03	Monitoreo de hilos
+06/10/2025 17:45:03	Ultima interaccion actualizada
+06/10/2025 17:45:03	Cargando configuracion actual de cada hilos
+06/10/2025 17:45:04	Termina carga de configuracion de cada hilo
+06/10/2025 17:45:04	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:45:04	Hilo Olimpiadas
+06/10/2025 17:45:04	Hilo Agente
+06/10/2025 17:45:04	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:45:04	Termina hilo gestion de hilos
+06/10/2025 17:45:24	Inicia proceso gestion de hilos
+06/10/2025 17:45:24	Monitoreo de hilos
+06/10/2025 17:45:24	Ultima interaccion actualizada
+06/10/2025 17:45:24	Cargando configuracion actual de cada hilos
+06/10/2025 17:45:25	Termina carga de configuracion de cada hilo
+06/10/2025 17:45:25	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:45:25	Hilo Olimpiadas
+06/10/2025 17:45:25	Hilo Agente
+06/10/2025 17:45:25	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:45:25	Termina hilo gestion de hilos
+06/10/2025 17:45:45	Inicia proceso gestion de hilos
+06/10/2025 17:45:45	Monitoreo de hilos
+06/10/2025 17:45:45	Ultima interaccion actualizada
+06/10/2025 17:45:45	Cargando configuracion actual de cada hilos
+06/10/2025 17:45:46	Termina carga de configuracion de cada hilo
+06/10/2025 17:45:46	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:45:46	Hilo Olimpiadas
+06/10/2025 17:45:46	Hilo Agente
+06/10/2025 17:45:46	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:45:46	Termina hilo gestion de hilos
+06/10/2025 17:46:06	Inicia proceso gestion de hilos
+06/10/2025 17:46:06	Monitoreo de hilos
+06/10/2025 17:46:06	Ultima interaccion actualizada
+06/10/2025 17:46:06	Cargando configuracion actual de cada hilos
+06/10/2025 17:46:06	Termina carga de configuracion de cada hilo
+06/10/2025 17:46:06	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:46:06	Hilo Olimpiadas
+06/10/2025 17:46:06	Hilo Agente
+06/10/2025 17:46:06	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:46:06	Termina hilo gestion de hilos
+06/10/2025 17:46:26	Inicia proceso gestion de hilos
+06/10/2025 17:46:26	Monitoreo de hilos
+06/10/2025 17:46:27	Ultima interaccion actualizada
+06/10/2025 17:46:27	Cargando configuracion actual de cada hilos
+06/10/2025 17:46:27	Termina carga de configuracion de cada hilo
+06/10/2025 17:46:27	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:46:27	Hilo Olimpiadas
+06/10/2025 17:46:27	Hilo Agente
+06/10/2025 17:46:27	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:46:27	Termina hilo gestion de hilos
+06/10/2025 17:46:47	Inicia proceso gestion de hilos
+06/10/2025 17:46:47	Monitoreo de hilos
+06/10/2025 17:46:47	Ultima interaccion actualizada
+06/10/2025 17:46:47	Cargando configuracion actual de cada hilos
+06/10/2025 17:46:48	Termina carga de configuracion de cada hilo
+06/10/2025 17:46:48	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:46:48	Hilo Olimpiadas
+06/10/2025 17:46:48	Hilo Agente
+06/10/2025 17:46:48	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:46:48	Termina hilo gestion de hilos
+06/10/2025 17:47:08	Inicia proceso gestion de hilos
+06/10/2025 17:47:08	Monitoreo de hilos
+06/10/2025 17:47:08	Ultima interaccion actualizada
+06/10/2025 17:47:08	Cargando configuracion actual de cada hilos
+06/10/2025 17:47:09	Termina carga de configuracion de cada hilo
+06/10/2025 17:47:09	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:47:09	Hilo Olimpiadas
+06/10/2025 17:47:09	Hilo Agente
+06/10/2025 17:47:09	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:47:09	Termina hilo gestion de hilos
+06/10/2025 17:47:43	********** INICIA APLICACION **********
+06/10/2025 17:47:43	A1
+06/10/2025 17:47:43	Esperando para iniciar 5 segundos
+06/10/2025 17:47:43	A2
+06/10/2025 17:47:43	A3
+06/10/2025 17:47:43	A4
+06/10/2025 17:47:43	T1
+06/10/2025 17:47:43	T2
+06/10/2025 17:47:43	A FIN
+06/10/2025 17:47:48	B1
+06/10/2025 17:47:48	B2
+06/10/2025 17:47:48	Creando hilos
+06/10/2025 17:47:48	Inicializando la configuracion
+06/10/2025 17:47:48	Validar el archivo de conexion TNSNAMES
+06/10/2025 17:47:48	Creando conexiones
+06/10/2025 17:47:48	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+06/10/2025 17:47:48	La tabla TJM_JSON_TEMP ya existe
+06/10/2025 17:47:48	Descargfar guardian
+06/10/2025 17:47:48	Tarea terminada
+06/10/2025 17:47:48	Descargando
+06/10/2025 17:47:50	Descargado
+06/10/2025 17:47:50	Guardian Iniciado
+06/10/2025 17:47:50	AutoActualizador iniciado
+06/10/2025 17:47:50	Conexiones creadas
+06/10/2025 17:47:50	Configuraciones iniciales cargadas
+06/10/2025 17:47:50	Creando Hilos
+06/10/2025 17:47:50	Hilo en cola
+06/10/2025 17:47:50	Hilo de Alertas Creado
+06/10/2025 17:47:50	Hilo en cola
+06/10/2025 17:47:50	Hilo de Alertas Creado
+06/10/2025 17:47:50	Hilo en cola
+06/10/2025 17:47:50	Hilo de Tickets Creado
+06/10/2025 17:47:50	Hilo en cola
+06/10/2025 17:47:50	Hilo de Acumulados Creado
+06/10/2025 17:47:50	Hilo en cola
+06/10/2025 17:47:50	Hilo de Sincronizacion Creado
+06/10/2025 17:47:50	Hilo en cola
+06/10/2025 17:47:50	Hilo de Sincronizacion Acum CreadoCreado
+06/10/2025 17:47:50	Hilo en cola
+06/10/2025 17:47:50	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo de Resurtido Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Acumulados Creado
+06/10/2025 17:47:51	Hilo en cola
+06/10/2025 17:47:51	Hilo de Alertas Creado
+06/10/2025 17:47:51	Termina Timer Inicial
+06/10/2025 17:47:51	B FIN
+06/10/2025 17:47:51	Auto Actualzar
+06/10/2025 17:47:51	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 17:48:11	Inicia proceso gestion de hilos
+06/10/2025 17:48:11	Monitoreo de hilos
+06/10/2025 17:48:12	Ultima interaccion actualizada
+06/10/2025 17:48:12	Cargando configuracion actual de cada hilos
+06/10/2025 17:48:14	Termina carga de configuracion de cada hilo
+06/10/2025 17:48:14	Inicia ciclo procesamiento de cada hilo
+06/10/2025 17:48:14	Hilo Olimpiadas
+06/10/2025 17:48:14	Hilo Agente
+06/10/2025 17:48:14	Termina ciclo procesamiento de cada hilo
+06/10/2025 17:48:14	Termina hilo gestion de hilos
+06/10/2025 18:29:25	Inicia proceso gestion de hilos
+06/10/2025 18:29:58	Monitoreo de hilos
+06/10/2025 18:29:59	Ultima interaccion actualizada
+06/10/2025 18:29:59	Cargando configuracion actual de cada hilos
+06/10/2025 18:30:00	Termina carga de configuracion de cada hilo
+06/10/2025 18:30:00	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:30:00	Hilo Olimpiadas
+06/10/2025 18:30:00	Hilo Agente
+06/10/2025 18:30:00	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:30:00	Termina hilo gestion de hilos
+06/10/2025 18:30:00	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 18:30:00	Inicinado actualizacion de conteo
+06/10/2025 18:30:00	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 18:30:21	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 18:30:21	ERROR: ERROR sin datos de sitio
+06/10/2025 18:30:21	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 18:30:21	Validacion de version
+06/10/2025 18:30:21	No hay versiones nuevas
+06/10/2025 18:30:21	Inicia proceso gestion de hilos
+06/10/2025 18:30:21	Monitoreo de hilos
+06/10/2025 18:30:21	Ultima interaccion actualizada
+06/10/2025 18:30:21	Cargando configuracion actual de cada hilos
+06/10/2025 18:30:22	Termina carga de configuracion de cada hilo
+06/10/2025 18:30:22	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:30:22	Hilo Olimpiadas
+06/10/2025 18:30:22	Hilo Agente
+06/10/2025 18:30:22	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:30:22	Termina hilo gestion de hilos
+06/10/2025 18:30:42	Inicia proceso gestion de hilos
+06/10/2025 18:30:42	Monitoreo de hilos
+06/10/2025 18:30:42	Ultima interaccion actualizada
+06/10/2025 18:30:42	Cargando configuracion actual de cada hilos
+06/10/2025 18:30:43	Termina carga de configuracion de cada hilo
+06/10/2025 18:30:43	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:30:43	Hilo Olimpiadas
+06/10/2025 18:30:43	Hilo Agente
+06/10/2025 18:30:43	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:30:43	Termina hilo gestion de hilos
+06/10/2025 18:31:03	Inicia proceso gestion de hilos
+06/10/2025 18:31:03	Monitoreo de hilos
+06/10/2025 18:31:03	Ultima interaccion actualizada
+06/10/2025 18:31:03	Cargando configuracion actual de cada hilos
+06/10/2025 18:31:04	Termina carga de configuracion de cada hilo
+06/10/2025 18:31:04	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:31:04	Hilo Olimpiadas
+06/10/2025 18:31:04	Hilo Agente
+06/10/2025 18:31:04	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:31:04	Termina hilo gestion de hilos
+06/10/2025 18:31:24	Inicia proceso gestion de hilos
+06/10/2025 18:31:24	Monitoreo de hilos
+06/10/2025 18:31:24	Ultima interaccion actualizada
+06/10/2025 18:31:24	Cargando configuracion actual de cada hilos
+06/10/2025 18:31:24	Termina carga de configuracion de cada hilo
+06/10/2025 18:31:24	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:31:24	Hilo Olimpiadas
+06/10/2025 18:31:24	Hilo Agente
+06/10/2025 18:31:24	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:31:24	Termina hilo gestion de hilos
+06/10/2025 18:31:44	Inicia proceso gestion de hilos
+06/10/2025 18:31:44	Monitoreo de hilos
+06/10/2025 18:31:45	Ultima interaccion actualizada
+06/10/2025 18:31:45	Cargando configuracion actual de cada hilos
+06/10/2025 18:31:45	Termina carga de configuracion de cada hilo
+06/10/2025 18:31:45	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:31:45	Hilo Olimpiadas
+06/10/2025 18:31:45	Hilo Agente
+06/10/2025 18:31:45	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:31:45	Termina hilo gestion de hilos
+06/10/2025 18:32:05	Inicia proceso gestion de hilos
+06/10/2025 18:32:05	Monitoreo de hilos
+06/10/2025 18:32:05	Ultima interaccion actualizada
+06/10/2025 18:32:05	Cargando configuracion actual de cada hilos
+06/10/2025 18:32:06	Termina carga de configuracion de cada hilo
+06/10/2025 18:32:06	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:32:06	Hilo Olimpiadas
+06/10/2025 18:32:06	Hilo Agente
+06/10/2025 18:32:06	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:32:06	Termina hilo gestion de hilos
+06/10/2025 18:32:26	Inicia proceso gestion de hilos
+06/10/2025 18:32:26	Monitoreo de hilos
+06/10/2025 18:32:26	Ultima interaccion actualizada
+06/10/2025 18:32:26	Cargando configuracion actual de cada hilos
+06/10/2025 18:32:27	Termina carga de configuracion de cada hilo
+06/10/2025 18:32:27	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:32:27	Hilo Olimpiadas
+06/10/2025 18:32:27	Hilo Agente
+06/10/2025 18:32:27	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:32:27	Termina hilo gestion de hilos
+06/10/2025 18:32:47	Inicia proceso gestion de hilos
+06/10/2025 18:32:47	Monitoreo de hilos
+06/10/2025 18:32:47	Ultima interaccion actualizada
+06/10/2025 18:32:47	Cargando configuracion actual de cada hilos
+06/10/2025 18:32:47	Termina carga de configuracion de cada hilo
+06/10/2025 18:32:47	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:32:47	Hilo Olimpiadas
+06/10/2025 18:32:47	Hilo Agente
+06/10/2025 18:32:48	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:32:48	Termina hilo gestion de hilos
+06/10/2025 18:33:08	Inicia proceso gestion de hilos
+06/10/2025 18:33:08	Monitoreo de hilos
+06/10/2025 18:33:08	Ultima interaccion actualizada
+06/10/2025 18:33:08	Cargando configuracion actual de cada hilos
+06/10/2025 18:33:08	Termina carga de configuracion de cada hilo
+06/10/2025 18:33:08	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:33:08	Hilo Olimpiadas
+06/10/2025 18:33:08	Hilo Agente
+06/10/2025 18:33:08	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:33:08	Termina hilo gestion de hilos
+06/10/2025 18:33:21	Inicinado actualizacion de conteo
+06/10/2025 18:33:21	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 18:33:42	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 18:33:43	ERROR: ERROR sin datos de sitio
+06/10/2025 18:33:43	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 18:33:43	Inicia proceso gestion de hilos
+06/10/2025 18:33:43	Monitoreo de hilos
+06/10/2025 18:33:43	Ultima interaccion actualizada
+06/10/2025 18:33:43	Cargando configuracion actual de cada hilos
+06/10/2025 18:33:44	Termina carga de configuracion de cada hilo
+06/10/2025 18:33:44	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:33:44	Hilo Olimpiadas
+06/10/2025 18:33:44	Hilo Agente
+06/10/2025 18:33:44	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:33:44	Termina hilo gestion de hilos
+06/10/2025 18:34:04	Inicia proceso gestion de hilos
+06/10/2025 18:34:04	Monitoreo de hilos
+06/10/2025 18:34:04	Ultima interaccion actualizada
+06/10/2025 18:34:04	Cargando configuracion actual de cada hilos
+06/10/2025 18:34:04	Termina carga de configuracion de cada hilo
+06/10/2025 18:34:04	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:34:04	Hilo Olimpiadas
+06/10/2025 18:34:05	Hilo Agente
+06/10/2025 18:34:05	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:34:05	Termina hilo gestion de hilos
+06/10/2025 18:34:25	Inicia proceso gestion de hilos
+06/10/2025 18:34:25	Monitoreo de hilos
+06/10/2025 18:34:25	Ultima interaccion actualizada
+06/10/2025 18:34:25	Cargando configuracion actual de cada hilos
+06/10/2025 18:34:25	Termina carga de configuracion de cada hilo
+06/10/2025 18:34:25	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:34:25	Hilo Olimpiadas
+06/10/2025 18:34:25	Hilo Agente
+06/10/2025 18:34:25	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:34:25	Termina hilo gestion de hilos
+06/10/2025 18:34:45	Inicia proceso gestion de hilos
+06/10/2025 18:34:45	Monitoreo de hilos
+06/10/2025 18:34:45	Ultima interaccion actualizada
+06/10/2025 18:34:45	Cargando configuracion actual de cada hilos
+06/10/2025 18:34:46	Termina carga de configuracion de cada hilo
+06/10/2025 18:34:46	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:34:46	Hilo Olimpiadas
+06/10/2025 18:34:46	Hilo Agente
+06/10/2025 18:34:46	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:34:46	Termina hilo gestion de hilos
+06/10/2025 18:35:06	Inicia proceso gestion de hilos
+06/10/2025 18:35:06	Monitoreo de hilos
+06/10/2025 18:35:06	Ultima interaccion actualizada
+06/10/2025 18:35:06	Cargando configuracion actual de cada hilos
+06/10/2025 18:35:07	Termina carga de configuracion de cada hilo
+06/10/2025 18:35:07	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:35:07	Hilo Olimpiadas
+06/10/2025 18:35:07	Hilo Agente
+06/10/2025 18:35:07	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:35:07	Termina hilo gestion de hilos
+06/10/2025 18:35:21	Validacion de version
+06/10/2025 18:35:21	No hay versiones nuevas
+06/10/2025 18:35:27	Inicia proceso gestion de hilos
+06/10/2025 18:35:27	Monitoreo de hilos
+06/10/2025 18:35:27	Ultima interaccion actualizada
+06/10/2025 18:35:27	Cargando configuracion actual de cada hilos
+06/10/2025 18:35:28	Termina carga de configuracion de cada hilo
+06/10/2025 18:35:28	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:35:28	Hilo Olimpiadas
+06/10/2025 18:35:28	Hilo Agente
+06/10/2025 18:35:28	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:35:28	Termina hilo gestion de hilos
+06/10/2025 18:35:48	Inicia proceso gestion de hilos
+06/10/2025 18:35:48	Monitoreo de hilos
+06/10/2025 18:35:48	Ultima interaccion actualizada
+06/10/2025 18:35:48	Cargando configuracion actual de cada hilos
+06/10/2025 18:35:49	Termina carga de configuracion de cada hilo
+06/10/2025 18:35:49	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:35:49	Hilo Olimpiadas
+06/10/2025 18:35:49	Hilo Agente
+06/10/2025 18:35:49	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:35:49	Termina hilo gestion de hilos
+06/10/2025 18:36:09	Inicia proceso gestion de hilos
+06/10/2025 18:36:09	Monitoreo de hilos
+06/10/2025 18:36:09	Ultima interaccion actualizada
+06/10/2025 18:36:09	Cargando configuracion actual de cada hilos
+06/10/2025 18:36:10	Termina carga de configuracion de cada hilo
+06/10/2025 18:36:10	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:36:10	Hilo Olimpiadas
+06/10/2025 18:36:10	Hilo Agente
+06/10/2025 18:36:10	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:36:10	Termina hilo gestion de hilos
+06/10/2025 18:36:30	Inicia proceso gestion de hilos
+06/10/2025 18:36:30	Monitoreo de hilos
+06/10/2025 18:36:30	Ultima interaccion actualizada
+06/10/2025 18:36:30	Cargando configuracion actual de cada hilos
+06/10/2025 18:36:31	Termina carga de configuracion de cada hilo
+06/10/2025 18:36:31	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:36:31	Hilo Olimpiadas
+06/10/2025 18:36:31	Hilo Agente
+06/10/2025 18:36:31	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:36:31	Termina hilo gestion de hilos
+06/10/2025 18:36:43	Inicinado actualizacion de conteo
+06/10/2025 18:36:43	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 18:37:04	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 18:37:05	ERROR: ERROR sin datos de sitio
+06/10/2025 18:37:05	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 18:37:05	Inicia proceso gestion de hilos
+06/10/2025 18:37:05	Monitoreo de hilos
+06/10/2025 18:37:05	Ultima interaccion actualizada
+06/10/2025 18:37:05	Cargando configuracion actual de cada hilos
+06/10/2025 18:37:05	Termina carga de configuracion de cada hilo
+06/10/2025 18:37:05	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:37:05	Hilo Olimpiadas
+06/10/2025 18:37:05	Hilo Agente
+06/10/2025 18:37:05	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:37:05	Termina hilo gestion de hilos
+06/10/2025 18:37:25	Inicia proceso gestion de hilos
+06/10/2025 18:37:25	Monitoreo de hilos
+06/10/2025 18:37:25	Ultima interaccion actualizada
+06/10/2025 18:37:25	Cargando configuracion actual de cada hilos
+06/10/2025 18:37:26	Termina carga de configuracion de cada hilo
+06/10/2025 18:37:26	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:37:26	Hilo Olimpiadas
+06/10/2025 18:37:26	Hilo Agente
+06/10/2025 18:37:26	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:37:26	Termina hilo gestion de hilos
+06/10/2025 18:37:46	Inicia proceso gestion de hilos
+06/10/2025 18:37:46	Monitoreo de hilos
+06/10/2025 18:37:46	Ultima interaccion actualizada
+06/10/2025 18:37:46	Cargando configuracion actual de cada hilos
+06/10/2025 18:37:47	Termina carga de configuracion de cada hilo
+06/10/2025 18:37:47	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:37:47	Hilo Olimpiadas
+06/10/2025 18:37:47	Hilo Agente
+06/10/2025 18:37:47	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:37:47	Termina hilo gestion de hilos
+06/10/2025 18:38:07	Inicia proceso gestion de hilos
+06/10/2025 18:38:07	Monitoreo de hilos
+06/10/2025 18:38:07	Ultima interaccion actualizada
+06/10/2025 18:38:07	Cargando configuracion actual de cada hilos
+06/10/2025 18:38:08	Termina carga de configuracion de cada hilo
+06/10/2025 18:38:08	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:38:08	Hilo Olimpiadas
+06/10/2025 18:38:08	Hilo Agente
+06/10/2025 18:38:08	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:38:08	Termina hilo gestion de hilos
+06/10/2025 18:38:28	Inicia proceso gestion de hilos
+06/10/2025 18:38:28	Monitoreo de hilos
+06/10/2025 18:38:28	Ultima interaccion actualizada
+06/10/2025 18:38:28	Cargando configuracion actual de cada hilos
+06/10/2025 18:38:28	Termina carga de configuracion de cada hilo
+06/10/2025 18:38:28	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:38:28	Hilo Olimpiadas
+06/10/2025 18:38:28	Hilo Agente
+06/10/2025 18:38:28	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:38:28	Termina hilo gestion de hilos
+06/10/2025 18:38:48	Inicia proceso gestion de hilos
+06/10/2025 18:38:48	Monitoreo de hilos
+06/10/2025 18:38:49	Ultima interaccion actualizada
+06/10/2025 18:38:49	Cargando configuracion actual de cada hilos
+06/10/2025 18:38:49	Termina carga de configuracion de cada hilo
+06/10/2025 18:38:49	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:38:49	Hilo Olimpiadas
+06/10/2025 18:38:49	Hilo Agente
+06/10/2025 18:38:49	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:38:49	Termina hilo gestion de hilos
+06/10/2025 18:39:09	Inicia proceso gestion de hilos
+06/10/2025 18:39:09	Monitoreo de hilos
+06/10/2025 18:39:09	Ultima interaccion actualizada
+06/10/2025 18:39:09	Cargando configuracion actual de cada hilos
+06/10/2025 18:39:10	Termina carga de configuracion de cada hilo
+06/10/2025 18:39:10	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:39:10	Hilo Olimpiadas
+06/10/2025 18:39:10	Hilo Agente
+06/10/2025 18:39:10	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:39:10	Termina hilo gestion de hilos
+06/10/2025 18:39:30	Inicia proceso gestion de hilos
+06/10/2025 18:39:30	Monitoreo de hilos
+06/10/2025 18:39:30	Ultima interaccion actualizada
+06/10/2025 18:39:30	Cargando configuracion actual de cada hilos
+06/10/2025 18:39:31	Termina carga de configuracion de cada hilo
+06/10/2025 18:39:31	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:39:31	Hilo Olimpiadas
+06/10/2025 18:39:31	Hilo Agente
+06/10/2025 18:39:31	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:39:31	Termina hilo gestion de hilos
+06/10/2025 18:39:51	Inicia proceso gestion de hilos
+06/10/2025 18:39:51	Monitoreo de hilos
+06/10/2025 18:39:51	Ultima interaccion actualizada
+06/10/2025 18:39:51	Cargando configuracion actual de cada hilos
+06/10/2025 18:39:51	Termina carga de configuracion de cada hilo
+06/10/2025 18:39:51	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:39:51	Hilo Olimpiadas
+06/10/2025 18:39:51	Hilo Agente
+06/10/2025 18:39:51	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:39:52	Termina hilo gestion de hilos
+06/10/2025 18:40:05	Inicinado actualizacion de conteo
+06/10/2025 18:40:05	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 18:40:26	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 18:40:26	ERROR: ERROR sin datos de sitio
+06/10/2025 18:40:26	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 18:40:26	Inicia proceso gestion de hilos
+06/10/2025 18:40:26	Monitoreo de hilos
+06/10/2025 18:40:26	Ultima interaccion actualizada
+06/10/2025 18:40:26	Cargando configuracion actual de cada hilos
+06/10/2025 18:40:27	Termina carga de configuracion de cada hilo
+06/10/2025 18:40:27	Inicia ciclo procesamiento de cada hilo
+06/10/2025 18:40:27	Hilo Olimpiadas
+06/10/2025 18:40:27	Hilo Agente
+06/10/2025 18:40:27	Termina ciclo procesamiento de cada hilo
+06/10/2025 18:40:27	Termina hilo gestion de hilos
+06/10/2025 18:40:27	Validacion de version
+06/10/2025 18:40:27	No hay versiones nuevas
+06/10/2025 20:33:15	Inicia proceso gestion de hilos
+06/10/2025 20:33:15	Monitoreo de hilos
+06/10/2025 20:33:15	Ultima interaccion actualizada
+06/10/2025 20:33:15	Cargando configuracion actual de cada hilos
+06/10/2025 20:33:15	Termina carga de configuracion de cada hilo
+06/10/2025 20:33:15	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:33:15	Hilo Olimpiadas
+06/10/2025 20:33:15	Hilo Agente
+06/10/2025 20:33:15	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:33:17	Termina hilo gestion de hilos
+06/10/2025 20:33:17	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 20:33:17	Inicinado actualizacion de conteo
+06/10/2025 20:33:17	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 20:33:40	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 20:33:41	ERROR: ERROR sin datos de sitio
+06/10/2025 20:33:41	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 20:33:41	Validacion de version
+06/10/2025 20:33:41	No hay versiones nuevas
+06/10/2025 20:33:41	Inicia proceso gestion de hilos
+06/10/2025 20:33:41	Monitoreo de hilos
+06/10/2025 20:33:41	Ultima interaccion actualizada
+06/10/2025 20:33:41	Cargando configuracion actual de cada hilos
+06/10/2025 20:33:42	Termina carga de configuracion de cada hilo
+06/10/2025 20:33:42	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:33:42	Hilo Olimpiadas
+06/10/2025 20:33:42	Hilo Agente
+06/10/2025 20:33:42	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:33:42	Termina hilo gestion de hilos
+06/10/2025 20:34:02	Inicia proceso gestion de hilos
+06/10/2025 20:34:02	Monitoreo de hilos
+06/10/2025 20:34:02	Ultima interaccion actualizada
+06/10/2025 20:34:02	Cargando configuracion actual de cada hilos
+06/10/2025 20:34:02	Termina carga de configuracion de cada hilo
+06/10/2025 20:34:02	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:34:02	Hilo Olimpiadas
+06/10/2025 20:34:02	Hilo Agente
+06/10/2025 20:34:02	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:34:02	Termina hilo gestion de hilos
+06/10/2025 20:34:22	Inicia proceso gestion de hilos
+06/10/2025 20:34:22	Monitoreo de hilos
+06/10/2025 20:34:22	Ultima interaccion actualizada
+06/10/2025 20:34:22	Cargando configuracion actual de cada hilos
+06/10/2025 20:34:24	Termina carga de configuracion de cada hilo
+06/10/2025 20:34:24	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:34:24	Hilo Olimpiadas
+06/10/2025 20:34:24	Hilo Agente
+06/10/2025 20:34:24	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:34:24	Termina hilo gestion de hilos
+06/10/2025 20:34:44	Inicia proceso gestion de hilos
+06/10/2025 20:34:44	Monitoreo de hilos
+06/10/2025 20:34:44	Ultima interaccion actualizada
+06/10/2025 20:34:44	Cargando configuracion actual de cada hilos
+06/10/2025 20:34:45	Termina carga de configuracion de cada hilo
+06/10/2025 20:34:45	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:34:45	Hilo Olimpiadas
+06/10/2025 20:34:45	Hilo Agente
+06/10/2025 20:34:45	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:34:45	Termina hilo gestion de hilos
+06/10/2025 20:35:05	Inicia proceso gestion de hilos
+06/10/2025 20:35:05	Monitoreo de hilos
+06/10/2025 20:35:05	Ultima interaccion actualizada
+06/10/2025 20:35:05	Cargando configuracion actual de cada hilos
+06/10/2025 20:35:06	Termina carga de configuracion de cada hilo
+06/10/2025 20:35:06	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:35:06	Hilo Olimpiadas
+06/10/2025 20:35:06	Hilo Agente
+06/10/2025 20:35:06	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:35:06	Termina hilo gestion de hilos
+06/10/2025 20:35:26	Inicia proceso gestion de hilos
+06/10/2025 20:35:26	Monitoreo de hilos
+06/10/2025 20:35:26	Ultima interaccion actualizada
+06/10/2025 20:35:26	Cargando configuracion actual de cada hilos
+06/10/2025 20:35:27	Termina carga de configuracion de cada hilo
+06/10/2025 20:35:27	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:35:27	Hilo Olimpiadas
+06/10/2025 20:35:27	Hilo Agente
+06/10/2025 20:35:27	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:35:27	Termina hilo gestion de hilos
+06/10/2025 20:35:47	Inicia proceso gestion de hilos
+06/10/2025 20:35:47	Monitoreo de hilos
+06/10/2025 20:35:47	Ultima interaccion actualizada
+06/10/2025 20:35:47	Cargando configuracion actual de cada hilos
+06/10/2025 20:35:48	Termina carga de configuracion de cada hilo
+06/10/2025 20:35:48	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:35:48	Hilo Olimpiadas
+06/10/2025 20:35:48	Hilo Agente
+06/10/2025 20:35:48	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:35:48	Termina hilo gestion de hilos
+06/10/2025 20:36:08	Inicia proceso gestion de hilos
+06/10/2025 20:36:08	Monitoreo de hilos
+06/10/2025 20:36:08	Ultima interaccion actualizada
+06/10/2025 20:36:08	Cargando configuracion actual de cada hilos
+06/10/2025 20:36:09	Termina carga de configuracion de cada hilo
+06/10/2025 20:36:09	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:36:09	Hilo Olimpiadas
+06/10/2025 20:36:09	Hilo Agente
+06/10/2025 20:36:09	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:36:09	Termina hilo gestion de hilos
+06/10/2025 20:36:29	Inicia proceso gestion de hilos
+06/10/2025 20:36:29	Monitoreo de hilos
+06/10/2025 20:36:29	Ultima interaccion actualizada
+06/10/2025 20:36:29	Cargando configuracion actual de cada hilos
+06/10/2025 20:36:30	Termina carga de configuracion de cada hilo
+06/10/2025 20:36:30	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:36:30	Hilo Olimpiadas
+06/10/2025 20:36:30	Hilo Agente
+06/10/2025 20:36:30	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:36:30	Termina hilo gestion de hilos
+06/10/2025 20:36:41	Inicinado actualizacion de conteo
+06/10/2025 20:36:41	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 20:37:02	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 20:37:03	ERROR: ERROR sin datos de sitio
+06/10/2025 20:37:03	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 20:37:03	Inicia proceso gestion de hilos
+06/10/2025 20:37:03	Monitoreo de hilos
+06/10/2025 20:37:03	Ultima interaccion actualizada
+06/10/2025 20:37:03	Cargando configuracion actual de cada hilos
+06/10/2025 20:37:04	Termina carga de configuracion de cada hilo
+06/10/2025 20:37:04	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:37:04	Hilo Olimpiadas
+06/10/2025 20:37:04	Hilo Agente
+06/10/2025 20:37:04	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:37:04	Termina hilo gestion de hilos
+06/10/2025 20:37:24	Inicia proceso gestion de hilos
+06/10/2025 20:37:24	Monitoreo de hilos
+06/10/2025 20:37:24	Ultima interaccion actualizada
+06/10/2025 20:37:24	Cargando configuracion actual de cada hilos
+06/10/2025 20:37:25	Termina carga de configuracion de cada hilo
+06/10/2025 20:37:25	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:37:25	Hilo Olimpiadas
+06/10/2025 20:37:25	Hilo Agente
+06/10/2025 20:37:25	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:37:25	Termina hilo gestion de hilos
+06/10/2025 20:37:45	Inicia proceso gestion de hilos
+06/10/2025 20:37:45	Monitoreo de hilos
+06/10/2025 20:37:45	Ultima interaccion actualizada
+06/10/2025 20:37:45	Cargando configuracion actual de cada hilos
+06/10/2025 20:37:46	Termina carga de configuracion de cada hilo
+06/10/2025 20:37:46	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:37:46	Hilo Olimpiadas
+06/10/2025 20:37:46	Hilo Agente
+06/10/2025 20:37:46	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:37:46	Termina hilo gestion de hilos
+06/10/2025 20:38:06	Inicia proceso gestion de hilos
+06/10/2025 20:38:06	Monitoreo de hilos
+06/10/2025 20:38:07	Ultima interaccion actualizada
+06/10/2025 20:38:07	Cargando configuracion actual de cada hilos
+06/10/2025 20:38:07	Termina carga de configuracion de cada hilo
+06/10/2025 20:38:07	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:38:07	Hilo Olimpiadas
+06/10/2025 20:38:07	Hilo Agente
+06/10/2025 20:38:07	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:38:08	Termina hilo gestion de hilos
+06/10/2025 20:38:28	Inicia proceso gestion de hilos
+06/10/2025 20:38:28	Monitoreo de hilos
+06/10/2025 20:38:28	Ultima interaccion actualizada
+06/10/2025 20:38:28	Cargando configuracion actual de cada hilos
+06/10/2025 20:38:29	Termina carga de configuracion de cada hilo
+06/10/2025 20:38:29	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:38:29	Hilo Olimpiadas
+06/10/2025 20:38:29	Hilo Agente
+06/10/2025 20:38:29	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:38:29	Termina hilo gestion de hilos
+06/10/2025 20:38:41	Validacion de version
+06/10/2025 20:38:41	No hay versiones nuevas
+06/10/2025 20:38:49	Inicia proceso gestion de hilos
+06/10/2025 20:38:49	Monitoreo de hilos
+06/10/2025 20:38:49	Ultima interaccion actualizada
+06/10/2025 20:38:49	Cargando configuracion actual de cada hilos
+06/10/2025 20:38:50	Termina carga de configuracion de cada hilo
+06/10/2025 20:38:50	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:38:50	Hilo Olimpiadas
+06/10/2025 20:38:50	Hilo Agente
+06/10/2025 20:38:50	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:38:50	Termina hilo gestion de hilos
+06/10/2025 20:39:10	Inicia proceso gestion de hilos
+06/10/2025 20:39:10	Monitoreo de hilos
+06/10/2025 20:39:10	Ultima interaccion actualizada
+06/10/2025 20:39:10	Cargando configuracion actual de cada hilos
+06/10/2025 20:39:11	Termina carga de configuracion de cada hilo
+06/10/2025 20:39:11	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:39:11	Hilo Olimpiadas
+06/10/2025 20:39:11	Hilo Agente
+06/10/2025 20:39:11	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:39:11	Termina hilo gestion de hilos
+06/10/2025 20:39:31	Inicia proceso gestion de hilos
+06/10/2025 20:39:31	Monitoreo de hilos
+06/10/2025 20:39:31	Ultima interaccion actualizada
+06/10/2025 20:39:31	Cargando configuracion actual de cada hilos
+06/10/2025 20:39:32	Termina carga de configuracion de cada hilo
+06/10/2025 20:39:32	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:39:32	Hilo Olimpiadas
+06/10/2025 20:39:32	Hilo Agente
+06/10/2025 20:39:32	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:39:32	Termina hilo gestion de hilos
+06/10/2025 20:39:52	Inicia proceso gestion de hilos
+06/10/2025 20:39:52	Monitoreo de hilos
+06/10/2025 20:39:52	Ultima interaccion actualizada
+06/10/2025 20:39:52	Cargando configuracion actual de cada hilos
+06/10/2025 20:39:53	Termina carga de configuracion de cada hilo
+06/10/2025 20:39:53	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:39:53	Hilo Olimpiadas
+06/10/2025 20:39:53	Hilo Agente
+06/10/2025 20:39:53	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:39:53	Termina hilo gestion de hilos
+06/10/2025 20:40:03	Inicinado actualizacion de conteo
+06/10/2025 20:40:03	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 20:40:24	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 20:40:25	ERROR: ERROR sin datos de sitio
+06/10/2025 20:40:25	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 20:40:25	Inicia proceso gestion de hilos
+06/10/2025 20:40:25	Monitoreo de hilos
+06/10/2025 20:40:25	Ultima interaccion actualizada
+06/10/2025 20:40:25	Cargando configuracion actual de cada hilos
+06/10/2025 20:40:26	Termina carga de configuracion de cada hilo
+06/10/2025 20:40:26	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:40:26	Hilo Olimpiadas
+06/10/2025 20:40:26	Hilo Agente
+06/10/2025 20:40:26	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:40:26	Termina hilo gestion de hilos
+06/10/2025 20:40:46	Inicia proceso gestion de hilos
+06/10/2025 20:40:46	Monitoreo de hilos
+06/10/2025 20:40:46	Ultima interaccion actualizada
+06/10/2025 20:40:46	Cargando configuracion actual de cada hilos
+06/10/2025 20:40:47	Termina carga de configuracion de cada hilo
+06/10/2025 20:40:47	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:40:47	Hilo Olimpiadas
+06/10/2025 20:40:47	Hilo Agente
+06/10/2025 20:40:47	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:40:47	Termina hilo gestion de hilos
+06/10/2025 20:41:07	Inicia proceso gestion de hilos
+06/10/2025 20:41:07	Monitoreo de hilos
+06/10/2025 20:41:07	Ultima interaccion actualizada
+06/10/2025 20:41:07	Cargando configuracion actual de cada hilos
+06/10/2025 20:41:08	Termina carga de configuracion de cada hilo
+06/10/2025 20:41:08	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:41:08	Hilo Olimpiadas
+06/10/2025 20:41:08	Hilo Agente
+06/10/2025 20:41:08	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:41:08	Termina hilo gestion de hilos
+06/10/2025 20:41:28	Inicia proceso gestion de hilos
+06/10/2025 20:41:28	Monitoreo de hilos
+06/10/2025 20:41:28	Ultima interaccion actualizada
+06/10/2025 20:41:28	Cargando configuracion actual de cada hilos
+06/10/2025 20:41:29	Termina carga de configuracion de cada hilo
+06/10/2025 20:41:29	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:41:29	Hilo Olimpiadas
+06/10/2025 20:41:29	Hilo Agente
+06/10/2025 20:41:29	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:41:29	Termina hilo gestion de hilos
+06/10/2025 20:41:49	Inicia proceso gestion de hilos
+06/10/2025 20:41:49	Monitoreo de hilos
+06/10/2025 20:41:50	Ultima interaccion actualizada
+06/10/2025 20:41:50	Cargando configuracion actual de cada hilos
+06/10/2025 20:41:50	Termina carga de configuracion de cada hilo
+06/10/2025 20:41:50	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:41:50	Hilo Olimpiadas
+06/10/2025 20:41:50	Hilo Agente
+06/10/2025 20:41:50	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:41:50	Termina hilo gestion de hilos
+06/10/2025 20:42:10	Inicia proceso gestion de hilos
+06/10/2025 20:42:10	Monitoreo de hilos
+06/10/2025 20:42:11	Ultima interaccion actualizada
+06/10/2025 20:42:11	Cargando configuracion actual de cada hilos
+06/10/2025 20:42:11	Termina carga de configuracion de cada hilo
+06/10/2025 20:42:11	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:42:12	Hilo Olimpiadas
+06/10/2025 20:42:12	Hilo Agente
+06/10/2025 20:42:12	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:42:12	Termina hilo gestion de hilos
+06/10/2025 20:42:32	Inicia proceso gestion de hilos
+06/10/2025 20:42:32	Monitoreo de hilos
+06/10/2025 20:42:32	Ultima interaccion actualizada
+06/10/2025 20:42:32	Cargando configuracion actual de cada hilos
+06/10/2025 20:42:33	Termina carga de configuracion de cada hilo
+06/10/2025 20:42:33	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:42:33	Hilo Olimpiadas
+06/10/2025 20:42:33	Hilo Agente
+06/10/2025 20:42:33	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:42:33	Termina hilo gestion de hilos
+06/10/2025 20:42:53	Inicia proceso gestion de hilos
+06/10/2025 20:42:53	Monitoreo de hilos
+06/10/2025 20:42:53	Ultima interaccion actualizada
+06/10/2025 20:42:53	Cargando configuracion actual de cada hilos
+06/10/2025 20:42:54	Termina carga de configuracion de cada hilo
+06/10/2025 20:42:54	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:42:54	Hilo Olimpiadas
+06/10/2025 20:42:54	Hilo Agente
+06/10/2025 20:42:54	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:42:54	Termina hilo gestion de hilos
+06/10/2025 20:43:14	Inicia proceso gestion de hilos
+06/10/2025 20:43:14	Monitoreo de hilos
+06/10/2025 20:43:14	Ultima interaccion actualizada
+06/10/2025 20:43:14	Cargando configuracion actual de cada hilos
+06/10/2025 20:43:15	Termina carga de configuracion de cada hilo
+06/10/2025 20:43:15	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:43:15	Hilo Olimpiadas
+06/10/2025 20:43:15	Hilo Agente
+06/10/2025 20:43:15	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:43:15	Termina hilo gestion de hilos
+06/10/2025 20:43:25	Inicinado actualizacion de conteo
+06/10/2025 20:43:25	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 20:43:46	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 20:43:47	ERROR: ERROR sin datos de sitio
+06/10/2025 20:43:47	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 20:43:47	Inicia proceso gestion de hilos
+06/10/2025 20:43:47	Monitoreo de hilos
+06/10/2025 20:43:47	Ultima interaccion actualizada
+06/10/2025 20:43:47	Cargando configuracion actual de cada hilos
+06/10/2025 20:43:48	Termina carga de configuracion de cada hilo
+06/10/2025 20:43:48	Inicia ciclo procesamiento de cada hilo
+06/10/2025 20:43:48	Hilo Olimpiadas
+06/10/2025 20:43:48	Hilo Agente
+06/10/2025 20:43:48	Termina ciclo procesamiento de cada hilo
+06/10/2025 20:43:48	Termina hilo gestion de hilos
+06/10/2025 20:43:48	Validacion de version
+06/10/2025 20:43:48	No hay versiones nuevas
+06/10/2025 21:28:06	Inicia proceso gestion de hilos
+06/10/2025 21:28:06	Monitoreo de hilos
+06/10/2025 21:28:06	Ultima interaccion actualizada
+06/10/2025 21:28:06	Cargando configuracion actual de cada hilos
+06/10/2025 21:28:07	Termina carga de configuracion de cada hilo
+06/10/2025 21:28:07	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:28:07	Hilo Olimpiadas
+06/10/2025 21:28:07	Hilo Agente
+06/10/2025 21:28:07	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:28:07	Termina hilo gestion de hilos
+06/10/2025 21:28:07	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 21:28:07	Inicinado actualizacion de conteo
+06/10/2025 21:28:07	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 21:40:28	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 21:40:29	ERROR: ERROR sin datos de sitio
+06/10/2025 21:40:29	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 21:40:29	Validacion de version
+06/10/2025 21:40:29	No hay versiones nuevas
+06/10/2025 21:40:29	Inicia proceso gestion de hilos
+06/10/2025 21:40:29	Monitoreo de hilos
+06/10/2025 21:40:29	Ultima interaccion actualizada
+06/10/2025 21:40:29	Cargando configuracion actual de cada hilos
+06/10/2025 21:40:29	Termina carga de configuracion de cada hilo
+06/10/2025 21:40:29	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:40:30	Hilo Olimpiadas
+06/10/2025 21:40:30	Hilo Agente
+06/10/2025 21:40:30	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:40:30	Termina hilo gestion de hilos
+06/10/2025 21:40:50	Inicia proceso gestion de hilos
+06/10/2025 21:40:50	Monitoreo de hilos
+06/10/2025 21:40:50	Ultima interaccion actualizada
+06/10/2025 21:40:50	Cargando configuracion actual de cada hilos
+06/10/2025 21:40:50	Termina carga de configuracion de cada hilo
+06/10/2025 21:40:50	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:40:50	Hilo Olimpiadas
+06/10/2025 21:40:50	Hilo Agente
+06/10/2025 21:40:50	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:40:50	Termina hilo gestion de hilos
+06/10/2025 21:41:10	Inicia proceso gestion de hilos
+06/10/2025 21:41:10	Monitoreo de hilos
+06/10/2025 21:41:10	Ultima interaccion actualizada
+06/10/2025 21:41:10	Cargando configuracion actual de cada hilos
+06/10/2025 21:41:11	Termina carga de configuracion de cada hilo
+06/10/2025 21:41:11	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:41:11	Hilo Olimpiadas
+06/10/2025 21:41:11	Hilo Agente
+06/10/2025 21:41:11	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:41:11	Termina hilo gestion de hilos
+06/10/2025 21:41:31	Inicia proceso gestion de hilos
+06/10/2025 21:41:31	Monitoreo de hilos
+06/10/2025 21:41:31	Ultima interaccion actualizada
+06/10/2025 21:41:31	Cargando configuracion actual de cada hilos
+06/10/2025 21:41:32	Termina carga de configuracion de cada hilo
+06/10/2025 21:41:32	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:41:32	Hilo Olimpiadas
+06/10/2025 21:41:32	Hilo Agente
+06/10/2025 21:41:32	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:41:32	Termina hilo gestion de hilos
+06/10/2025 21:41:52	Inicia proceso gestion de hilos
+06/10/2025 21:41:52	Monitoreo de hilos
+06/10/2025 21:41:52	Ultima interaccion actualizada
+06/10/2025 21:41:52	Cargando configuracion actual de cada hilos
+06/10/2025 21:41:53	Termina carga de configuracion de cada hilo
+06/10/2025 21:41:53	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:41:53	Hilo Olimpiadas
+06/10/2025 21:41:53	Hilo Agente
+06/10/2025 21:41:53	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:41:53	Termina hilo gestion de hilos
+06/10/2025 21:42:13	Inicia proceso gestion de hilos
+06/10/2025 21:42:13	Monitoreo de hilos
+06/10/2025 21:42:13	Ultima interaccion actualizada
+06/10/2025 21:42:13	Cargando configuracion actual de cada hilos
+06/10/2025 21:42:14	Termina carga de configuracion de cada hilo
+06/10/2025 21:42:14	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:42:14	Hilo Olimpiadas
+06/10/2025 21:42:14	Hilo Agente
+06/10/2025 21:42:14	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:42:14	Termina hilo gestion de hilos
+06/10/2025 21:42:34	Inicia proceso gestion de hilos
+06/10/2025 21:42:34	Monitoreo de hilos
+06/10/2025 21:42:34	Ultima interaccion actualizada
+06/10/2025 21:42:34	Cargando configuracion actual de cada hilos
+06/10/2025 21:42:34	Termina carga de configuracion de cada hilo
+06/10/2025 21:42:34	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:42:34	Hilo Olimpiadas
+06/10/2025 21:42:34	Hilo Agente
+06/10/2025 21:42:34	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:42:34	Termina hilo gestion de hilos
+06/10/2025 21:42:54	Inicia proceso gestion de hilos
+06/10/2025 21:42:54	Monitoreo de hilos
+06/10/2025 21:42:54	Ultima interaccion actualizada
+06/10/2025 21:42:54	Cargando configuracion actual de cada hilos
+06/10/2025 21:42:55	Termina carga de configuracion de cada hilo
+06/10/2025 21:42:55	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:42:55	Hilo Olimpiadas
+06/10/2025 21:42:55	Hilo Agente
+06/10/2025 21:42:55	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:42:55	Termina hilo gestion de hilos
+06/10/2025 21:43:13	Esperando siguiente ejeucion de autoactualizar
+06/10/2025 21:43:15	Inicia proceso gestion de hilos
+06/10/2025 21:43:15	Monitoreo de hilos
+06/10/2025 21:43:15	Ultima interaccion actualizada
+06/10/2025 21:43:15	Cargando configuracion actual de cada hilos
+06/10/2025 21:43:16	Termina carga de configuracion de cada hilo
+06/10/2025 21:43:16	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:43:16	Hilo Olimpiadas
+06/10/2025 21:43:16	Hilo Agente
+06/10/2025 21:43:16	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:43:16	Termina hilo gestion de hilos
+06/10/2025 21:43:29	Inicinado actualizacion de conteo
+06/10/2025 21:43:29	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 21:43:50	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 21:43:50	ERROR: ERROR sin datos de sitio
+06/10/2025 21:43:50	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 21:43:50	Inicia proceso gestion de hilos
+06/10/2025 21:43:50	Monitoreo de hilos
+06/10/2025 21:43:50	Ultima interaccion actualizada
+06/10/2025 21:43:50	Cargando configuracion actual de cada hilos
+06/10/2025 21:43:51	Termina carga de configuracion de cada hilo
+06/10/2025 21:43:51	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:43:51	Hilo Olimpiadas
+06/10/2025 21:43:51	Hilo Agente
+06/10/2025 21:43:51	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:43:51	Termina hilo gestion de hilos
+06/10/2025 21:44:11	Inicia proceso gestion de hilos
+06/10/2025 21:44:11	Monitoreo de hilos
+06/10/2025 21:44:11	Ultima interaccion actualizada
+06/10/2025 21:44:11	Cargando configuracion actual de cada hilos
+06/10/2025 21:44:12	Termina carga de configuracion de cada hilo
+06/10/2025 21:44:12	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:44:12	Hilo Olimpiadas
+06/10/2025 21:44:12	Hilo Agente
+06/10/2025 21:44:12	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:44:12	Termina hilo gestion de hilos
+06/10/2025 21:44:32	Inicia proceso gestion de hilos
+06/10/2025 21:44:32	Monitoreo de hilos
+06/10/2025 21:44:32	Ultima interaccion actualizada
+06/10/2025 21:44:32	Cargando configuracion actual de cada hilos
+06/10/2025 21:44:33	Termina carga de configuracion de cada hilo
+06/10/2025 21:44:33	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:44:33	Hilo Olimpiadas
+06/10/2025 21:44:33	Hilo Agente
+06/10/2025 21:44:33	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:44:33	Termina hilo gestion de hilos
+06/10/2025 21:44:53	Inicia proceso gestion de hilos
+06/10/2025 21:44:53	Monitoreo de hilos
+06/10/2025 21:44:53	Ultima interaccion actualizada
+06/10/2025 21:44:53	Cargando configuracion actual de cada hilos
+06/10/2025 21:44:54	Termina carga de configuracion de cada hilo
+06/10/2025 21:44:54	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:44:54	Hilo Olimpiadas
+06/10/2025 21:44:54	Hilo Agente
+06/10/2025 21:44:54	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:44:54	Termina hilo gestion de hilos
+06/10/2025 21:45:14	Inicia proceso gestion de hilos
+06/10/2025 21:45:14	Monitoreo de hilos
+06/10/2025 21:45:14	Ultima interaccion actualizada
+06/10/2025 21:45:14	Cargando configuracion actual de cada hilos
+06/10/2025 21:45:14	Termina carga de configuracion de cada hilo
+06/10/2025 21:45:14	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:45:14	Hilo Olimpiadas
+06/10/2025 21:45:14	Hilo Agente
+06/10/2025 21:45:14	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:45:14	Termina hilo gestion de hilos
+06/10/2025 21:45:29	Validacion de version
+06/10/2025 21:45:29	No hay versiones nuevas
+06/10/2025 21:45:34	Inicia proceso gestion de hilos
+06/10/2025 21:45:34	Monitoreo de hilos
+06/10/2025 21:45:34	Ultima interaccion actualizada
+06/10/2025 21:45:34	Cargando configuracion actual de cada hilos
+06/10/2025 21:45:35	Termina carga de configuracion de cada hilo
+06/10/2025 21:45:35	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:45:35	Hilo Olimpiadas
+06/10/2025 21:45:35	Hilo Agente
+06/10/2025 21:45:35	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:45:35	Termina hilo gestion de hilos
+06/10/2025 21:45:55	Inicia proceso gestion de hilos
+06/10/2025 21:45:55	Monitoreo de hilos
+06/10/2025 21:45:55	Ultima interaccion actualizada
+06/10/2025 21:45:55	Cargando configuracion actual de cada hilos
+06/10/2025 21:45:56	Termina carga de configuracion de cada hilo
+06/10/2025 21:45:56	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:45:56	Hilo Olimpiadas
+06/10/2025 21:45:56	Hilo Agente
+06/10/2025 21:45:56	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:45:56	Termina hilo gestion de hilos
+06/10/2025 21:46:16	Inicia proceso gestion de hilos
+06/10/2025 21:46:16	Monitoreo de hilos
+06/10/2025 21:46:16	Ultima interaccion actualizada
+06/10/2025 21:46:16	Cargando configuracion actual de cada hilos
+06/10/2025 21:46:17	Termina carga de configuracion de cada hilo
+06/10/2025 21:46:17	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:46:17	Hilo Olimpiadas
+06/10/2025 21:46:17	Hilo Agente
+06/10/2025 21:46:17	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:46:17	Termina hilo gestion de hilos
+06/10/2025 21:46:37	Inicia proceso gestion de hilos
+06/10/2025 21:46:37	Monitoreo de hilos
+06/10/2025 21:46:37	Ultima interaccion actualizada
+06/10/2025 21:46:37	Cargando configuracion actual de cada hilos
+06/10/2025 21:46:38	Termina carga de configuracion de cada hilo
+06/10/2025 21:46:38	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:46:38	Hilo Olimpiadas
+06/10/2025 21:46:38	Hilo Agente
+06/10/2025 21:46:38	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:46:38	Termina hilo gestion de hilos
+06/10/2025 21:46:50	Inicinado actualizacion de conteo
+06/10/2025 21:46:50	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 21:47:12	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 21:47:12	ERROR: ERROR sin datos de sitio
+06/10/2025 21:47:12	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 21:47:12	Inicia proceso gestion de hilos
+06/10/2025 21:47:12	Monitoreo de hilos
+06/10/2025 21:47:12	Ultima interaccion actualizada
+06/10/2025 21:47:12	Cargando configuracion actual de cada hilos
+06/10/2025 21:47:13	Termina carga de configuracion de cada hilo
+06/10/2025 21:47:13	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:47:13	Hilo Olimpiadas
+06/10/2025 21:47:13	Hilo Agente
+06/10/2025 21:47:13	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:47:13	Termina hilo gestion de hilos
+06/10/2025 21:47:33	Inicia proceso gestion de hilos
+06/10/2025 21:47:33	Monitoreo de hilos
+06/10/2025 21:47:33	Ultima interaccion actualizada
+06/10/2025 21:47:33	Cargando configuracion actual de cada hilos
+06/10/2025 21:47:34	Termina carga de configuracion de cada hilo
+06/10/2025 21:47:34	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:47:34	Hilo Olimpiadas
+06/10/2025 21:47:34	Hilo Agente
+06/10/2025 21:47:34	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:47:34	Termina hilo gestion de hilos
+06/10/2025 21:47:54	Inicia proceso gestion de hilos
+06/10/2025 21:47:54	Monitoreo de hilos
+06/10/2025 21:47:54	Ultima interaccion actualizada
+06/10/2025 21:47:54	Cargando configuracion actual de cada hilos
+06/10/2025 21:47:55	Termina carga de configuracion de cada hilo
+06/10/2025 21:47:55	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:47:55	Hilo Olimpiadas
+06/10/2025 21:47:55	Hilo Agente
+06/10/2025 21:47:55	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:47:55	Termina hilo gestion de hilos
+06/10/2025 21:48:15	Inicia proceso gestion de hilos
+06/10/2025 21:48:15	Monitoreo de hilos
+06/10/2025 21:48:15	Ultima interaccion actualizada
+06/10/2025 21:48:15	Cargando configuracion actual de cada hilos
+06/10/2025 21:48:16	Termina carga de configuracion de cada hilo
+06/10/2025 21:48:16	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:48:16	Hilo Olimpiadas
+06/10/2025 21:48:16	Hilo Agente
+06/10/2025 21:48:16	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:48:16	Termina hilo gestion de hilos
+06/10/2025 21:48:36	Inicia proceso gestion de hilos
+06/10/2025 21:48:36	Monitoreo de hilos
+06/10/2025 21:48:36	Ultima interaccion actualizada
+06/10/2025 21:48:36	Cargando configuracion actual de cada hilos
+06/10/2025 21:48:36	Termina carga de configuracion de cada hilo
+06/10/2025 21:48:36	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:48:36	Hilo Olimpiadas
+06/10/2025 21:48:36	Hilo Agente
+06/10/2025 21:48:36	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:48:36	Termina hilo gestion de hilos
+06/10/2025 21:48:56	Inicia proceso gestion de hilos
+06/10/2025 21:48:56	Monitoreo de hilos
+06/10/2025 21:48:57	Ultima interaccion actualizada
+06/10/2025 21:48:57	Cargando configuracion actual de cada hilos
+06/10/2025 21:48:58	Termina carga de configuracion de cada hilo
+06/10/2025 21:48:58	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:48:58	Hilo Olimpiadas
+06/10/2025 21:48:58	Hilo Agente
+06/10/2025 21:48:58	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:48:58	Termina hilo gestion de hilos
+06/10/2025 21:49:18	Inicia proceso gestion de hilos
+06/10/2025 21:49:18	Monitoreo de hilos
+06/10/2025 21:49:18	Ultima interaccion actualizada
+06/10/2025 21:49:18	Cargando configuracion actual de cada hilos
+06/10/2025 21:49:19	Termina carga de configuracion de cada hilo
+06/10/2025 21:49:19	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:49:19	Hilo Olimpiadas
+06/10/2025 21:49:19	Hilo Agente
+06/10/2025 21:49:19	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:49:19	Termina hilo gestion de hilos
+06/10/2025 21:49:39	Inicia proceso gestion de hilos
+06/10/2025 21:49:39	Monitoreo de hilos
+06/10/2025 21:49:39	Ultima interaccion actualizada
+06/10/2025 21:49:39	Cargando configuracion actual de cada hilos
+06/10/2025 21:49:40	Termina carga de configuracion de cada hilo
+06/10/2025 21:49:40	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:49:40	Hilo Olimpiadas
+06/10/2025 21:49:40	Hilo Agente
+06/10/2025 21:49:40	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:49:40	Termina hilo gestion de hilos
+06/10/2025 21:50:00	Inicia proceso gestion de hilos
+06/10/2025 21:50:00	Monitoreo de hilos
+06/10/2025 21:50:00	Ultima interaccion actualizada
+06/10/2025 21:50:00	Cargando configuracion actual de cada hilos
+06/10/2025 21:50:01	Termina carga de configuracion de cada hilo
+06/10/2025 21:50:01	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:50:01	Hilo Olimpiadas
+06/10/2025 21:50:01	Hilo Agente
+06/10/2025 21:50:01	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:50:01	Termina hilo gestion de hilos
+06/10/2025 21:50:12	Inicinado actualizacion de conteo
+06/10/2025 21:50:12	Obteniendo informacion de conteo de: 2025-10-06
+06/10/2025 21:50:33	INICIA SINCRONIZACION DE CONTEO
+06/10/2025 21:50:35	ERROR: ERROR sin datos de sitio
+06/10/2025 21:50:35	TERMINAL SINCRONIZACION DE CONTEO
+06/10/2025 21:50:35	Inicia proceso gestion de hilos
+06/10/2025 21:50:35	Monitoreo de hilos
+06/10/2025 21:50:35	Ultima interaccion actualizada
+06/10/2025 21:50:35	Cargando configuracion actual de cada hilos
+06/10/2025 21:50:36	Termina carga de configuracion de cada hilo
+06/10/2025 21:50:36	Inicia ciclo procesamiento de cada hilo
+06/10/2025 21:50:36	Hilo Olimpiadas
+06/10/2025 21:50:36	Hilo Agente
+06/10/2025 21:50:36	Termina ciclo procesamiento de cada hilo
+06/10/2025 21:50:36	Termina hilo gestion de hilos
+06/10/2025 21:50:36	Validacion de version
+06/10/2025 21:50:36	No hay versiones nuevas

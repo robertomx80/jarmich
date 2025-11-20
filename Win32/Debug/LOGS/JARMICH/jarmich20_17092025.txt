@@ -1,0 +1,87 @@
+17/09/2025 13:59:34	********** INICIA APLICACION **********
+17/09/2025 13:59:34	A1
+17/09/2025 13:59:34	Esperando para iniciar 5 segundos
+17/09/2025 13:59:34	A2
+17/09/2025 13:59:34	A3
+17/09/2025 13:59:34	A4
+17/09/2025 13:59:34	T1
+17/09/2025 13:59:34	T2
+17/09/2025 13:59:34	A FIN
+17/09/2025 13:59:39	B1
+17/09/2025 13:59:39	B2
+17/09/2025 13:59:39	Creando hilos
+17/09/2025 13:59:39	Inicializando la configuracion
+17/09/2025 13:59:39	Validar el archivo de conexion TNSNAMES
+17/09/2025 13:59:39	Creando conexiones
+17/09/2025 13:59:39	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+17/09/2025 13:59:39	La tabla TJM_JSON_TEMP ya existe
+17/09/2025 13:59:39	Descargfar guardian
+17/09/2025 13:59:39	Tarea terminada
+17/09/2025 13:59:39	Descargando
+17/09/2025 13:59:40	Descargado
+17/09/2025 13:59:40	Guardian Iniciado
+17/09/2025 13:59:41	AutoActualizador iniciado
+17/09/2025 13:59:41	Conexiones creadas
+17/09/2025 13:59:41	Configuraciones iniciales cargadas
+17/09/2025 13:59:41	Creando Hilos
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Alertas Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Alertas Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Tickets Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Sincronizacion Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Sincronizacion Acum CreadoCreado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:41	Hilo de Acumulados Creado
+17/09/2025 13:59:41	Hilo de Resurtido Creado
+17/09/2025 13:59:41	Hilo en cola
+17/09/2025 13:59:42	Hilo de Acumulados Creado
+17/09/2025 13:59:42	Termina Timer Inicial
+17/09/2025 13:59:42	B FIN
+17/09/2025 13:59:42	Auto Actualzar
+17/09/2025 13:59:42	Esperando siguiente ejeucion de autoactualizar
+17/09/2025 14:00:02	Inicia proceso gestion de hilos
+17/09/2025 14:00:02	Monitoreo de hilos
+17/09/2025 14:00:02	Ultima interaccion actualizada
+17/09/2025 14:00:02	Cargando configuracion actual de cada hilos
+17/09/2025 14:00:02	Termina carga de configuracion de cada hilo
+17/09/2025 14:00:02	Inicia ciclo procesamiento de cada hilo
+17/09/2025 14:00:02	Hilo Alertas
+17/09/2025 14:00:02	Hilo Eventos
+17/09/2025 14:00:02	Hillo Tickets
+17/09/2025 14:00:02	Hilo Acumulados
+17/09/2025 14:00:02	Hilo Cierres
+17/09/2025 14:00:03	Hilo Campañas
+17/09/2025 14:00:03	Hilo Documentosm de pago
+17/09/2025 14:00:03	Hilo Posciones hoy
+17/09/2025 14:00:03	Hilo Olimpiadas
+17/09/2025 14:00:03	Hilo Egresos
+17/09/2025 14:00:03	Hilo Resurtido
+17/09/2025 14:00:03	Hilo Abasto
+17/09/2025 14:00:03	Termina ciclo procesamiento de cada hilo
+17/09/2025 14:00:03	Termina hilo gestion de hilos
+17/09/2025 14:00:03	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+17/09/2025 14:00:03	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+17/09/2025 14:00:03	Terminando hilo TSincroAbasto

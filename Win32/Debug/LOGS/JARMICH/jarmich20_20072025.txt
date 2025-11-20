@@ -1,0 +1,228 @@
+20/07/2025 21:02:15	********** INICIA APLICACION **********
+20/07/2025 21:02:15	A1
+20/07/2025 21:02:15	Esperando para iniciar 5 segundos
+20/07/2025 21:02:15	A2
+20/07/2025 21:02:15	A3
+20/07/2025 21:02:15	A4
+20/07/2025 21:02:15	T1
+20/07/2025 21:02:15	T2
+20/07/2025 21:02:15	A FIN
+20/07/2025 21:02:20	B1
+20/07/2025 21:02:20	B2
+20/07/2025 21:02:20	Creando hilos
+20/07/2025 21:02:20	Inicializando la configuracion
+20/07/2025 21:02:20	Validar el archivo de conexion TNSNAMES
+20/07/2025 21:02:20	Creando conexiones
+20/07/2025 21:02:21	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+20/07/2025 21:02:21	La tabla TJM_JSON_TEMP ya existe
+20/07/2025 21:02:21	Descargfar guardian
+20/07/2025 21:02:21	Tarea terminada
+20/07/2025 21:02:21	Descargando
+20/07/2025 21:02:26	Descargado
+20/07/2025 21:02:26	Guardian Iniciado
+20/07/2025 21:02:26	AutoActualizador iniciado
+20/07/2025 21:02:26	Conexiones creadas
+20/07/2025 21:02:26	Configuraciones iniciales cargadas
+20/07/2025 21:02:26	Creando Hilos
+20/07/2025 21:02:26	Hilo en cola
+20/07/2025 21:02:26	Hilo de Alertas Creado
+20/07/2025 21:02:26	Hilo en cola
+20/07/2025 21:02:26	Hilo de Alertas Creado
+20/07/2025 21:02:26	Hilo en cola
+20/07/2025 21:02:26	Hilo de Tickets Creado
+20/07/2025 21:02:26	Hilo en cola
+20/07/2025 21:02:26	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Sincronizacion Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Sincronizacion Acum CreadoCreado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo en cola
+20/07/2025 21:02:27	Hilo de Acumulados Creado
+20/07/2025 21:02:27	Hilo de Resurtido Creado
+20/07/2025 21:02:28	Hilo en cola
+20/07/2025 21:02:28	Hilo de Acumulados Creado
+20/07/2025 21:02:28	Termina Timer Inicial
+20/07/2025 21:02:28	B FIN
+20/07/2025 21:02:28	Auto Actualzar
+20/07/2025 21:02:28	Esperando siguiente ejeucion de autoactualizar
+20/07/2025 21:02:48	Inicia proceso gestion de hilos
+20/07/2025 21:02:48	Monitoreo de hilos
+20/07/2025 21:02:48	Ultima interaccion actualizada
+20/07/2025 21:02:48	Cargando configuracion actual de cada hilos
+20/07/2025 21:02:49	Termina carga de configuracion de cada hilo
+20/07/2025 21:02:49	Inicia ciclo procesamiento de cada hilo
+20/07/2025 21:02:49	Hilo Campañas
+20/07/2025 21:02:49	Termina ciclo procesamiento de cada hilo
+20/07/2025 21:02:49	Termina hilo gestion de hilos
+20/07/2025 21:05:23	Inicia proceso gestion de hilos
+20/07/2025 21:05:23	Monitoreo de hilos
+20/07/2025 21:05:23	Ultima interaccion actualizada
+20/07/2025 21:05:23	Cargando configuracion actual de cada hilos
+20/07/2025 23:54:16	********** INICIA APLICACION **********
+20/07/2025 23:54:16	A1
+20/07/2025 23:54:16	Esperando para iniciar 5 segundos
+20/07/2025 23:54:17	A2
+20/07/2025 23:54:17	A3
+20/07/2025 23:54:17	A4
+20/07/2025 23:54:17	T1
+20/07/2025 23:54:17	T2
+20/07/2025 23:54:17	A FIN
+20/07/2025 23:54:21	B1
+20/07/2025 23:54:21	B2
+20/07/2025 23:54:21	Creando hilos
+20/07/2025 23:54:21	Inicializando la configuracion
+20/07/2025 23:54:21	Validar el archivo de conexion TNSNAMES
+20/07/2025 23:54:21	Creando conexiones
+20/07/2025 23:54:22	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+20/07/2025 23:54:22	La tabla TJM_JSON_TEMP ya existe
+20/07/2025 23:54:22	Descargfar guardian
+20/07/2025 23:54:22	Tarea terminada
+20/07/2025 23:54:22	Descargando
+20/07/2025 23:54:24	Descargado
+20/07/2025 23:54:24	Guardian Iniciado
+20/07/2025 23:54:24	AutoActualizador iniciado
+20/07/2025 23:54:24	Conexiones creadas
+20/07/2025 23:54:24	Configuraciones iniciales cargadas
+20/07/2025 23:54:24	Creando Hilos
+20/07/2025 23:54:24	Hilo en cola
+20/07/2025 23:54:24	Hilo de Alertas Creado
+20/07/2025 23:54:24	Hilo en cola
+20/07/2025 23:54:24	Hilo de Alertas Creado
+20/07/2025 23:54:24	Hilo en cola
+20/07/2025 23:54:24	Hilo de Tickets Creado
+20/07/2025 23:54:24	Hilo en cola
+20/07/2025 23:54:24	Hilo de Acumulados Creado
+20/07/2025 23:54:24	Hilo en cola
+20/07/2025 23:54:24	Hilo de Sincronizacion Creado
+20/07/2025 23:54:24	Hilo en cola
+20/07/2025 23:54:24	Hilo de Sincronizacion Acum CreadoCreado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Hilo de Resurtido Creado
+20/07/2025 23:54:25	Hilo en cola
+20/07/2025 23:54:25	Hilo de Acumulados Creado
+20/07/2025 23:54:25	Termina Timer Inicial
+20/07/2025 23:54:25	B FIN
+20/07/2025 23:54:25	Auto Actualzar
+20/07/2025 23:54:25	Esperando siguiente ejeucion de autoactualizar
+20/07/2025 23:54:45	Inicia proceso gestion de hilos
+20/07/2025 23:54:45	Monitoreo de hilos
+20/07/2025 23:54:45	Ultima interaccion actualizada
+20/07/2025 23:54:45	Cargando configuracion actual de cada hilos
+20/07/2025 23:54:47	Termina carga de configuracion de cada hilo
+20/07/2025 23:54:47	Inicia ciclo procesamiento de cada hilo
+20/07/2025 23:54:47	Hilo Campañas
+20/07/2025 23:54:47	Termina ciclo procesamiento de cada hilo
+20/07/2025 23:54:47	Termina hilo gestion de hilos
+20/07/2025 23:55:50	Inicia proceso gestion de hilos
+20/07/2025 23:55:50	Monitoreo de hilos
+20/07/2025 23:55:50	Ultima interaccion actualizada
+20/07/2025 23:55:50	Cargando configuracion actual de cada hilos
+20/07/2025 23:55:53	Termina carga de configuracion de cada hilo
+20/07/2025 23:55:53	Inicia ciclo procesamiento de cada hilo
+20/07/2025 23:55:53	Hilo Campañas
+20/07/2025 23:55:53	Termina ciclo procesamiento de cada hilo
+20/07/2025 23:55:53	Termina hilo gestion de hilos
+20/07/2025 23:56:46	Inicia proceso gestion de hilos
+20/07/2025 23:59:21	Monitoreo de hilos
+20/07/2025 23:59:21	Ultima interaccion actualizada
+20/07/2025 23:59:21	Cargando configuracion actual de cada hilos
+20/07/2025 23:59:23	Termina carga de configuracion de cada hilo
+20/07/2025 23:59:23	Inicia ciclo procesamiento de cada hilo
+20/07/2025 23:59:23	Hilo Campañas
+20/07/2025 23:59:23	Termina ciclo procesamiento de cada hilo
+20/07/2025 23:59:23	Termina hilo gestion de hilos
+20/07/2025 23:59:25	Validacion de version
+20/07/2025 23:59:25	No hay versiones nuevas
+20/07/2025 23:59:30	********** INICIA APLICACION **********
+20/07/2025 23:59:30	A1
+20/07/2025 23:59:30	Esperando para iniciar 5 segundos
+20/07/2025 23:59:30	A2
+20/07/2025 23:59:30	A3
+20/07/2025 23:59:30	A4
+20/07/2025 23:59:30	T1
+20/07/2025 23:59:30	T2
+20/07/2025 23:59:30	A FIN
+20/07/2025 23:59:35	B1
+20/07/2025 23:59:35	B2
+20/07/2025 23:59:35	Creando hilos
+20/07/2025 23:59:35	Inicializando la configuracion
+20/07/2025 23:59:35	Validar el archivo de conexion TNSNAMES
+20/07/2025 23:59:35	Creando conexiones
+20/07/2025 23:59:35	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+20/07/2025 23:59:35	La tabla TJM_JSON_TEMP ya existe
+20/07/2025 23:59:35	Descargfar guardian
+20/07/2025 23:59:35	Tarea terminada
+20/07/2025 23:59:35	Descargando
+20/07/2025 23:59:41	Descargado
+20/07/2025 23:59:41	Guardian Iniciado
+20/07/2025 23:59:41	AutoActualizador iniciado
+20/07/2025 23:59:41	Conexiones creadas
+20/07/2025 23:59:41	Configuraciones iniciales cargadas
+20/07/2025 23:59:41	Creando Hilos
+20/07/2025 23:59:41	Hilo en cola
+20/07/2025 23:59:41	Hilo de Alertas Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Alertas Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Tickets Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Sincronizacion Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Sincronizacion Acum CreadoCreado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo en cola
+20/07/2025 23:59:42	Hilo de Acumulados Creado
+20/07/2025 23:59:42	Hilo de Resurtido Creado
+20/07/2025 23:59:43	Hilo en cola
+20/07/2025 23:59:43	Hilo de Acumulados Creado
+20/07/2025 23:59:43	Termina Timer Inicial
+20/07/2025 23:59:43	B FIN
+20/07/2025 23:59:43	Auto Actualzar
+20/07/2025 23:59:43	Esperando siguiente ejeucion de autoactualizar

@@ -1,0 +1,529 @@
+19/05/2025 16:39:50	********** INICIA APLICACION **********
+19/05/2025 16:39:50	A1
+19/05/2025 16:39:50	Esperando para iniciar 5 segundos
+19/05/2025 16:39:50	A2
+19/05/2025 16:39:50	A3
+19/05/2025 16:39:50	A4
+19/05/2025 16:39:50	T1
+19/05/2025 16:39:50	T2
+19/05/2025 16:39:50	A FIN
+19/05/2025 16:39:55	B1
+19/05/2025 16:39:55	B2
+19/05/2025 16:39:55	Creando hilos
+19/05/2025 16:39:55	Inicializando la configuracion
+19/05/2025 16:39:55	Validar el archivo de conexion TNSNAMES
+19/05/2025 16:39:55	Creando conexiones
+19/05/2025 16:39:55	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+19/05/2025 16:39:55	La tabla TJM_JSON_TEMP ya existe
+19/05/2025 16:39:55	Descargfar guardian
+19/05/2025 16:39:55	Tarea terminada
+19/05/2025 16:39:55	Descargando
+19/05/2025 16:40:04	Descargado
+19/05/2025 16:40:04	Guardian Iniciado
+19/05/2025 16:40:04	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+19/05/2025 16:40:04	No se encontro el archivo de configuracion de base de datos de firebird
+19/05/2025 16:40:04	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+19/05/2025 16:40:04	No se encontro el archivo de configuracion de base de datos de firebird
+19/05/2025 16:40:04	AutoActualizador iniciado
+19/05/2025 16:40:04	Conexiones creadas
+19/05/2025 16:40:04	Configuraciones iniciales cargadas
+19/05/2025 16:40:04	Creando Hilos
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Alertas Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Tickets Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Sincronizacion Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Hilo de Resurtido Creado
+19/05/2025 16:40:04	Hilo en cola
+19/05/2025 16:40:04	Hilo de Acumulados Creado
+19/05/2025 16:40:04	Termina Timer Inicial
+19/05/2025 16:40:04	B FIN
+19/05/2025 16:40:04	Auto Actualzar
+19/05/2025 16:40:04	Esperando siguiente ejeucion de autoactualizar
+19/05/2025 16:40:24	Inicia proceso gestion de hilos
+19/05/2025 16:40:24	Monitoreo de hilos
+19/05/2025 16:40:24	Ultima interaccion actualizada
+19/05/2025 16:40:24	Cargando configuracion actual de cada hilos
+19/05/2025 16:40:25	Termina carfa de configuracion de cada hilo
+19/05/2025 16:40:25	Inicia ciclo procesamiento de cada hilo
+19/05/2025 16:40:25	Termina ciclo procesamiento de cada hilo
+19/05/2025 16:40:25	Termina hilo gestion de hilos
+19/05/2025 16:40:45	Inicia proceso gestion de hilos
+19/05/2025 16:40:45	Monitoreo de hilos
+19/05/2025 16:40:45	Ultima interaccion actualizada
+19/05/2025 16:40:45	Cargando configuracion actual de cada hilos
+19/05/2025 16:40:45	Termina carfa de configuracion de cada hilo
+19/05/2025 16:40:45	Inicia ciclo procesamiento de cada hilo
+19/05/2025 16:40:45	Termina ciclo procesamiento de cada hilo
+19/05/2025 16:40:45	Termina hilo gestion de hilos
+19/05/2025 16:41:04	Inicinado actualizacion de conteo
+19/05/2025 16:41:04	Obteniendo informacion de conteo de: 2025-05-15
+19/05/2025 16:41:12	admin:Demor00txx
+19/05/2025 16:42:17	********** INICIA APLICACION **********
+19/05/2025 16:42:17	A1
+19/05/2025 16:42:17	Esperando para iniciar 5 segundos
+19/05/2025 16:42:17	A2
+19/05/2025 16:42:17	A3
+19/05/2025 16:42:17	A4
+19/05/2025 16:42:17	T1
+19/05/2025 16:42:17	T2
+19/05/2025 16:42:17	A FIN
+19/05/2025 16:42:22	B1
+19/05/2025 16:42:22	B2
+19/05/2025 16:42:22	Creando hilos
+19/05/2025 16:42:22	Inicializando la configuracion
+19/05/2025 16:42:22	Validar el archivo de conexion TNSNAMES
+19/05/2025 16:42:22	Creando conexiones
+19/05/2025 16:42:22	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+19/05/2025 16:42:22	La tabla TJM_JSON_TEMP ya existe
+19/05/2025 16:42:22	Descargfar guardian
+19/05/2025 16:42:22	Tarea terminada
+19/05/2025 16:42:22	Descargando
+19/05/2025 16:42:26	Descargado
+19/05/2025 16:42:26	Guardian Iniciado
+19/05/2025 16:42:26	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+19/05/2025 16:42:26	No se encontro el archivo de configuracion de base de datos de firebird
+19/05/2025 16:42:26	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+19/05/2025 16:42:26	No se encontro el archivo de configuracion de base de datos de firebird
+19/05/2025 16:42:26	AutoActualizador iniciado
+19/05/2025 16:42:26	Conexiones creadas
+19/05/2025 16:42:26	Configuraciones iniciales cargadas
+19/05/2025 16:42:26	Creando Hilos
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Alertas Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Tickets Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Sincronizacion Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Hilo de Resurtido Creado
+19/05/2025 16:42:26	Hilo en cola
+19/05/2025 16:42:26	Hilo de Acumulados Creado
+19/05/2025 16:42:26	Termina Timer Inicial
+19/05/2025 16:42:26	B FIN
+19/05/2025 16:42:26	Auto Actualzar
+19/05/2025 16:42:26	Esperando siguiente ejeucion de autoactualizar
+19/05/2025 16:42:46	Inicia proceso gestion de hilos
+19/05/2025 16:42:46	Monitoreo de hilos
+19/05/2025 16:42:46	Ultima interaccion actualizada
+19/05/2025 16:42:46	Cargando configuracion actual de cada hilos
+19/05/2025 16:42:47	Termina carfa de configuracion de cada hilo
+19/05/2025 16:42:47	Inicia ciclo procesamiento de cada hilo
+19/05/2025 16:42:47	Termina ciclo procesamiento de cada hilo
+19/05/2025 16:42:47	Termina hilo gestion de hilos
+19/05/2025 16:43:07	Inicia proceso gestion de hilos
+19/05/2025 16:43:07	Monitoreo de hilos
+19/05/2025 16:43:07	Ultima interaccion actualizada
+19/05/2025 16:43:07	Cargando configuracion actual de cada hilos
+19/05/2025 16:43:07	Termina carfa de configuracion de cada hilo
+19/05/2025 16:43:07	Inicia ciclo procesamiento de cada hilo
+19/05/2025 16:43:07	Termina ciclo procesamiento de cada hilo
+19/05/2025 16:43:07	Termina hilo gestion de hilos
+19/05/2025 16:43:26	Inicinado actualizacion de conteo
+19/05/2025 16:43:26	Obteniendo informacion de conteo de: 2025-05-15
+19/05/2025 16:44:09	admin:C0ntaP3r$0IA
+19/05/2025 20:03:53	********** INICIA APLICACION **********
+19/05/2025 20:03:53	A1
+19/05/2025 20:03:53	Esperando para iniciar 5 segundos
+19/05/2025 20:03:53	A2
+19/05/2025 20:03:53	A3
+19/05/2025 20:03:53	A4
+19/05/2025 20:03:53	T1
+19/05/2025 20:03:53	T2
+19/05/2025 20:03:54	A FIN
+19/05/2025 20:03:58	B1
+19/05/2025 20:03:58	B2
+19/05/2025 20:03:58	Creando hilos
+19/05/2025 20:03:58	Inicializando la configuracion
+19/05/2025 20:03:58	Validar el archivo de conexion TNSNAMES
+19/05/2025 20:03:58	Creando conexiones
+19/05/2025 20:03:59	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+19/05/2025 20:03:59	La tabla TJM_JSON_TEMP ya existe
+19/05/2025 20:03:59	Descargfar guardian
+19/05/2025 20:03:59	Tarea terminada
+19/05/2025 20:03:59	Descargando
+19/05/2025 20:04:01	Descargado
+19/05/2025 20:04:01	Guardian Iniciado
+19/05/2025 20:04:01	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+19/05/2025 20:04:01	No se encontro el archivo de configuracion de base de datos de firebird
+19/05/2025 20:04:01	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+19/05/2025 20:04:01	No se encontro el archivo de configuracion de base de datos de firebird
+19/05/2025 20:04:01	AutoActualizador iniciado
+19/05/2025 20:04:01	Conexiones creadas
+19/05/2025 20:04:01	Configuraciones iniciales cargadas
+19/05/2025 20:04:01	Creando Hilos
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Alertas Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Tickets Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Sincronizacion Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Hilo de Resurtido Creado
+19/05/2025 20:04:01	Hilo en cola
+19/05/2025 20:04:01	Hilo de Acumulados Creado
+19/05/2025 20:04:01	Termina Timer Inicial
+19/05/2025 20:04:01	B FIN
+19/05/2025 20:04:01	Auto Actualzar
+19/05/2025 20:04:01	Esperando siguiente ejeucion de autoactualizar
+19/05/2025 20:04:21	Inicia proceso gestion de hilos
+19/05/2025 20:04:21	Monitoreo de hilos
+19/05/2025 20:04:21	Ultima interaccion actualizada
+19/05/2025 20:04:21	Cargando configuracion actual de cada hilos
+19/05/2025 20:04:22	Termina carfa de configuracion de cada hilo
+19/05/2025 20:04:22	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:04:22	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:04:22	Termina hilo gestion de hilos
+19/05/2025 20:04:42	Inicia proceso gestion de hilos
+19/05/2025 20:04:42	Monitoreo de hilos
+19/05/2025 20:04:42	Ultima interaccion actualizada
+19/05/2025 20:04:42	Cargando configuracion actual de cada hilos
+19/05/2025 20:04:42	Termina carfa de configuracion de cada hilo
+19/05/2025 20:04:42	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:04:42	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:04:42	Termina hilo gestion de hilos
+19/05/2025 20:05:01	Inicinado actualizacion de conteo
+19/05/2025 20:05:01	Obteniendo informacion de conteo de: 2025-05-15
+19/05/2025 20:05:08	admin:C0ntaP3r$0IA
+19/05/2025 20:06:03	Obteniendo informacion de conteo de: 2025-05-16
+19/05/2025 20:06:05	admin:C0ntaP3r$0IA
+19/05/2025 20:06:06	Obteniendo informacion de conteo de: 2025-05-17
+19/05/2025 20:06:06	admin:C0ntaP3r$0IA
+19/05/2025 20:06:07	Obteniendo informacion de conteo de: 2025-05-18
+19/05/2025 20:06:07	admin:C0ntaP3r$0IA
+19/05/2025 20:06:07	Obteniendo informacion de conteo de: 2025-05-19
+19/05/2025 20:06:07	admin:C0ntaP3r$0IA
+19/05/2025 20:06:08	INICIA SINCRONIZACION DE CONTEO
+19/05/2025 20:06:40	TERMINAL SINCRONIZACION DE CONTEO
+19/05/2025 20:06:40	Inicia proceso gestion de hilos
+19/05/2025 20:06:40	Monitoreo de hilos
+19/05/2025 20:06:40	Ultima interaccion actualizada
+19/05/2025 20:06:40	Cargando configuracion actual de cada hilos
+19/05/2025 20:06:41	Termina carfa de configuracion de cada hilo
+19/05/2025 20:06:41	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:06:41	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:06:41	Termina hilo gestion de hilos
+19/05/2025 20:07:01	Inicia proceso gestion de hilos
+19/05/2025 20:07:01	Monitoreo de hilos
+19/05/2025 20:07:01	Ultima interaccion actualizada
+19/05/2025 20:07:01	Cargando configuracion actual de cada hilos
+19/05/2025 20:07:01	Termina carfa de configuracion de cada hilo
+19/05/2025 20:07:01	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:07:01	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:07:01	Termina hilo gestion de hilos
+19/05/2025 20:07:21	Inicia proceso gestion de hilos
+19/05/2025 20:07:21	Monitoreo de hilos
+19/05/2025 20:07:21	Ultima interaccion actualizada
+19/05/2025 20:07:21	Cargando configuracion actual de cada hilos
+19/05/2025 20:07:22	Termina carfa de configuracion de cada hilo
+19/05/2025 20:07:22	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:07:22	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:07:22	Termina hilo gestion de hilos
+19/05/2025 20:07:42	Inicia proceso gestion de hilos
+19/05/2025 20:07:42	Monitoreo de hilos
+19/05/2025 20:07:42	Ultima interaccion actualizada
+19/05/2025 20:07:42	Cargando configuracion actual de cada hilos
+19/05/2025 20:07:42	Termina carfa de configuracion de cada hilo
+19/05/2025 20:07:42	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:07:42	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:07:42	Termina hilo gestion de hilos
+19/05/2025 20:08:02	Inicia proceso gestion de hilos
+19/05/2025 20:08:02	Monitoreo de hilos
+19/05/2025 20:08:02	Ultima interaccion actualizada
+19/05/2025 20:08:02	Cargando configuracion actual de cada hilos
+19/05/2025 20:08:03	Termina carfa de configuracion de cada hilo
+19/05/2025 20:08:03	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:08:03	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:08:03	Termina hilo gestion de hilos
+19/05/2025 20:08:23	Inicia proceso gestion de hilos
+19/05/2025 20:08:23	Monitoreo de hilos
+19/05/2025 20:08:23	Ultima interaccion actualizada
+19/05/2025 20:08:23	Cargando configuracion actual de cada hilos
+19/05/2025 20:08:23	Termina carfa de configuracion de cada hilo
+19/05/2025 20:08:23	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:08:23	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:08:23	Termina hilo gestion de hilos
+19/05/2025 20:08:43	Inicia proceso gestion de hilos
+19/05/2025 20:08:43	Monitoreo de hilos
+19/05/2025 20:08:43	Ultima interaccion actualizada
+19/05/2025 20:08:43	Cargando configuracion actual de cada hilos
+19/05/2025 20:08:44	Termina carfa de configuracion de cada hilo
+19/05/2025 20:08:44	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:08:44	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:08:44	Termina hilo gestion de hilos
+19/05/2025 20:09:01	Validacion de version
+19/05/2025 20:09:01	No hay versiones nuevas
+19/05/2025 20:09:04	Inicia proceso gestion de hilos
+19/05/2025 20:09:04	Monitoreo de hilos
+19/05/2025 20:09:04	Ultima interaccion actualizada
+19/05/2025 20:09:04	Cargando configuracion actual de cada hilos
+19/05/2025 20:09:04	Termina carfa de configuracion de cada hilo
+19/05/2025 20:09:04	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:09:04	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:09:04	Termina hilo gestion de hilos
+19/05/2025 20:09:24	Inicia proceso gestion de hilos
+19/05/2025 20:09:24	Monitoreo de hilos
+19/05/2025 20:09:24	Ultima interaccion actualizada
+19/05/2025 20:09:24	Cargando configuracion actual de cada hilos
+19/05/2025 20:09:25	Termina carfa de configuracion de cada hilo
+19/05/2025 20:09:25	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:09:25	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:09:25	Termina hilo gestion de hilos
+19/05/2025 20:09:45	Inicia proceso gestion de hilos
+19/05/2025 20:09:45	Monitoreo de hilos
+19/05/2025 20:09:45	Ultima interaccion actualizada
+19/05/2025 20:09:45	Cargando configuracion actual de cada hilos
+19/05/2025 20:09:45	Termina carfa de configuracion de cada hilo
+19/05/2025 20:09:45	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:09:45	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:09:45	Termina hilo gestion de hilos
+19/05/2025 20:10:05	Inicia proceso gestion de hilos
+19/05/2025 20:10:05	Monitoreo de hilos
+19/05/2025 20:10:05	Ultima interaccion actualizada
+19/05/2025 20:10:05	Cargando configuracion actual de cada hilos
+19/05/2025 20:10:06	Termina carfa de configuracion de cada hilo
+19/05/2025 20:10:06	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:10:06	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:10:06	Termina hilo gestion de hilos
+19/05/2025 20:10:26	Inicia proceso gestion de hilos
+19/05/2025 20:10:26	Monitoreo de hilos
+19/05/2025 20:10:26	Ultima interaccion actualizada
+19/05/2025 20:10:26	Cargando configuracion actual de cada hilos
+19/05/2025 20:10:26	Termina carfa de configuracion de cada hilo
+19/05/2025 20:10:26	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:10:26	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:10:26	Termina hilo gestion de hilos
+19/05/2025 20:10:46	Inicia proceso gestion de hilos
+19/05/2025 20:10:46	Monitoreo de hilos
+19/05/2025 20:10:47	Ultima interaccion actualizada
+19/05/2025 20:10:47	Cargando configuracion actual de cada hilos
+19/05/2025 20:10:47	Termina carfa de configuracion de cada hilo
+19/05/2025 20:10:47	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:10:47	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:10:47	Termina hilo gestion de hilos
+19/05/2025 20:11:07	Inicia proceso gestion de hilos
+19/05/2025 20:11:07	Monitoreo de hilos
+19/05/2025 20:11:07	Ultima interaccion actualizada
+19/05/2025 20:11:07	Cargando configuracion actual de cada hilos
+19/05/2025 20:11:08	Termina carfa de configuracion de cada hilo
+19/05/2025 20:11:08	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:11:08	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:11:08	Termina hilo gestion de hilos
+19/05/2025 20:11:28	Inicia proceso gestion de hilos
+19/05/2025 20:11:28	Monitoreo de hilos
+19/05/2025 20:11:28	Ultima interaccion actualizada
+19/05/2025 20:11:28	Cargando configuracion actual de cada hilos
+19/05/2025 20:11:28	Termina carfa de configuracion de cada hilo
+19/05/2025 20:11:28	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:11:28	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:11:28	Termina hilo gestion de hilos
+19/05/2025 20:11:48	Inicia proceso gestion de hilos
+19/05/2025 20:11:48	Monitoreo de hilos
+19/05/2025 20:11:48	Ultima interaccion actualizada
+19/05/2025 20:11:48	Cargando configuracion actual de cada hilos
+19/05/2025 20:11:49	Termina carfa de configuracion de cada hilo
+19/05/2025 20:11:49	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:11:49	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:11:49	Termina hilo gestion de hilos
+19/05/2025 20:12:09	Inicia proceso gestion de hilos
+19/05/2025 20:12:09	Monitoreo de hilos
+19/05/2025 20:12:09	Ultima interaccion actualizada
+19/05/2025 20:12:09	Cargando configuracion actual de cada hilos
+19/05/2025 20:12:09	Termina carfa de configuracion de cada hilo
+19/05/2025 20:12:09	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:12:09	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:12:09	Termina hilo gestion de hilos
+19/05/2025 20:12:29	Inicia proceso gestion de hilos
+19/05/2025 20:12:29	Monitoreo de hilos
+19/05/2025 20:12:29	Ultima interaccion actualizada
+19/05/2025 20:12:29	Cargando configuracion actual de cada hilos
+19/05/2025 20:12:30	Termina carfa de configuracion de cada hilo
+19/05/2025 20:12:30	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:12:30	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:12:30	Termina hilo gestion de hilos
+19/05/2025 20:12:50	Inicia proceso gestion de hilos
+19/05/2025 20:12:50	Monitoreo de hilos
+19/05/2025 20:12:50	Ultima interaccion actualizada
+19/05/2025 20:12:50	Cargando configuracion actual de cada hilos
+19/05/2025 20:12:50	Termina carfa de configuracion de cada hilo
+19/05/2025 20:12:50	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:12:50	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:12:50	Termina hilo gestion de hilos
+19/05/2025 20:13:10	Inicia proceso gestion de hilos
+19/05/2025 20:13:10	Monitoreo de hilos
+19/05/2025 20:13:10	Ultima interaccion actualizada
+19/05/2025 20:13:10	Cargando configuracion actual de cada hilos
+19/05/2025 20:13:11	Termina carfa de configuracion de cada hilo
+19/05/2025 20:13:11	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:13:11	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:13:11	Termina hilo gestion de hilos
+19/05/2025 20:13:31	Inicia proceso gestion de hilos
+19/05/2025 20:13:31	Monitoreo de hilos
+19/05/2025 20:13:31	Ultima interaccion actualizada
+19/05/2025 20:13:31	Cargando configuracion actual de cada hilos
+19/05/2025 20:13:31	Termina carfa de configuracion de cada hilo
+19/05/2025 20:13:31	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:13:31	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:13:31	Termina hilo gestion de hilos
+19/05/2025 20:13:51	Inicia proceso gestion de hilos
+19/05/2025 20:13:51	Monitoreo de hilos
+19/05/2025 20:13:51	Ultima interaccion actualizada
+19/05/2025 20:13:51	Cargando configuracion actual de cada hilos
+19/05/2025 20:13:52	Termina carfa de configuracion de cada hilo
+19/05/2025 20:13:52	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:13:52	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:13:52	Termina hilo gestion de hilos
+19/05/2025 20:14:01	Validacion de version
+19/05/2025 20:14:01	No hay versiones nuevas
+19/05/2025 20:14:12	Inicia proceso gestion de hilos
+19/05/2025 20:14:12	Monitoreo de hilos
+19/05/2025 20:14:12	Ultima interaccion actualizada
+19/05/2025 20:14:12	Cargando configuracion actual de cada hilos
+19/05/2025 20:14:12	Termina carfa de configuracion de cada hilo
+19/05/2025 20:14:12	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:14:12	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:14:12	Termina hilo gestion de hilos
+19/05/2025 20:14:32	Inicia proceso gestion de hilos
+19/05/2025 20:14:32	Monitoreo de hilos
+19/05/2025 20:14:33	Ultima interaccion actualizada
+19/05/2025 20:14:33	Cargando configuracion actual de cada hilos
+19/05/2025 20:14:33	Termina carfa de configuracion de cada hilo
+19/05/2025 20:14:33	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:14:33	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:14:33	Termina hilo gestion de hilos
+19/05/2025 20:14:53	Inicia proceso gestion de hilos
+19/05/2025 20:14:53	Monitoreo de hilos
+19/05/2025 20:14:53	Ultima interaccion actualizada
+19/05/2025 20:14:53	Cargando configuracion actual de cada hilos
+19/05/2025 20:14:54	Termina carfa de configuracion de cada hilo
+19/05/2025 20:14:54	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:14:54	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:14:54	Termina hilo gestion de hilos
+19/05/2025 20:15:14	Inicia proceso gestion de hilos
+19/05/2025 20:15:14	Monitoreo de hilos
+19/05/2025 20:15:14	Ultima interaccion actualizada
+19/05/2025 20:15:14	Cargando configuracion actual de cada hilos
+19/05/2025 20:15:14	Termina carfa de configuracion de cada hilo
+19/05/2025 20:15:14	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:15:14	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:15:14	Termina hilo gestion de hilos
+19/05/2025 20:15:34	Inicia proceso gestion de hilos
+19/05/2025 20:15:34	Monitoreo de hilos
+19/05/2025 20:15:34	Ultima interaccion actualizada
+19/05/2025 20:15:34	Cargando configuracion actual de cada hilos
+19/05/2025 20:15:35	Termina carfa de configuracion de cada hilo
+19/05/2025 20:15:35	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:15:35	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:15:35	Termina hilo gestion de hilos
+19/05/2025 20:15:55	Inicia proceso gestion de hilos
+19/05/2025 20:15:55	Monitoreo de hilos
+19/05/2025 20:15:55	Ultima interaccion actualizada
+19/05/2025 20:15:55	Cargando configuracion actual de cada hilos
+19/05/2025 20:15:55	Termina carfa de configuracion de cada hilo
+19/05/2025 20:15:55	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:15:55	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:15:55	Termina hilo gestion de hilos
+19/05/2025 20:16:15	Inicia proceso gestion de hilos
+19/05/2025 20:16:15	Monitoreo de hilos
+19/05/2025 20:16:15	Ultima interaccion actualizada
+19/05/2025 20:16:15	Cargando configuracion actual de cada hilos
+19/05/2025 20:16:16	Termina carfa de configuracion de cada hilo
+19/05/2025 20:16:16	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:16:16	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:16:16	Termina hilo gestion de hilos
+19/05/2025 20:16:36	Inicia proceso gestion de hilos
+19/05/2025 20:16:36	Monitoreo de hilos
+19/05/2025 20:16:36	Ultima interaccion actualizada
+19/05/2025 20:16:36	Cargando configuracion actual de cada hilos
+19/05/2025 20:16:36	Termina carfa de configuracion de cada hilo
+19/05/2025 20:16:36	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:16:36	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:16:36	Termina hilo gestion de hilos
+19/05/2025 20:16:56	Inicia proceso gestion de hilos
+19/05/2025 20:16:56	Monitoreo de hilos
+19/05/2025 20:16:56	Ultima interaccion actualizada
+19/05/2025 20:16:56	Cargando configuracion actual de cada hilos
+19/05/2025 20:16:57	Termina carfa de configuracion de cada hilo
+19/05/2025 20:16:57	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:16:57	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:16:57	Termina hilo gestion de hilos
+19/05/2025 20:17:17	Inicia proceso gestion de hilos
+19/05/2025 20:17:17	Monitoreo de hilos
+19/05/2025 20:17:17	Ultima interaccion actualizada
+19/05/2025 20:17:17	Cargando configuracion actual de cada hilos
+19/05/2025 20:17:17	Termina carfa de configuracion de cada hilo
+19/05/2025 20:17:17	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:17:17	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:17:17	Termina hilo gestion de hilos
+19/05/2025 20:17:37	Inicia proceso gestion de hilos
+19/05/2025 20:17:37	Monitoreo de hilos
+19/05/2025 20:17:37	Ultima interaccion actualizada
+19/05/2025 20:17:37	Cargando configuracion actual de cada hilos
+19/05/2025 20:17:38	Termina carfa de configuracion de cada hilo
+19/05/2025 20:17:38	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:17:38	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:17:38	Termina hilo gestion de hilos
+19/05/2025 20:17:58	Inicia proceso gestion de hilos
+19/05/2025 20:17:58	Monitoreo de hilos
+19/05/2025 20:17:58	Ultima interaccion actualizada
+19/05/2025 20:17:58	Cargando configuracion actual de cada hilos
+19/05/2025 20:17:58	Termina carfa de configuracion de cada hilo
+19/05/2025 20:17:58	Inicia ciclo procesamiento de cada hilo
+19/05/2025 20:17:58	Termina ciclo procesamiento de cada hilo
+19/05/2025 20:17:58	Termina hilo gestion de hilos

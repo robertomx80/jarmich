@@ -1,0 +1,1328 @@
+07/11/2025 14:29:07	********** INICIA APLICACION **********
+07/11/2025 14:29:07	A1
+07/11/2025 14:29:07	Esperando para iniciar 5 segundos
+07/11/2025 14:29:07	A2
+07/11/2025 14:29:07	A3
+07/11/2025 14:29:07	A4
+07/11/2025 14:29:07	T1
+07/11/2025 14:29:07	T2
+07/11/2025 14:29:07	A FIN
+07/11/2025 14:29:12	B1
+07/11/2025 14:29:12	B2
+07/11/2025 14:29:12	Creando hilos
+07/11/2025 14:29:12	Inicializando la configuracion
+07/11/2025 14:29:12	Validar el archivo de conexion TNSNAMES
+07/11/2025 14:29:12	Creando conexiones
+07/11/2025 14:29:12	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+07/11/2025 14:29:13	La tabla TJM_JSON_TEMP ya existe
+07/11/2025 14:29:13	Descargfar guardian
+07/11/2025 14:29:13	Tarea terminada
+07/11/2025 14:29:13	Descargando
+07/11/2025 14:29:15	Descargado
+07/11/2025 14:29:15	Guardian Iniciado
+07/11/2025 14:29:15	AutoActualizador iniciado
+07/11/2025 14:29:15	Conexiones creadas
+07/11/2025 14:29:15	Configuraciones iniciales cargadas
+07/11/2025 14:29:15	Creando Hilos
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Alertas Creado
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Alertas Creado
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Tickets Creado
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Acumulados Creado
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Sincronizacion Creado
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Sincronizacion Acum CreadoCreado
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Acumulados Creado
+07/11/2025 14:29:15	Hilo en cola
+07/11/2025 14:29:15	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo de Resurtido Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Acumulados Creado
+07/11/2025 14:29:16	Hilo en cola
+07/11/2025 14:29:16	Hilo de Alertas Creado
+07/11/2025 14:29:16	Termina Timer Inicial
+07/11/2025 14:29:16	B FIN
+07/11/2025 14:29:16	Auto Actualzar
+07/11/2025 14:29:16	Esperando siguiente ejeucion de autoactualizar
+07/11/2025 14:29:36	Inicia proceso gestion de hilos
+07/11/2025 14:29:36	Monitoreo de hilos
+07/11/2025 14:29:36	Ultima interaccion actualizada
+07/11/2025 14:29:36	Cargando configuracion actual de cada hilos
+07/11/2025 14:29:37	Termina carga de configuracion de cada hilo
+07/11/2025 14:29:37	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:29:37	Hilo Alertas
+07/11/2025 14:29:37	Hilo Eventos
+07/11/2025 14:29:37	Hillo Tickets
+07/11/2025 14:29:37	Hilo Acumulados
+07/11/2025 14:29:37	Hilo Cierres
+07/11/2025 14:29:37	Hilo Campañas
+07/11/2025 14:29:37	Hilo Documentosm de pago
+07/11/2025 14:29:37	Hilo Posciones hoy
+07/11/2025 14:29:37	Hilo Olimpiadas
+07/11/2025 14:29:37	Hilo Egresos
+07/11/2025 14:29:37	Hilo Resurtido
+07/11/2025 14:29:37	Hilo Abasto
+07/11/2025 14:29:37	Hilo Agente
+07/11/2025 14:29:37	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:29:37	Termina hilo gestion de hilos
+07/11/2025 14:29:37	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+07/11/2025 14:29:38	Terminando hilo TSincroAbasto
+07/11/2025 14:29:50	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+07/11/2025 14:29:57	Inicia proceso gestion de hilos
+07/11/2025 14:29:57	Monitoreo de hilos
+07/11/2025 14:29:57	Ultima interaccion actualizada
+07/11/2025 14:29:57	Cargando configuracion actual de cada hilos
+07/11/2025 14:30:00	Termina carga de configuracion de cada hilo
+07/11/2025 14:30:00	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:30:00	Hilo Alertas
+07/11/2025 14:30:01	Hilo Eventos
+07/11/2025 14:30:01	Hillo Tickets
+07/11/2025 14:30:01	Hilo Acumulados
+07/11/2025 14:30:01	Hilo Cierres
+07/11/2025 14:30:01	Hilo Campañas
+07/11/2025 14:30:01	Hilo Documentosm de pago
+07/11/2025 14:30:01	Hilo Posciones hoy
+07/11/2025 14:30:01	Hilo Olimpiadas
+07/11/2025 14:30:01	Hilo Egresos
+07/11/2025 14:30:01	Hilo Resurtido
+07/11/2025 14:30:01	Hilo Abasto
+07/11/2025 14:30:01	Hilo Agente
+07/11/2025 14:30:01	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:30:01	Termina hilo gestion de hilos
+07/11/2025 14:30:15	Inicinado actualizacion de conteo
+07/11/2025 14:30:15	Obteniendo informacion de conteo de: 2025-11-07
+07/11/2025 14:30:16	INICIA SINCRONIZACION DE CONTEO
+07/11/2025 14:30:28	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 14:30:38	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 14:34:03	********** INICIA APLICACION **********
+07/11/2025 14:34:03	A1
+07/11/2025 14:34:03	Esperando para iniciar 5 segundos
+07/11/2025 14:34:03	A2
+07/11/2025 14:34:03	A3
+07/11/2025 14:34:03	A4
+07/11/2025 14:34:03	T1
+07/11/2025 14:34:03	T2
+07/11/2025 14:34:03	A FIN
+07/11/2025 14:34:08	B1
+07/11/2025 14:34:08	B2
+07/11/2025 14:34:08	Creando hilos
+07/11/2025 14:34:08	Inicializando la configuracion
+07/11/2025 14:34:08	Validar el archivo de conexion TNSNAMES
+07/11/2025 14:34:08	Creando conexiones
+07/11/2025 14:34:09	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+07/11/2025 14:34:09	La tabla TJM_JSON_TEMP ya existe
+07/11/2025 14:34:09	Descargfar guardian
+07/11/2025 14:34:09	Tarea terminada
+07/11/2025 14:34:09	Descargando
+07/11/2025 14:34:10	Descargado
+07/11/2025 14:34:10	Guardian Iniciado
+07/11/2025 14:34:10	AutoActualizador iniciado
+07/11/2025 14:34:10	Conexiones creadas
+07/11/2025 14:34:11	Configuraciones iniciales cargadas
+07/11/2025 14:34:11	Creando Hilos
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Alertas Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Alertas Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Tickets Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Sincronizacion Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Sincronizacion Acum CreadoCreado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:11	Hilo en cola
+07/11/2025 14:34:11	Hilo de Acumulados Creado
+07/11/2025 14:34:12	Hilo en cola
+07/11/2025 14:34:12	Hilo de Acumulados Creado
+07/11/2025 14:34:12	Hilo de Resurtido Creado
+07/11/2025 14:34:12	Hilo en cola
+07/11/2025 14:34:12	Hilo de Acumulados Creado
+07/11/2025 14:34:12	Hilo en cola
+07/11/2025 14:34:12	Hilo de Alertas Creado
+07/11/2025 14:34:12	Termina Timer Inicial
+07/11/2025 14:34:12	B FIN
+07/11/2025 14:34:12	Auto Actualzar
+07/11/2025 14:34:12	Esperando siguiente ejeucion de autoactualizar
+07/11/2025 14:34:32	Inicia proceso gestion de hilos
+07/11/2025 14:34:32	Monitoreo de hilos
+07/11/2025 14:34:32	Ultima interaccion actualizada
+07/11/2025 14:34:32	Cargando configuracion actual de cada hilos
+07/11/2025 14:34:32	Termina carga de configuracion de cada hilo
+07/11/2025 14:34:32	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:34:32	Hilo Alertas
+07/11/2025 14:34:33	Hilo Eventos
+07/11/2025 14:34:33	Hillo Tickets
+07/11/2025 14:34:33	Hilo Acumulados
+07/11/2025 14:34:33	Hilo Cierres
+07/11/2025 14:34:33	Hilo Campañas
+07/11/2025 14:34:33	Hilo Documentosm de pago
+07/11/2025 14:34:33	Hilo Posciones hoy
+07/11/2025 14:34:33	Hilo Olimpiadas
+07/11/2025 14:34:33	Hilo Egresos
+07/11/2025 14:34:33	Hilo Resurtido
+07/11/2025 14:34:33	Hilo Abasto
+07/11/2025 14:34:33	Hilo Agente
+07/11/2025 14:34:33	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:34:33	Termina hilo gestion de hilos
+07/11/2025 14:34:33	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+07/11/2025 14:34:33	Terminando hilo TSincroAbasto
+07/11/2025 14:34:45	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+07/11/2025 14:34:53	Inicia proceso gestion de hilos
+07/11/2025 14:34:53	Monitoreo de hilos
+07/11/2025 14:34:54	Ultima interaccion actualizada
+07/11/2025 14:34:54	Cargando configuracion actual de cada hilos
+07/11/2025 14:34:56	Termina carga de configuracion de cada hilo
+07/11/2025 14:34:56	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:34:56	Hilo Alertas
+07/11/2025 14:34:56	Hilo Eventos
+07/11/2025 14:34:56	Hillo Tickets
+07/11/2025 14:34:56	Hilo Acumulados
+07/11/2025 14:34:56	Hilo Cierres
+07/11/2025 14:34:56	Hilo Campañas
+07/11/2025 14:34:56	Hilo Documentosm de pago
+07/11/2025 14:34:56	Hilo Posciones hoy
+07/11/2025 14:34:56	Hilo Olimpiadas
+07/11/2025 14:34:56	Hilo Egresos
+07/11/2025 14:34:56	Hilo Resurtido
+07/11/2025 14:34:56	Hilo Abasto
+07/11/2025 14:34:56	Hilo Agente
+07/11/2025 14:34:56	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:34:56	Termina hilo gestion de hilos
+07/11/2025 14:35:11	Inicinado actualizacion de conteo
+07/11/2025 14:35:11	Obteniendo informacion de conteo de: 2025-11-07
+07/11/2025 14:35:11	Ocurrio un error al consultar las camaras disponibles: Field 'CADO_ID' not foundselect * from TCAMARA_CONTEO
+
+07/11/2025 14:35:11	INICIA SINCRONIZACION DE CONTEO
+07/11/2025 14:35:24	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 14:35:45	********** INICIA APLICACION **********
+07/11/2025 14:35:45	A1
+07/11/2025 14:35:45	Esperando para iniciar 5 segundos
+07/11/2025 14:35:45	A2
+07/11/2025 14:35:45	A3
+07/11/2025 14:35:45	A4
+07/11/2025 14:35:45	T1
+07/11/2025 14:35:45	T2
+07/11/2025 14:35:45	A FIN
+07/11/2025 14:35:50	B1
+07/11/2025 14:35:50	B2
+07/11/2025 14:35:50	Creando hilos
+07/11/2025 14:35:50	Inicializando la configuracion
+07/11/2025 14:35:50	Validar el archivo de conexion TNSNAMES
+07/11/2025 14:35:50	Creando conexiones
+07/11/2025 14:35:50	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+07/11/2025 14:35:50	La tabla TJM_JSON_TEMP ya existe
+07/11/2025 14:35:50	Descargfar guardian
+07/11/2025 14:35:50	Tarea terminada
+07/11/2025 14:35:50	Descargando
+07/11/2025 14:35:52	Descargado
+07/11/2025 14:35:52	Guardian Iniciado
+07/11/2025 14:35:52	AutoActualizador iniciado
+07/11/2025 14:35:52	Conexiones creadas
+07/11/2025 14:35:52	No se puede conectar a la base SISTEMA: Error al conectar con la base SISTEMA: no permission for read-write access to database SISTEMA
+07/11/2025 14:35:52	Id de sitio no disponible
+07/11/2025 14:35:52	El valor de la configuracion de intervalo de hilos no es valida
+07/11/2025 14:35:52	El valor del numero maximo de hilos no es valida
+07/11/2025 14:35:52	Termina Timer Inicial
+07/11/2025 14:35:52	B FIN
+07/11/2025 14:35:52	Auto Actualzar
+07/11/2025 14:35:52	Esperando siguiente ejeucion de autoactualizar
+07/11/2025 14:36:52	Inicinado actualizacion de conteo
+07/11/2025 14:36:52	Obteniendo informacion de conteo de: 2025-11-07
+07/11/2025 14:36:52	Obteniendo configuracion de camara : 1
+07/11/2025 14:36:52	Conteo por dia primer camara
+07/11/2025 14:36:52	Siguiente camara
+07/11/2025 14:36:52	INICIA SINCRONIZACION DE CONTEO
+07/11/2025 14:37:05	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 14:37:16	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 14:39:29	********** INICIA APLICACION **********
+07/11/2025 14:39:29	A1
+07/11/2025 14:39:29	Esperando para iniciar 5 segundos
+07/11/2025 14:39:29	A2
+07/11/2025 14:39:29	A3
+07/11/2025 14:39:30	A4
+07/11/2025 14:39:30	T1
+07/11/2025 14:39:30	T2
+07/11/2025 14:39:30	A FIN
+07/11/2025 14:39:35	B1
+07/11/2025 14:39:35	B2
+07/11/2025 14:39:35	Creando hilos
+07/11/2025 14:39:35	Inicializando la configuracion
+07/11/2025 14:39:35	Validar el archivo de conexion TNSNAMES
+07/11/2025 14:39:35	Creando conexiones
+07/11/2025 14:39:35	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+07/11/2025 14:39:35	La tabla TJM_JSON_TEMP ya existe
+07/11/2025 14:39:35	Descargfar guardian
+07/11/2025 14:39:35	Tarea terminada
+07/11/2025 14:39:35	Descargando
+07/11/2025 14:39:37	Descargado
+07/11/2025 14:39:37	Guardian Iniciado
+07/11/2025 14:39:37	AutoActualizador iniciado
+07/11/2025 14:39:37	Conexiones creadas
+07/11/2025 14:39:37	Configuraciones iniciales cargadas
+07/11/2025 14:39:37	Creando Hilos
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Alertas Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Alertas Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Tickets Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Acumulados Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Sincronizacion Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Sincronizacion Acum CreadoCreado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Acumulados Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Acumulados Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Acumulados Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Acumulados Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Acumulados Creado
+07/11/2025 14:39:37	Hilo en cola
+07/11/2025 14:39:37	Hilo de Acumulados Creado
+07/11/2025 14:39:38	Hilo en cola
+07/11/2025 14:39:38	Hilo de Acumulados Creado
+07/11/2025 14:39:38	Hilo en cola
+07/11/2025 14:39:38	Hilo de Acumulados Creado
+07/11/2025 14:39:38	Hilo de Resurtido Creado
+07/11/2025 14:39:38	Hilo en cola
+07/11/2025 14:39:38	Hilo de Acumulados Creado
+07/11/2025 14:39:38	Hilo en cola
+07/11/2025 14:39:38	Hilo de Alertas Creado
+07/11/2025 14:39:38	Termina Timer Inicial
+07/11/2025 14:39:38	B FIN
+07/11/2025 14:39:38	Auto Actualzar
+07/11/2025 14:39:38	Esperando siguiente ejeucion de autoactualizar
+07/11/2025 14:39:58	Inicia proceso gestion de hilos
+07/11/2025 14:39:58	Monitoreo de hilos
+07/11/2025 14:39:58	Ultima interaccion actualizada
+07/11/2025 14:39:58	Cargando configuracion actual de cada hilos
+07/11/2025 14:39:58	Termina carga de configuracion de cada hilo
+07/11/2025 14:39:58	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:39:59	Hilo Alertas
+07/11/2025 14:39:59	Hilo Eventos
+07/11/2025 14:39:59	Hillo Tickets
+07/11/2025 14:39:59	Hilo Acumulados
+07/11/2025 14:39:59	Hilo Cierres
+07/11/2025 14:39:59	Hilo Campañas
+07/11/2025 14:39:59	Hilo Documentosm de pago
+07/11/2025 14:39:59	Hilo Posciones hoy
+07/11/2025 14:39:59	Hilo Olimpiadas
+07/11/2025 14:39:59	Hilo Egresos
+07/11/2025 14:39:59	Hilo Resurtido
+07/11/2025 14:39:59	Hilo Abasto
+07/11/2025 14:39:59	Hilo Agente
+07/11/2025 14:39:59	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:39:59	Termina hilo gestion de hilos
+07/11/2025 14:39:59	Terminando hilo TSincroAbasto
+07/11/2025 14:39:59	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+07/11/2025 14:40:08	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+07/11/2025 14:40:19	Inicia proceso gestion de hilos
+07/11/2025 14:40:19	Monitoreo de hilos
+07/11/2025 14:40:20	Ultima interaccion actualizada
+07/11/2025 14:40:20	Cargando configuracion actual de cada hilos
+07/11/2025 14:40:22	Termina carga de configuracion de cada hilo
+07/11/2025 14:40:22	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:40:22	Hilo Alertas
+07/11/2025 14:40:22	Hilo Eventos
+07/11/2025 14:40:22	Hillo Tickets
+07/11/2025 14:40:22	Hilo Acumulados
+07/11/2025 14:40:22	Hilo Cierres
+07/11/2025 14:40:22	Hilo Campañas
+07/11/2025 14:40:22	Hilo Documentosm de pago
+07/11/2025 14:40:22	Hilo Posciones hoy
+07/11/2025 14:40:22	Hilo Olimpiadas
+07/11/2025 14:40:22	Hilo Egresos
+07/11/2025 14:40:22	Hilo Resurtido
+07/11/2025 14:40:22	Hilo Abasto
+07/11/2025 14:40:22	Hilo Agente
+07/11/2025 14:40:22	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:40:22	Termina hilo gestion de hilos
+07/11/2025 14:40:37	Inicinado actualizacion de conteo
+07/11/2025 14:40:37	Obteniendo informacion de conteo de: 2025-11-07
+07/11/2025 14:40:37	Obteniendo configuracion de camara : 1
+07/11/2025 14:40:37	Conteo por dia primer camara
+07/11/2025 14:40:37	Siguiente camara
+07/11/2025 14:40:37	INICIA SINCRONIZACION DE CONTEO
+07/11/2025 14:40:47	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 14:40:47	Inicia proceso gestion de hilos
+07/11/2025 14:40:47	Monitoreo de hilos
+07/11/2025 14:40:48	Ultima interaccion actualizada
+07/11/2025 14:40:48	Cargando configuracion actual de cada hilos
+07/11/2025 14:40:48	Termina carga de configuracion de cada hilo
+07/11/2025 14:40:48	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:40:48	Hilo Alertas
+07/11/2025 14:40:48	Hilo Eventos
+07/11/2025 14:40:48	Hillo Tickets
+07/11/2025 14:40:48	Hilo Acumulados
+07/11/2025 14:40:48	Hilo Cierres
+07/11/2025 14:40:48	Hilo Campañas
+07/11/2025 14:40:48	Hilo Documentosm de pago
+07/11/2025 14:40:48	Hilo Posciones hoy
+07/11/2025 14:40:48	Hilo Olimpiadas
+07/11/2025 14:40:48	Hilo Egresos
+07/11/2025 14:40:49	Hilo Resurtido
+07/11/2025 14:40:49	Hilo Abasto
+07/11/2025 14:40:49	Hilo Agente
+07/11/2025 14:40:49	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:40:49	Termina hilo gestion de hilos
+07/11/2025 14:41:02	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 14:41:12	Error la subir sincronizacion de conteo: intento 3 HTTP/1.1 404 Not Found
+07/11/2025 14:41:12	Inicia proceso gestion de hilos
+07/11/2025 14:41:12	Monitoreo de hilos
+07/11/2025 14:41:12	Ultima interaccion actualizada
+07/11/2025 14:41:12	Cargando configuracion actual de cada hilos
+07/11/2025 14:41:14	Termina carga de configuracion de cada hilo
+07/11/2025 14:41:14	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:41:14	Hilo Alertas
+07/11/2025 14:41:14	Hilo Eventos
+07/11/2025 14:41:14	Hillo Tickets
+07/11/2025 14:41:14	Hilo Acumulados
+07/11/2025 14:41:14	Hilo Cierres
+07/11/2025 14:41:14	Hilo Campañas
+07/11/2025 14:41:14	Hilo Documentosm de pago
+07/11/2025 14:41:14	Hilo Posciones hoy
+07/11/2025 14:41:14	Hilo Olimpiadas
+07/11/2025 14:41:14	Hilo Egresos
+07/11/2025 14:41:14	Hilo Resurtido
+07/11/2025 14:41:14	Hilo Abasto
+07/11/2025 14:41:14	Hilo Agente
+07/11/2025 14:41:14	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:41:14	Termina hilo gestion de hilos
+07/11/2025 14:41:14	Terminando hilo THCampania
+07/11/2025 14:41:27	Error la subir sincronizacion de conteo: intento 4 HTTP/1.1 404 Not Found
+07/11/2025 14:41:40	Error la subir sincronizacion de conteo: intento 5 HTTP/1.1 404 Not Found
+07/11/2025 14:41:40	Inicia proceso gestion de hilos
+07/11/2025 14:41:40	Monitoreo de hilos
+07/11/2025 14:41:41	Ultima interaccion actualizada
+07/11/2025 14:41:41	Cargando configuracion actual de cada hilos
+07/11/2025 14:41:42	Termina carga de configuracion de cada hilo
+07/11/2025 14:41:42	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:41:42	Hilo Alertas
+07/11/2025 14:41:42	Hilo Eventos
+07/11/2025 14:41:42	Hillo Tickets
+07/11/2025 14:41:42	Hilo Acumulados
+07/11/2025 14:41:42	Hilo Cierres
+07/11/2025 14:41:42	Hilo Campañas
+07/11/2025 14:41:42	Hilo Documentosm de pago
+07/11/2025 14:41:42	Hilo Posciones hoy
+07/11/2025 14:41:42	Hilo Olimpiadas
+07/11/2025 14:41:42	Hilo Egresos
+07/11/2025 14:41:42	Hilo Resurtido
+07/11/2025 14:41:42	Hilo Abasto
+07/11/2025 14:41:42	Hilo Agente
+07/11/2025 14:41:42	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:41:42	Termina hilo gestion de hilos
+07/11/2025 14:41:55	Error la subir sincronizacion de conteo: intento 6 HTTP/1.1 404 Not Found
+07/11/2025 14:42:09	Error la subir sincronizacion de conteo: intento 7 HTTP/1.1 404 Not Found
+07/11/2025 14:42:09	Inicia proceso gestion de hilos
+07/11/2025 14:42:09	Monitoreo de hilos
+07/11/2025 14:42:09	Ultima interaccion actualizada
+07/11/2025 14:42:09	Cargando configuracion actual de cada hilos
+07/11/2025 14:42:12	Termina carga de configuracion de cada hilo
+07/11/2025 14:42:12	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:42:12	Hilo Alertas
+07/11/2025 14:42:12	Hilo Eventos
+07/11/2025 14:42:12	Hillo Tickets
+07/11/2025 14:42:12	Hilo Acumulados
+07/11/2025 14:42:12	Hilo Cierres
+07/11/2025 14:42:12	Hilo Campañas
+07/11/2025 14:42:12	Hilo Documentosm de pago
+07/11/2025 14:42:12	Hilo Posciones hoy
+07/11/2025 14:42:12	Hilo Olimpiadas
+07/11/2025 14:42:12	Hilo Egresos
+07/11/2025 14:42:12	Hilo Resurtido
+07/11/2025 14:42:12	Hilo Abasto
+07/11/2025 14:42:12	Hilo Agente
+07/11/2025 14:42:12	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:42:12	Termina hilo gestion de hilos
+07/11/2025 14:42:24	Error la subir sincronizacion de conteo: intento 8 HTTP/1.1 404 Not Found
+07/11/2025 14:42:35	Error la subir sincronizacion de conteo: intento 9 HTTP/1.1 404 Not Found
+07/11/2025 14:42:35	Inicia proceso gestion de hilos
+07/11/2025 14:42:35	Monitoreo de hilos
+07/11/2025 14:42:35	Ultima interaccion actualizada
+07/11/2025 14:42:35	Cargando configuracion actual de cada hilos
+07/11/2025 14:42:37	Termina carga de configuracion de cada hilo
+07/11/2025 14:42:37	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:42:37	Hilo Alertas
+07/11/2025 14:42:37	Hilo Eventos
+07/11/2025 14:42:37	Hillo Tickets
+07/11/2025 14:42:37	Hilo Acumulados
+07/11/2025 14:42:37	Hilo Cierres
+07/11/2025 14:42:37	Hilo Campañas
+07/11/2025 14:42:37	Hilo Documentosm de pago
+07/11/2025 14:42:37	Hilo Posciones hoy
+07/11/2025 14:42:37	Hilo Olimpiadas
+07/11/2025 14:42:37	Hilo Egresos
+07/11/2025 14:42:37	Hilo Resurtido
+07/11/2025 14:42:37	Hilo Abasto
+07/11/2025 14:42:37	Hilo Agente
+07/11/2025 14:42:37	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:42:37	Termina hilo gestion de hilos
+07/11/2025 14:42:48	Error la subir sincronizacion de conteo: intento 10 HTTP/1.1 404 Not Found
+07/11/2025 14:43:01	Error la subir sincronizacion de conteo: intento 11 HTTP/1.1 404 Not Found
+07/11/2025 14:43:01	Inicia proceso gestion de hilos
+07/11/2025 14:43:01	Monitoreo de hilos
+07/11/2025 14:43:01	Ultima interaccion actualizada
+07/11/2025 14:43:01	Cargando configuracion actual de cada hilos
+07/11/2025 14:43:04	Termina carga de configuracion de cada hilo
+07/11/2025 14:43:04	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:43:04	Hilo Alertas
+07/11/2025 14:43:04	Hilo Eventos
+07/11/2025 14:43:04	Hillo Tickets
+07/11/2025 14:43:04	Hilo Acumulados
+07/11/2025 14:43:04	Hilo Cierres
+07/11/2025 14:43:04	Hilo Campañas
+07/11/2025 14:43:04	Hilo Documentosm de pago
+07/11/2025 14:43:04	Hilo Posciones hoy
+07/11/2025 14:43:04	Hilo Olimpiadas
+07/11/2025 14:43:04	Hilo Egresos
+07/11/2025 14:43:04	Hilo Resurtido
+07/11/2025 14:43:04	Hilo Abasto
+07/11/2025 14:43:04	Hilo Agente
+07/11/2025 14:43:04	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:43:04	Termina hilo gestion de hilos
+07/11/2025 14:43:14	Error la subir sincronizacion de conteo: intento 12 HTTP/1.1 404 Not Found
+07/11/2025 14:43:14	Terminando hilo TTProcesosCierre
+07/11/2025 14:43:25	Error la subir sincronizacion de conteo: intento 13 HTTP/1.1 404 Not Found
+07/11/2025 14:43:25	Inicia proceso gestion de hilos
+07/11/2025 14:43:26	Monitoreo de hilos
+07/11/2025 14:43:26	Ultima interaccion actualizada
+07/11/2025 14:43:26	Cargando configuracion actual de cada hilos
+07/11/2025 14:43:29	Termina carga de configuracion de cada hilo
+07/11/2025 14:43:29	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:43:29	Hilo Alertas
+07/11/2025 14:43:29	Hilo Eventos
+07/11/2025 14:43:29	Hillo Tickets
+07/11/2025 14:43:29	Hilo Acumulados
+07/11/2025 14:43:29	Hilo Cierres
+07/11/2025 14:43:29	Hilo Campañas
+07/11/2025 14:43:29	Hilo Documentosm de pago
+07/11/2025 14:43:29	Hilo Posciones hoy
+07/11/2025 14:43:29	Hilo Olimpiadas
+07/11/2025 14:43:29	Hilo Egresos
+07/11/2025 14:43:29	Hilo Resurtido
+07/11/2025 14:43:29	Hilo Abasto
+07/11/2025 14:43:29	Hilo Agente
+07/11/2025 14:43:29	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:43:29	Termina hilo gestion de hilos
+07/11/2025 14:43:41	Error la subir sincronizacion de conteo: intento 14 HTTP/1.1 404 Not Found
+07/11/2025 14:43:52	Error la subir sincronizacion de conteo: intento 15 HTTP/1.1 404 Not Found
+07/11/2025 14:43:52	Error al subir el tabla de conteo de datos
+07/11/2025 14:43:52	
+07/11/2025 14:43:53	Inicia proceso gestion de hilos
+07/11/2025 14:43:53	Monitoreo de hilos
+07/11/2025 14:43:53	Ultima interaccion actualizada
+07/11/2025 14:43:53	Cargando configuracion actual de cada hilos
+07/11/2025 14:43:55	Termina carga de configuracion de cada hilo
+07/11/2025 14:43:55	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:43:55	Hilo Alertas
+07/11/2025 14:43:55	Hilo Eventos
+07/11/2025 14:43:55	Hillo Tickets
+07/11/2025 14:43:55	Hilo Acumulados
+07/11/2025 14:43:55	Hilo Cierres
+07/11/2025 14:43:55	Hilo Campañas
+07/11/2025 14:43:55	Hilo Documentosm de pago
+07/11/2025 14:43:55	Hilo Posciones hoy
+07/11/2025 14:43:55	Hilo Olimpiadas
+07/11/2025 14:43:55	Hilo Egresos
+07/11/2025 14:43:55	Hilo Resurtido
+07/11/2025 14:43:55	Hilo Abasto
+07/11/2025 14:43:55	Hilo Agente
+07/11/2025 14:43:55	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:43:55	Termina hilo gestion de hilos
+07/11/2025 14:44:07	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 14:44:19	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 14:44:19	Inicia proceso gestion de hilos
+07/11/2025 14:44:20	Monitoreo de hilos
+07/11/2025 14:44:20	Ultima interaccion actualizada
+07/11/2025 14:44:20	Cargando configuracion actual de cada hilos
+07/11/2025 14:44:21	Termina carga de configuracion de cada hilo
+07/11/2025 14:44:21	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:44:21	Hilo Alertas
+07/11/2025 14:44:21	Hilo Eventos
+07/11/2025 14:44:21	Hillo Tickets
+07/11/2025 14:44:21	Hilo Acumulados
+07/11/2025 14:44:21	Hilo Cierres
+07/11/2025 14:44:21	Hilo Campañas
+07/11/2025 14:44:21	Hilo Documentosm de pago
+07/11/2025 14:44:21	Hilo Posciones hoy
+07/11/2025 14:44:21	Hilo Olimpiadas
+07/11/2025 14:44:21	Hilo Egresos
+07/11/2025 14:44:21	Hilo Resurtido
+07/11/2025 14:44:21	Hilo Abasto
+07/11/2025 14:44:21	Hilo Agente
+07/11/2025 14:44:21	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:44:21	Termina hilo gestion de hilos
+07/11/2025 14:44:35	Error la subir sincronizacion de conteo: intento 3 HTTP/1.1 404 Not Found
+07/11/2025 14:44:45	Error la subir sincronizacion de conteo: intento 4 HTTP/1.1 404 Not Found
+07/11/2025 14:44:45	Validacion de version
+07/11/2025 14:44:45	No hay versiones nuevas
+07/11/2025 14:44:45	Inicia proceso gestion de hilos
+07/11/2025 14:44:45	Monitoreo de hilos
+07/11/2025 14:44:45	Ultima interaccion actualizada
+07/11/2025 14:44:45	Cargando configuracion actual de cada hilos
+07/11/2025 14:44:46	Termina carga de configuracion de cada hilo
+07/11/2025 14:44:46	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:44:46	Hilo Alertas
+07/11/2025 14:44:46	Hilo Eventos
+07/11/2025 14:44:46	Hillo Tickets
+07/11/2025 14:44:46	Hilo Acumulados
+07/11/2025 14:44:46	Hilo Cierres
+07/11/2025 14:44:46	Hilo Campañas
+07/11/2025 14:44:46	Hilo Documentosm de pago
+07/11/2025 14:44:46	Hilo Posciones hoy
+07/11/2025 14:44:46	Hilo Olimpiadas
+07/11/2025 14:44:46	Hilo Egresos
+07/11/2025 14:44:46	Hilo Resurtido
+07/11/2025 14:44:46	Hilo Abasto
+07/11/2025 14:44:46	Hilo Agente
+07/11/2025 14:44:46	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:44:46	Termina hilo gestion de hilos
+07/11/2025 14:45:00	Error la subir sincronizacion de conteo: intento 5 HTTP/1.1 404 Not Found
+07/11/2025 14:45:12	Error la subir sincronizacion de conteo: intento 6 HTTP/1.1 404 Not Found
+07/11/2025 14:45:12	Inicia proceso gestion de hilos
+07/11/2025 14:45:12	Monitoreo de hilos
+07/11/2025 14:45:12	Ultima interaccion actualizada
+07/11/2025 14:45:12	Cargando configuracion actual de cada hilos
+07/11/2025 14:45:13	Termina carga de configuracion de cada hilo
+07/11/2025 14:45:13	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:45:13	Hilo Alertas
+07/11/2025 14:45:13	Hilo Eventos
+07/11/2025 14:45:13	Hillo Tickets
+07/11/2025 14:45:13	Hilo Acumulados
+07/11/2025 14:45:13	Hilo Cierres
+07/11/2025 14:45:13	Hilo Campañas
+07/11/2025 14:45:13	Hilo Documentosm de pago
+07/11/2025 14:45:13	Hilo Posciones hoy
+07/11/2025 14:45:13	Hilo Olimpiadas
+07/11/2025 14:45:13	Hilo Egresos
+07/11/2025 14:45:13	Hilo Resurtido
+07/11/2025 14:45:13	Hilo Abasto
+07/11/2025 14:45:13	Hilo Agente
+07/11/2025 14:45:13	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:45:13	Termina hilo gestion de hilos
+07/11/2025 14:45:25	Error la subir sincronizacion de conteo: intento 7 HTTP/1.1 404 Not Found
+07/11/2025 14:45:35	Error la subir sincronizacion de conteo: intento 8 HTTP/1.1 404 Not Found
+07/11/2025 14:45:35	Inicia proceso gestion de hilos
+07/11/2025 14:45:35	Monitoreo de hilos
+07/11/2025 14:45:35	Ultima interaccion actualizada
+07/11/2025 14:45:35	Cargando configuracion actual de cada hilos
+07/11/2025 14:45:45	Termina carga de configuracion de cada hilo
+07/11/2025 14:45:45	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:45:45	Hilo Alertas
+07/11/2025 14:45:45	Hilo Eventos
+07/11/2025 14:45:45	Hillo Tickets
+07/11/2025 14:45:45	Hilo Acumulados
+07/11/2025 14:45:45	Hilo Cierres
+07/11/2025 14:45:45	Hilo Campañas
+07/11/2025 14:45:45	Hilo Documentosm de pago
+07/11/2025 14:45:45	Hilo Posciones hoy
+07/11/2025 14:45:45	Hilo Olimpiadas
+07/11/2025 14:45:45	Hilo Egresos
+07/11/2025 14:45:45	Hilo Resurtido
+07/11/2025 14:45:45	Hilo Abasto
+07/11/2025 14:45:45	Hilo Agente
+07/11/2025 14:45:45	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:45:46	Termina hilo gestion de hilos
+07/11/2025 14:45:58	Error la subir sincronizacion de conteo: intento 9 HTTP/1.1 404 Not Found
+07/11/2025 14:46:10	Error la subir sincronizacion de conteo: intento 10 HTTP/1.1 404 Not Found
+07/11/2025 14:46:10	Inicia proceso gestion de hilos
+07/11/2025 14:46:11	Monitoreo de hilos
+07/11/2025 14:46:11	Ultima interaccion actualizada
+07/11/2025 14:46:11	Cargando configuracion actual de cada hilos
+07/11/2025 14:46:17	Termina carga de configuracion de cada hilo
+07/11/2025 14:46:17	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:46:17	Hilo Alertas
+07/11/2025 14:46:17	Hilo Eventos
+07/11/2025 14:46:17	Hillo Tickets
+07/11/2025 14:46:17	Hilo Acumulados
+07/11/2025 14:46:17	Hilo Cierres
+07/11/2025 14:46:17	Hilo Campañas
+07/11/2025 14:46:17	Hilo Documentosm de pago
+07/11/2025 14:46:17	Hilo Posciones hoy
+07/11/2025 14:46:17	Hilo Olimpiadas
+07/11/2025 14:46:17	Hilo Egresos
+07/11/2025 14:46:17	Hilo Resurtido
+07/11/2025 14:46:17	Hilo Abasto
+07/11/2025 14:46:17	Hilo Agente
+07/11/2025 14:46:17	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:46:17	Termina hilo gestion de hilos
+07/11/2025 14:46:29	Error la subir sincronizacion de conteo: intento 11 HTTP/1.1 404 Not Found
+07/11/2025 14:46:37	Error la subir sincronizacion de conteo: intento 12 HTTP/1.1 404 Not Found
+07/11/2025 14:46:37	Inicia proceso gestion de hilos
+07/11/2025 14:46:38	Monitoreo de hilos
+07/11/2025 14:46:38	Ultima interaccion actualizada
+07/11/2025 14:46:38	Cargando configuracion actual de cada hilos
+07/11/2025 14:46:38	Termina carga de configuracion de cada hilo
+07/11/2025 14:46:38	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:46:38	Hilo Alertas
+07/11/2025 14:46:38	Hilo Eventos
+07/11/2025 14:46:38	Hillo Tickets
+07/11/2025 14:46:38	Hilo Acumulados
+07/11/2025 14:46:38	Hilo Cierres
+07/11/2025 14:46:38	Hilo Campañas
+07/11/2025 14:46:38	Hilo Documentosm de pago
+07/11/2025 14:46:38	Hilo Posciones hoy
+07/11/2025 14:46:38	Hilo Olimpiadas
+07/11/2025 14:46:38	Hilo Egresos
+07/11/2025 14:46:38	Hilo Resurtido
+07/11/2025 14:46:38	Hilo Abasto
+07/11/2025 14:46:38	Hilo Agente
+07/11/2025 14:46:38	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:46:38	Termina hilo gestion de hilos
+07/11/2025 14:46:51	Error la subir sincronizacion de conteo: intento 13 HTTP/1.1 404 Not Found
+07/11/2025 14:47:04	Error la subir sincronizacion de conteo: intento 14 HTTP/1.1 404 Not Found
+07/11/2025 14:47:04	Inicia proceso gestion de hilos
+07/11/2025 14:47:04	Monitoreo de hilos
+07/11/2025 14:47:04	Ultima interaccion actualizada
+07/11/2025 14:47:04	Cargando configuracion actual de cada hilos
+07/11/2025 14:47:05	Termina carga de configuracion de cada hilo
+07/11/2025 14:47:05	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:47:05	Hilo Alertas
+07/11/2025 14:47:05	Hilo Eventos
+07/11/2025 14:47:05	Hillo Tickets
+07/11/2025 14:47:05	Hilo Acumulados
+07/11/2025 14:47:05	Hilo Cierres
+07/11/2025 14:47:05	Hilo Campañas
+07/11/2025 14:47:05	Hilo Documentosm de pago
+07/11/2025 14:47:05	Hilo Posciones hoy
+07/11/2025 14:47:05	Hilo Olimpiadas
+07/11/2025 14:47:05	Hilo Egresos
+07/11/2025 14:47:05	Hilo Resurtido
+07/11/2025 14:47:05	Hilo Abasto
+07/11/2025 14:47:05	Hilo Agente
+07/11/2025 14:47:05	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:47:05	Termina hilo gestion de hilos
+07/11/2025 14:47:16	Error la subir sincronizacion de conteo: intento 15 HTTP/1.1 404 Not Found
+07/11/2025 14:47:16	Error al subir el tabla de conteo de datos
+07/11/2025 14:47:16	
+07/11/2025 14:47:28	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 14:47:28	Inicia proceso gestion de hilos
+07/11/2025 14:47:28	Monitoreo de hilos
+07/11/2025 14:47:28	Ultima interaccion actualizada
+07/11/2025 14:47:28	Cargando configuracion actual de cada hilos
+07/11/2025 14:47:29	Termina carga de configuracion de cada hilo
+07/11/2025 14:47:29	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:47:29	Hilo Alertas
+07/11/2025 14:47:29	Hilo Eventos
+07/11/2025 14:47:29	Hillo Tickets
+07/11/2025 14:47:29	Hilo Acumulados
+07/11/2025 14:47:29	Hilo Cierres
+07/11/2025 14:47:29	Hilo Campañas
+07/11/2025 14:47:29	Hilo Documentosm de pago
+07/11/2025 14:47:29	Hilo Posciones hoy
+07/11/2025 14:47:29	Hilo Olimpiadas
+07/11/2025 14:47:29	Hilo Egresos
+07/11/2025 14:47:29	Hilo Resurtido
+07/11/2025 14:47:29	Hilo Abasto
+07/11/2025 14:47:29	Hilo Agente
+07/11/2025 14:47:29	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:47:30	Termina hilo gestion de hilos
+07/11/2025 14:47:41	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 14:47:53	Error la subir sincronizacion de conteo: intento 3 HTTP/1.1 404 Not Found
+07/11/2025 14:47:53	Inicia proceso gestion de hilos
+07/11/2025 14:47:53	Monitoreo de hilos
+07/11/2025 14:47:53	Ultima interaccion actualizada
+07/11/2025 14:47:53	Cargando configuracion actual de cada hilos
+07/11/2025 14:47:54	Termina carga de configuracion de cada hilo
+07/11/2025 14:47:54	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:47:54	Hilo Alertas
+07/11/2025 14:47:54	Hilo Eventos
+07/11/2025 14:47:54	Hillo Tickets
+07/11/2025 14:47:54	Hilo Acumulados
+07/11/2025 14:47:54	Hilo Cierres
+07/11/2025 14:47:54	Hilo Campañas
+07/11/2025 14:47:54	Hilo Documentosm de pago
+07/11/2025 14:47:54	Hilo Posciones hoy
+07/11/2025 14:47:54	Hilo Olimpiadas
+07/11/2025 14:47:54	Hilo Egresos
+07/11/2025 14:47:54	Hilo Resurtido
+07/11/2025 14:47:54	Hilo Abasto
+07/11/2025 14:47:54	Hilo Agente
+07/11/2025 14:47:54	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:47:54	Termina hilo gestion de hilos
+07/11/2025 14:48:05	Error la subir sincronizacion de conteo: intento 4 HTTP/1.1 404 Not Found
+07/11/2025 14:48:16	Error la subir sincronizacion de conteo: intento 5 HTTP/1.1 404 Not Found
+07/11/2025 14:48:16	Inicia proceso gestion de hilos
+07/11/2025 14:48:16	Monitoreo de hilos
+07/11/2025 14:48:16	Ultima interaccion actualizada
+07/11/2025 14:48:16	Cargando configuracion actual de cada hilos
+07/11/2025 14:48:17	Termina carga de configuracion de cada hilo
+07/11/2025 14:48:17	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:48:17	Hilo Alertas
+07/11/2025 14:48:17	Hilo Eventos
+07/11/2025 14:48:17	Hillo Tickets
+07/11/2025 14:48:17	Hilo Acumulados
+07/11/2025 14:48:17	Hilo Cierres
+07/11/2025 14:48:17	Hilo Campañas
+07/11/2025 14:48:17	Hilo Documentosm de pago
+07/11/2025 14:48:17	Hilo Posciones hoy
+07/11/2025 14:48:17	Hilo Olimpiadas
+07/11/2025 14:48:17	Hilo Egresos
+07/11/2025 14:48:17	Hilo Resurtido
+07/11/2025 14:48:17	Hilo Abasto
+07/11/2025 14:48:17	Hilo Agente
+07/11/2025 14:48:17	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:48:17	Termina hilo gestion de hilos
+07/11/2025 14:48:27	Error la subir sincronizacion de conteo: intento 6 HTTP/1.1 404 Not Found
+07/11/2025 14:48:39	Error la subir sincronizacion de conteo: intento 7 HTTP/1.1 404 Not Found
+07/11/2025 14:48:39	Inicia proceso gestion de hilos
+07/11/2025 14:48:39	Monitoreo de hilos
+07/11/2025 14:48:39	Ultima interaccion actualizada
+07/11/2025 14:48:39	Cargando configuracion actual de cada hilos
+07/11/2025 14:48:40	Termina carga de configuracion de cada hilo
+07/11/2025 14:48:40	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:48:40	Hilo Alertas
+07/11/2025 14:48:40	Hilo Eventos
+07/11/2025 14:48:40	Hillo Tickets
+07/11/2025 14:48:40	Hilo Acumulados
+07/11/2025 14:48:40	Hilo Cierres
+07/11/2025 14:48:40	Hilo Campañas
+07/11/2025 14:48:40	Hilo Documentosm de pago
+07/11/2025 14:48:40	Hilo Posciones hoy
+07/11/2025 14:48:40	Hilo Olimpiadas
+07/11/2025 14:48:40	Hilo Egresos
+07/11/2025 14:48:40	Hilo Resurtido
+07/11/2025 14:48:40	Hilo Abasto
+07/11/2025 14:48:40	Hilo Agente
+07/11/2025 14:48:40	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:48:40	Termina hilo gestion de hilos
+07/11/2025 14:48:52	Error la subir sincronizacion de conteo: intento 8 HTTP/1.1 404 Not Found
+07/11/2025 14:49:03	Error la subir sincronizacion de conteo: intento 9 HTTP/1.1 404 Not Found
+07/11/2025 14:49:03	Inicia proceso gestion de hilos
+07/11/2025 14:49:03	Monitoreo de hilos
+07/11/2025 14:49:03	Ultima interaccion actualizada
+07/11/2025 14:49:03	Cargando configuracion actual de cada hilos
+07/11/2025 14:49:04	Termina carga de configuracion de cada hilo
+07/11/2025 14:49:04	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:49:04	Hilo Alertas
+07/11/2025 14:49:04	Hilo Eventos
+07/11/2025 14:49:04	Hillo Tickets
+07/11/2025 14:49:04	Hilo Acumulados
+07/11/2025 14:49:04	Hilo Cierres
+07/11/2025 14:49:04	Hilo Campañas
+07/11/2025 14:49:04	Hilo Documentosm de pago
+07/11/2025 14:49:04	Hilo Posciones hoy
+07/11/2025 14:49:04	Hilo Olimpiadas
+07/11/2025 14:49:04	Hilo Egresos
+07/11/2025 14:49:04	Hilo Resurtido
+07/11/2025 14:49:04	Hilo Abasto
+07/11/2025 14:49:04	Hilo Agente
+07/11/2025 14:49:04	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:49:05	Termina hilo gestion de hilos
+07/11/2025 14:49:17	Error la subir sincronizacion de conteo: intento 10 HTTP/1.1 404 Not Found
+07/11/2025 14:49:28	Error la subir sincronizacion de conteo: intento 11 HTTP/1.1 404 Not Found
+07/11/2025 14:49:28	Inicia proceso gestion de hilos
+07/11/2025 14:49:28	Monitoreo de hilos
+07/11/2025 14:49:28	Ultima interaccion actualizada
+07/11/2025 14:49:28	Cargando configuracion actual de cada hilos
+07/11/2025 14:49:30	Termina carga de configuracion de cada hilo
+07/11/2025 14:49:30	Inicia ciclo procesamiento de cada hilo
+07/11/2025 14:49:30	Hilo Alertas
+07/11/2025 14:49:30	Hilo Eventos
+07/11/2025 14:49:30	Hillo Tickets
+07/11/2025 14:49:30	Hilo Acumulados
+07/11/2025 14:49:30	Hilo Cierres
+07/11/2025 14:49:30	Hilo Campañas
+07/11/2025 14:49:30	Hilo Documentosm de pago
+07/11/2025 14:49:30	Hilo Posciones hoy
+07/11/2025 14:49:30	Hilo Olimpiadas
+07/11/2025 14:49:30	Hilo Egresos
+07/11/2025 14:49:30	Hilo Resurtido
+07/11/2025 14:49:30	Hilo Abasto
+07/11/2025 14:49:30	Hilo Agente
+07/11/2025 14:49:30	Termina ciclo procesamiento de cada hilo
+07/11/2025 14:49:30	Termina hilo gestion de hilos
+07/11/2025 14:49:42	Error la subir sincronizacion de conteo: intento 12 HTTP/1.1 404 Not Found
+07/11/2025 15:19:16	********** INICIA APLICACION **********
+07/11/2025 15:19:16	A1
+07/11/2025 15:19:16	Esperando para iniciar 5 segundos
+07/11/2025 15:19:16	A2
+07/11/2025 15:19:16	A3
+07/11/2025 15:19:16	A4
+07/11/2025 15:19:16	T1
+07/11/2025 15:19:16	T2
+07/11/2025 15:19:16	A FIN
+07/11/2025 15:19:21	B1
+07/11/2025 15:19:21	B2
+07/11/2025 15:19:21	Creando hilos
+07/11/2025 15:19:21	Inicializando la configuracion
+07/11/2025 15:19:21	Validar el archivo de conexion TNSNAMES
+07/11/2025 15:19:21	Creando conexiones
+07/11/2025 15:19:21	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+07/11/2025 15:19:21	La tabla TJM_JSON_TEMP ya existe
+07/11/2025 15:19:22	Descargfar guardian
+07/11/2025 15:19:22	Tarea terminada
+07/11/2025 15:19:22	Descargando
+07/11/2025 15:19:24	Descargado
+07/11/2025 15:19:24	Guardian Iniciado
+07/11/2025 15:19:24	AutoActualizador iniciado
+07/11/2025 15:19:24	Conexiones creadas
+07/11/2025 15:19:24	Configuraciones iniciales cargadas
+07/11/2025 15:19:25	Creando Hilos
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Alertas Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Alertas Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Tickets Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Sincronizacion Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Sincronizacion Acum CreadoCreado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:25	Hilo en cola
+07/11/2025 15:19:25	Hilo de Acumulados Creado
+07/11/2025 15:19:26	Hilo en cola
+07/11/2025 15:19:26	Hilo de Acumulados Creado
+07/11/2025 15:19:26	Hilo de Resurtido Creado
+07/11/2025 15:19:26	Hilo en cola
+07/11/2025 15:19:26	Hilo de Acumulados Creado
+07/11/2025 15:19:26	Hilo en cola
+07/11/2025 15:19:26	Hilo de Alertas Creado
+07/11/2025 15:19:26	Termina Timer Inicial
+07/11/2025 15:19:26	B FIN
+07/11/2025 15:19:26	Auto Actualzar
+07/11/2025 15:19:26	Esperando siguiente ejeucion de autoactualizar
+07/11/2025 15:19:46	Inicia proceso gestion de hilos
+07/11/2025 15:19:46	Monitoreo de hilos
+07/11/2025 15:19:46	Ultima interaccion actualizada
+07/11/2025 15:19:46	Cargando configuracion actual de cada hilos
+07/11/2025 15:19:46	Termina carga de configuracion de cada hilo
+07/11/2025 15:19:46	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:19:46	Hilo Alertas
+07/11/2025 15:19:47	Hilo Eventos
+07/11/2025 15:19:47	Hillo Tickets
+07/11/2025 15:19:47	Hilo Acumulados
+07/11/2025 15:19:47	Hilo Cierres
+07/11/2025 15:19:47	Hilo Campañas
+07/11/2025 15:19:47	Hilo Documentosm de pago
+07/11/2025 15:19:47	Hilo Posciones hoy
+07/11/2025 15:19:47	Hilo Olimpiadas
+07/11/2025 15:19:47	Hilo Egresos
+07/11/2025 15:19:47	Hilo Resurtido
+07/11/2025 15:19:47	Hilo Abasto
+07/11/2025 15:19:47	Hilo Agente
+07/11/2025 15:19:47	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:19:47	Termina hilo gestion de hilos
+07/11/2025 15:19:47	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+07/11/2025 15:19:49	Terminando hilo TSincroAbasto
+07/11/2025 15:19:51	Terminando hilo TTProcesosCierre
+07/11/2025 15:19:57	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+07/11/2025 15:20:07	Inicia proceso gestion de hilos
+07/11/2025 15:20:07	Monitoreo de hilos
+07/11/2025 15:20:07	Ultima interaccion actualizada
+07/11/2025 15:20:07	Cargando configuracion actual de cada hilos
+07/11/2025 15:20:08	Termina carga de configuracion de cada hilo
+07/11/2025 15:20:08	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:20:08	Hilo Alertas
+07/11/2025 15:20:08	Hilo Eventos
+07/11/2025 15:20:08	Hillo Tickets
+07/11/2025 15:20:08	Hilo Acumulados
+07/11/2025 15:20:08	Hilo Cierres
+07/11/2025 15:20:08	Hilo Campañas
+07/11/2025 15:20:08	Hilo Documentosm de pago
+07/11/2025 15:20:08	Hilo Posciones hoy
+07/11/2025 15:20:08	Hilo Olimpiadas
+07/11/2025 15:20:08	Hilo Egresos
+07/11/2025 15:20:08	Hilo Resurtido
+07/11/2025 15:20:08	Hilo Abasto
+07/11/2025 15:20:09	Hilo Agente
+07/11/2025 15:20:09	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:20:09	Termina hilo gestion de hilos
+07/11/2025 15:20:25	Inicinado actualizacion de conteo
+07/11/2025 15:20:25	Obteniendo informacion de conteo de: 2025-11-07
+07/11/2025 15:20:25	Obteniendo configuracion de camara : 1
+07/11/2025 15:20:25	Conteo por dia primer camara
+07/11/2025 15:20:25	Siguiente camara
+07/11/2025 15:20:26	INICIA SINCRONIZACION DE CONTEO
+07/11/2025 15:20:29	Inicia proceso gestion de hilos
+07/11/2025 15:20:29	Monitoreo de hilos
+07/11/2025 15:20:29	Ultima interaccion actualizada
+07/11/2025 15:20:29	Cargando configuracion actual de cada hilos
+07/11/2025 15:20:29	Termina carga de configuracion de cada hilo
+07/11/2025 15:20:29	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:20:29	Hilo Alertas
+07/11/2025 15:20:30	Hilo Eventos
+07/11/2025 15:20:30	Hillo Tickets
+07/11/2025 15:20:30	Hilo Acumulados
+07/11/2025 15:20:30	Hilo Cierres
+07/11/2025 15:20:30	Hilo Campañas
+07/11/2025 15:20:30	Hilo Documentosm de pago
+07/11/2025 15:20:30	Hilo Posciones hoy
+07/11/2025 15:20:30	Hilo Olimpiadas
+07/11/2025 15:20:30	Hilo Egresos
+07/11/2025 15:20:30	Hilo Resurtido
+07/11/2025 15:20:30	Hilo Abasto
+07/11/2025 15:20:30	Hilo Agente
+07/11/2025 15:20:30	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:20:30	Termina hilo gestion de hilos
+07/11/2025 15:20:34	Terminando hilo THCampania
+07/11/2025 15:20:38	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 15:20:49	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 15:20:50	Inicia proceso gestion de hilos
+07/11/2025 15:20:50	Monitoreo de hilos
+07/11/2025 15:20:50	Ultima interaccion actualizada
+07/11/2025 15:20:50	Cargando configuracion actual de cada hilos
+07/11/2025 15:21:00	Termina carga de configuracion de cada hilo
+07/11/2025 15:21:00	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:21:00	Hilo Alertas
+07/11/2025 15:21:00	Hilo Eventos
+07/11/2025 15:21:00	Hillo Tickets
+07/11/2025 15:21:00	Hilo Acumulados
+07/11/2025 15:21:00	Hilo Cierres
+07/11/2025 15:21:00	Hilo Campañas
+07/11/2025 15:21:00	Hilo Documentosm de pago
+07/11/2025 15:21:00	Hilo Posciones hoy
+07/11/2025 15:21:00	Hilo Olimpiadas
+07/11/2025 15:21:00	Hilo Egresos
+07/11/2025 15:21:01	Hilo Resurtido
+07/11/2025 15:21:01	Hilo Abasto
+07/11/2025 15:21:01	Hilo Agente
+07/11/2025 15:21:01	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:21:01	Termina hilo gestion de hilos
+07/11/2025 15:21:02	Error la subir sincronizacion de conteo: intento 3 HTTP/1.1 404 Not Found
+07/11/2025 15:21:11	Error la subir sincronizacion de conteo: intento 4 HTTP/1.1 404 Not Found
+07/11/2025 15:21:21	Inicia proceso gestion de hilos
+07/11/2025 15:21:21	Monitoreo de hilos
+07/11/2025 15:21:21	Ultima interaccion actualizada
+07/11/2025 15:21:21	Cargando configuracion actual de cada hilos
+07/11/2025 15:21:34	Termina carga de configuracion de cada hilo
+07/11/2025 15:21:34	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:21:34	Hilo Alertas
+07/11/2025 15:21:34	Hilo Eventos
+07/11/2025 15:21:34	Hillo Tickets
+07/11/2025 15:21:34	Hilo Acumulados
+07/11/2025 15:21:34	Hilo Cierres
+07/11/2025 15:21:34	Hilo Campañas
+07/11/2025 15:21:34	Hilo Documentosm de pago
+07/11/2025 15:21:35	Hilo Posciones hoy
+07/11/2025 15:21:35	Hilo Olimpiadas
+07/11/2025 15:21:35	Hilo Egresos
+07/11/2025 15:21:35	Hilo Resurtido
+07/11/2025 15:21:35	Hilo Abasto
+07/11/2025 15:21:35	Hilo Agente
+07/11/2025 15:21:35	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:21:35	Termina hilo gestion de hilos
+07/11/2025 15:21:35	Error la subir sincronizacion de conteo: intento 5 HTTP/1.1 404 Not Found
+07/11/2025 15:21:46	Error la subir sincronizacion de conteo: intento 6 HTTP/1.1 404 Not Found
+07/11/2025 15:21:55	Inicia proceso gestion de hilos
+07/11/2025 15:21:55	Monitoreo de hilos
+07/11/2025 15:21:55	Ultima interaccion actualizada
+07/11/2025 15:21:55	Cargando configuracion actual de cada hilos
+07/11/2025 15:22:07	Termina carga de configuracion de cada hilo
+07/11/2025 15:22:07	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:22:07	Hilo Alertas
+07/11/2025 15:22:07	Hilo Eventos
+07/11/2025 15:22:07	Hillo Tickets
+07/11/2025 15:22:07	Hilo Acumulados
+07/11/2025 15:22:07	Hilo Cierres
+07/11/2025 15:22:07	Hilo Campañas
+07/11/2025 15:22:07	Hilo Documentosm de pago
+07/11/2025 15:22:07	Hilo Posciones hoy
+07/11/2025 15:22:07	Hilo Olimpiadas
+07/11/2025 15:22:07	Hilo Egresos
+07/11/2025 15:22:07	Hilo Resurtido
+07/11/2025 15:22:07	Hilo Abasto
+07/11/2025 15:22:07	Hilo Agente
+07/11/2025 15:22:07	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:22:07	Termina hilo gestion de hilos
+07/11/2025 15:22:07	Error la subir sincronizacion de conteo: intento 7 HTTP/1.1 404 Not Found
+07/11/2025 15:22:19	Error la subir sincronizacion de conteo: intento 8 HTTP/1.1 404 Not Found
+07/11/2025 15:22:27	Inicia proceso gestion de hilos
+07/11/2025 15:22:28	Monitoreo de hilos
+07/11/2025 15:22:28	Ultima interaccion actualizada
+07/11/2025 15:22:28	Cargando configuracion actual de cada hilos
+07/11/2025 15:22:30	Termina carga de configuracion de cada hilo
+07/11/2025 15:22:30	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:22:30	Hilo Alertas
+07/11/2025 15:22:31	Hilo Eventos
+07/11/2025 15:22:31	Hillo Tickets
+07/11/2025 15:22:31	Hilo Acumulados
+07/11/2025 15:22:31	Hilo Cierres
+07/11/2025 15:22:31	Hilo Campañas
+07/11/2025 15:22:31	Hilo Documentosm de pago
+07/11/2025 15:22:31	Hilo Posciones hoy
+07/11/2025 15:22:31	Hilo Olimpiadas
+07/11/2025 15:22:31	Hilo Egresos
+07/11/2025 15:22:31	Hilo Resurtido
+07/11/2025 15:22:31	Hilo Abasto
+07/11/2025 15:22:31	Hilo Agente
+07/11/2025 15:22:31	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:22:31	Termina hilo gestion de hilos
+07/11/2025 15:22:31	Error la subir sincronizacion de conteo: intento 9 HTTP/1.1 404 Not Found
+07/11/2025 15:22:44	Error la subir sincronizacion de conteo: intento 10 HTTP/1.1 404 Not Found
+07/11/2025 15:22:51	Inicia proceso gestion de hilos
+07/11/2025 15:22:51	Monitoreo de hilos
+07/11/2025 15:22:51	Ultima interaccion actualizada
+07/11/2025 15:22:51	Cargando configuracion actual de cada hilos
+07/11/2025 15:22:52	Termina carga de configuracion de cada hilo
+07/11/2025 15:22:52	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:22:52	Hilo Alertas
+07/11/2025 15:22:52	Hilo Eventos
+07/11/2025 15:22:52	Hillo Tickets
+07/11/2025 15:22:52	Hilo Acumulados
+07/11/2025 15:22:52	Hilo Cierres
+07/11/2025 15:22:52	Hilo Campañas
+07/11/2025 15:22:53	Hilo Documentosm de pago
+07/11/2025 15:22:53	Hilo Posciones hoy
+07/11/2025 15:22:53	Hilo Olimpiadas
+07/11/2025 15:22:53	Hilo Egresos
+07/11/2025 15:22:53	Hilo Resurtido
+07/11/2025 15:22:53	Hilo Abasto
+07/11/2025 15:22:53	Hilo Agente
+07/11/2025 15:22:53	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:22:53	Termina hilo gestion de hilos
+07/11/2025 15:22:54	Error la subir sincronizacion de conteo: intento 11 HTTP/1.1 404 Not Found
+07/11/2025 15:23:06	Error la subir sincronizacion de conteo: intento 12 HTTP/1.1 404 Not Found
+07/11/2025 15:23:13	Inicia proceso gestion de hilos
+07/11/2025 15:23:13	Monitoreo de hilos
+07/11/2025 15:23:13	Ultima interaccion actualizada
+07/11/2025 15:23:13	Cargando configuracion actual de cada hilos
+07/11/2025 15:23:14	Termina carga de configuracion de cada hilo
+07/11/2025 15:23:14	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:23:14	Hilo Alertas
+07/11/2025 15:23:14	Hilo Eventos
+07/11/2025 15:23:14	Hillo Tickets
+07/11/2025 15:23:14	Hilo Acumulados
+07/11/2025 15:23:14	Hilo Cierres
+07/11/2025 15:23:14	Hilo Campañas
+07/11/2025 15:23:14	Hilo Documentosm de pago
+07/11/2025 15:23:14	Hilo Posciones hoy
+07/11/2025 15:23:15	Hilo Olimpiadas
+07/11/2025 15:23:15	Hilo Egresos
+07/11/2025 15:23:15	Hilo Resurtido
+07/11/2025 15:23:15	Hilo Abasto
+07/11/2025 15:23:15	Hilo Agente
+07/11/2025 15:23:15	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:23:15	Termina hilo gestion de hilos
+07/11/2025 15:23:18	Error la subir sincronizacion de conteo: intento 13 HTTP/1.1 404 Not Found
+07/11/2025 15:23:25	Inicinado actualizacion de conteo
+07/11/2025 15:23:26	Obteniendo informacion de conteo de: 2025-11-07
+07/11/2025 15:23:26	Obteniendo configuracion de camara : 1
+07/11/2025 15:23:26	Conteo por dia primer camara
+07/11/2025 15:23:26	Siguiente camara
+07/11/2025 15:23:26	INICIA SINCRONIZACION DE CONTEO
+07/11/2025 15:23:31	Error la subir sincronizacion de conteo: intento 14 HTTP/1.1 404 Not Found
+07/11/2025 15:23:35	Inicia proceso gestion de hilos
+07/11/2025 15:23:35	Monitoreo de hilos
+07/11/2025 15:23:35	Ultima interaccion actualizada
+07/11/2025 15:23:35	Cargando configuracion actual de cada hilos
+07/11/2025 15:23:37	Termina carga de configuracion de cada hilo
+07/11/2025 15:23:37	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:23:37	Hilo Alertas
+07/11/2025 15:23:37	Hilo Eventos
+07/11/2025 15:23:37	Hillo Tickets
+07/11/2025 15:23:37	Hilo Acumulados
+07/11/2025 15:23:37	Hilo Cierres
+07/11/2025 15:23:37	Hilo Campañas
+07/11/2025 15:23:37	Hilo Documentosm de pago
+07/11/2025 15:23:37	Hilo Posciones hoy
+07/11/2025 15:23:37	Hilo Olimpiadas
+07/11/2025 15:23:37	Hilo Egresos
+07/11/2025 15:23:37	Hilo Resurtido
+07/11/2025 15:23:37	Hilo Abasto
+07/11/2025 15:23:37	Hilo Agente
+07/11/2025 15:23:37	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:23:37	Termina hilo gestion de hilos
+07/11/2025 15:23:37	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 15:23:43	Error la subir sincronizacion de conteo: intento 15 HTTP/1.1 404 Not Found
+07/11/2025 15:23:43	Error al subir el tabla de conteo de datos
+07/11/2025 15:23:43	
+07/11/2025 15:23:49	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 15:23:53	Error la subir sincronizacion de conteo: intento 1 HTTP/1.1 404 Not Found
+07/11/2025 15:23:57	Inicia proceso gestion de hilos
+07/11/2025 15:23:57	Monitoreo de hilos
+07/11/2025 15:23:57	Ultima interaccion actualizada
+07/11/2025 15:23:57	Cargando configuracion actual de cada hilos
+07/11/2025 15:23:59	Termina carga de configuracion de cada hilo
+07/11/2025 15:23:59	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:23:59	Hilo Alertas
+07/11/2025 15:23:59	Hilo Eventos
+07/11/2025 15:23:59	Hillo Tickets
+07/11/2025 15:23:59	Hilo Acumulados
+07/11/2025 15:23:59	Hilo Cierres
+07/11/2025 15:23:59	Hilo Campañas
+07/11/2025 15:23:59	Hilo Documentosm de pago
+07/11/2025 15:23:59	Hilo Posciones hoy
+07/11/2025 15:23:59	Hilo Olimpiadas
+07/11/2025 15:23:59	Hilo Egresos
+07/11/2025 15:23:59	Hilo Resurtido
+07/11/2025 15:23:59	Hilo Abasto
+07/11/2025 15:23:59	Hilo Agente
+07/11/2025 15:23:59	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:23:59	Termina hilo gestion de hilos
+07/11/2025 15:24:01	Error la subir sincronizacion de conteo: intento 3 HTTP/1.1 404 Not Found
+07/11/2025 15:24:04	Error la subir sincronizacion de conteo: intento 2 HTTP/1.1 404 Not Found
+07/11/2025 15:24:13	Error la subir sincronizacion de conteo: intento 4 HTTP/1.1 404 Not Found
+07/11/2025 15:24:16	Error la subir sincronizacion de conteo: intento 3 HTTP/1.1 404 Not Found
+07/11/2025 15:24:19	Inicia proceso gestion de hilos
+07/11/2025 15:24:19	Monitoreo de hilos
+07/11/2025 15:24:19	Ultima interaccion actualizada
+07/11/2025 15:24:19	Cargando configuracion actual de cada hilos
+07/11/2025 15:24:21	Termina carga de configuracion de cada hilo
+07/11/2025 15:24:21	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:24:21	Hilo Alertas
+07/11/2025 15:24:21	Hilo Eventos
+07/11/2025 15:24:21	Hillo Tickets
+07/11/2025 15:24:21	Hilo Acumulados
+07/11/2025 15:24:21	Hilo Cierres
+07/11/2025 15:24:21	Hilo Campañas
+07/11/2025 15:24:21	Hilo Documentosm de pago
+07/11/2025 15:24:21	Hilo Posciones hoy
+07/11/2025 15:24:21	Hilo Olimpiadas
+07/11/2025 15:24:21	Hilo Egresos
+07/11/2025 15:24:21	Hilo Resurtido
+07/11/2025 15:24:21	Hilo Abasto
+07/11/2025 15:24:21	Hilo Agente
+07/11/2025 15:24:21	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:24:21	Termina hilo gestion de hilos
+07/11/2025 15:24:24	Validacion de version
+07/11/2025 15:24:24	No hay versiones nuevas
+07/11/2025 15:24:26	Error la subir sincronizacion de conteo: intento 5 HTTP/1.1 404 Not Found
+07/11/2025 15:24:27	Error la subir sincronizacion de conteo: intento 4 HTTP/1.1 404 Not Found
+07/11/2025 15:24:37	Error la subir sincronizacion de conteo: intento 6 HTTP/1.1 404 Not Found
+07/11/2025 15:24:38	Error la subir sincronizacion de conteo: intento 5 HTTP/1.1 404 Not Found
+07/11/2025 15:24:41	Inicia proceso gestion de hilos
+07/11/2025 15:24:41	Monitoreo de hilos
+07/11/2025 15:24:41	Ultima interaccion actualizada
+07/11/2025 15:24:41	Cargando configuracion actual de cada hilos
+07/11/2025 15:24:44	Termina carga de configuracion de cada hilo
+07/11/2025 15:24:44	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:24:44	Hilo Alertas
+07/11/2025 15:24:44	Hilo Eventos
+07/11/2025 15:24:44	Hillo Tickets
+07/11/2025 15:24:44	Hilo Acumulados
+07/11/2025 15:24:44	Hilo Sincronizacion
+07/11/2025 15:24:44	Hilo Sincronizacion
+07/11/2025 15:24:44	Hilo Cierres
+07/11/2025 15:24:44	Hilo Campañas
+07/11/2025 15:24:44	Hilo Documentosm de pago
+07/11/2025 15:24:44	Hilo Posciones hoy
+07/11/2025 15:24:44	Hilo Olimpiadas
+07/11/2025 15:24:44	Hilo Egresos
+07/11/2025 15:24:44	Hilo Resurtido
+07/11/2025 15:24:44	Hilo Abasto
+07/11/2025 15:24:44	Hilo Agente
+07/11/2025 15:24:44	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:24:44	Termina hilo gestion de hilos
+07/11/2025 15:24:47	Error la subir sincronizacion de conteo: intento 7 HTTP/1.1 404 Not Found
+07/11/2025 15:24:48	Error la subir sincronizacion de conteo: intento 6 HTTP/1.1 404 Not Found
+07/11/2025 15:24:58	Error la subir sincronizacion de conteo: intento 8 HTTP/1.1 404 Not Found
+07/11/2025 15:24:59	Error la subir sincronizacion de conteo: intento 7 HTTP/1.1 404 Not Found
+07/11/2025 15:25:04	Inicia proceso gestion de hilos
+07/11/2025 15:25:04	Monitoreo de hilos
+07/11/2025 15:25:04	Ultima interaccion actualizada
+07/11/2025 15:25:04	Cargando configuracion actual de cada hilos
+07/11/2025 15:25:06	Termina carga de configuracion de cada hilo
+07/11/2025 15:25:06	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:25:06	Hilo Alertas
+07/11/2025 15:25:07	Hilo Eventos
+07/11/2025 15:25:07	Hillo Tickets
+07/11/2025 15:25:07	Hilo Acumulados
+07/11/2025 15:25:07	Hilo Sincronizacion
+07/11/2025 15:25:07	Hilo Sincronizacion
+07/11/2025 15:25:07	Hilo Cierres
+07/11/2025 15:25:07	Hilo Campañas
+07/11/2025 15:25:07	Hilo Documentosm de pago
+07/11/2025 15:25:07	Hilo Posciones hoy
+07/11/2025 15:25:07	Hilo Olimpiadas
+07/11/2025 15:25:07	Hilo Egresos
+07/11/2025 15:25:07	Hilo Resurtido
+07/11/2025 15:25:07	Hilo Abasto
+07/11/2025 15:25:07	Hilo Agente
+07/11/2025 15:25:07	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:25:07	Termina hilo gestion de hilos
+07/11/2025 15:25:10	Error la subir sincronizacion de conteo: intento 9 HTTP/1.1 404 Not Found
+07/11/2025 15:25:11	Error la subir sincronizacion de conteo: intento 8 HTTP/1.1 404 Not Found
+07/11/2025 15:25:22	Error la subir sincronizacion de conteo: intento 10 HTTP/1.1 404 Not Found
+07/11/2025 15:25:22	Error la subir sincronizacion de conteo: intento 9 HTTP/1.1 404 Not Found
+07/11/2025 15:25:27	Inicia proceso gestion de hilos
+07/11/2025 15:25:27	Monitoreo de hilos
+07/11/2025 15:25:27	Ultima interaccion actualizada
+07/11/2025 15:25:27	Cargando configuracion actual de cada hilos
+07/11/2025 15:25:30	Termina carga de configuracion de cada hilo
+07/11/2025 15:25:30	Inicia ciclo procesamiento de cada hilo
+07/11/2025 15:25:30	Hilo Alertas
+07/11/2025 15:25:30	Hilo Eventos
+07/11/2025 15:25:30	Hillo Tickets
+07/11/2025 15:25:30	Hilo Acumulados
+07/11/2025 15:25:30	Hilo Sincronizacion
+07/11/2025 15:25:30	Hilo Sincronizacion
+07/11/2025 15:25:30	Hilo Cierres
+07/11/2025 15:25:30	Hilo Campañas
+07/11/2025 15:25:30	Hilo Documentosm de pago
+07/11/2025 15:25:30	Hilo Posciones hoy
+07/11/2025 15:25:30	Hilo Olimpiadas
+07/11/2025 15:25:30	Hilo Egresos
+07/11/2025 15:25:30	Hilo Resurtido
+07/11/2025 15:25:30	Hilo Abasto
+07/11/2025 15:25:30	Hilo Agente
+07/11/2025 15:25:30	Termina ciclo procesamiento de cada hilo
+07/11/2025 15:25:30	Termina hilo gestion de hilos
+07/11/2025 15:25:35	Error la subir sincronizacion de conteo: intento 11 HTTP/1.1 404 Not Found
+07/11/2025 15:25:35	Error la subir sincronizacion de conteo: intento 10 HTTP/1.1 404 Not Found
+07/11/2025 15:25:44	Error la subir sincronizacion de conteo: intento 11 HTTP/1.1 404 Not Found
+07/11/2025 15:25:44	Error la subir sincronizacion de conteo: intento 12 HTTP/1.1 404 Not Found

@@ -1,0 +1,2137 @@
+25/09/2025 03:33:24	********** INICIA APLICACION **********
+25/09/2025 03:33:24	A1
+25/09/2025 03:33:24	Esperando para iniciar 5 segundos
+25/09/2025 03:33:24	A2
+25/09/2025 03:33:24	A3
+25/09/2025 03:33:24	A4
+25/09/2025 03:33:24	T1
+25/09/2025 03:33:24	T2
+25/09/2025 03:33:24	A FIN
+25/09/2025 03:33:29	B1
+25/09/2025 03:33:29	B2
+25/09/2025 03:33:29	Creando hilos
+25/09/2025 03:33:29	Inicializando la configuracion
+25/09/2025 03:33:29	Validar el archivo de conexion TNSNAMES
+25/09/2025 03:33:29	Creando conexiones
+25/09/2025 03:33:29	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 03:33:29	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 03:33:29	Descargfar guardian
+25/09/2025 03:33:29	Tarea terminada
+25/09/2025 03:33:29	Descargando
+25/09/2025 03:33:31	Descargado
+25/09/2025 03:33:31	Guardian Iniciado
+25/09/2025 03:33:31	AutoActualizador iniciado
+25/09/2025 03:33:31	Conexiones creadas
+25/09/2025 03:33:31	Configuraciones iniciales cargadas
+25/09/2025 03:33:31	Creando Hilos
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Alertas Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Alertas Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Tickets Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Acumulados Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Sincronizacion Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Acumulados Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Acumulados Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Acumulados Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Acumulados Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Acumulados Creado
+25/09/2025 03:33:31	Hilo en cola
+25/09/2025 03:33:31	Hilo de Acumulados Creado
+25/09/2025 03:33:32	Hilo en cola
+25/09/2025 03:33:32	Hilo de Acumulados Creado
+25/09/2025 03:33:32	Hilo en cola
+25/09/2025 03:33:32	Hilo de Acumulados Creado
+25/09/2025 03:33:32	Hilo de Resurtido Creado
+25/09/2025 03:33:32	Hilo en cola
+25/09/2025 03:33:32	Hilo de Acumulados Creado
+25/09/2025 03:33:32	Termina Timer Inicial
+25/09/2025 03:33:32	B FIN
+25/09/2025 03:33:32	Auto Actualzar
+25/09/2025 03:33:32	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 03:33:52	Inicia proceso gestion de hilos
+25/09/2025 03:33:52	Monitoreo de hilos
+25/09/2025 03:33:52	Ultima interaccion actualizada
+25/09/2025 03:33:52	Cargando configuracion actual de cada hilos
+25/09/2025 03:33:52	Termina carga de configuracion de cada hilo
+25/09/2025 03:33:52	Inicia ciclo procesamiento de cada hilo
+25/09/2025 03:33:52	Hilo Alertas
+25/09/2025 03:33:52	Hilo Eventos
+25/09/2025 03:33:53	Hillo Tickets
+25/09/2025 03:33:53	Hilo Acumulados
+25/09/2025 03:33:53	Hilo Cierres
+25/09/2025 03:33:53	Hilo Campañas
+25/09/2025 03:33:53	Hilo Documentosm de pago
+25/09/2025 03:33:53	Hilo Posciones hoy
+25/09/2025 03:33:53	Hilo Olimpiadas
+25/09/2025 03:33:53	Hilo Egresos
+25/09/2025 03:33:53	Hilo Resurtido
+25/09/2025 03:33:53	Hilo Abasto
+25/09/2025 03:33:53	Termina ciclo procesamiento de cada hilo
+25/09/2025 03:33:53	Termina hilo gestion de hilos
+25/09/2025 03:33:53	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 03:33:54	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 03:33:54	Terminando hilo TSincroAbasto
+25/09/2025 03:34:17	Inicia proceso gestion de hilos
+25/09/2025 03:34:17	Monitoreo de hilos
+25/09/2025 03:34:17	Ultima interaccion actualizada
+25/09/2025 03:34:17	Cargando configuracion actual de cada hilos
+25/09/2025 03:34:19	Termina carga de configuracion de cada hilo
+25/09/2025 03:34:19	Inicia ciclo procesamiento de cada hilo
+25/09/2025 03:34:19	Hilo Alertas
+25/09/2025 03:34:19	Hilo Eventos
+25/09/2025 03:34:19	Hillo Tickets
+25/09/2025 03:34:19	Hilo Acumulados
+25/09/2025 03:34:19	Hilo Cierres
+25/09/2025 03:34:19	Hilo Campañas
+25/09/2025 03:34:19	Hilo Documentosm de pago
+25/09/2025 03:34:19	Hilo Posciones hoy
+25/09/2025 03:34:19	Hilo Olimpiadas
+25/09/2025 03:34:19	Hilo Egresos
+25/09/2025 03:34:19	Hilo Resurtido
+25/09/2025 03:34:19	Hilo Abasto
+25/09/2025 03:34:19	Termina ciclo procesamiento de cada hilo
+25/09/2025 03:34:19	Termina hilo gestion de hilos
+25/09/2025 03:34:20	Terminando hilo TTProcesosCierre
+25/09/2025 03:34:31	Inicinado actualizacion de conteo
+25/09/2025 03:34:31	Obteniendo informacion de conteo de: 2025-09-24
+25/09/2025 03:34:52	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 03:35:13	INICIA SINCRONIZACION DE CONTEO
+25/09/2025 03:35:14	ERROR: ERROR sin datos de sitio
+25/09/2025 03:35:14	TERMINAL SINCRONIZACION DE CONTEO
+25/09/2025 03:35:23	Inicia proceso gestion de hilos
+25/09/2025 03:35:23	Monitoreo de hilos
+25/09/2025 03:35:31	Ultima interaccion actualizada
+25/09/2025 03:35:31	Cargando configuracion actual de cada hilos
+25/09/2025 03:38:28	Termina carga de configuracion de cada hilo
+25/09/2025 03:38:28	Inicia ciclo procesamiento de cada hilo
+25/09/2025 03:38:28	Hilo Alertas
+25/09/2025 03:38:28	Hilo Eventos
+25/09/2025 03:38:28	Hillo Tickets
+25/09/2025 03:38:28	Hilo Acumulados
+25/09/2025 03:38:28	Hilo Cierres
+25/09/2025 03:38:28	Hilo Campañas
+25/09/2025 03:38:28	Hilo Documentosm de pago
+25/09/2025 03:38:28	Hilo Posciones hoy
+25/09/2025 03:38:28	Hilo Olimpiadas
+25/09/2025 03:38:28	Hilo Egresos
+25/09/2025 03:38:28	Hilo Resurtido
+25/09/2025 03:38:28	Hilo Abasto
+25/09/2025 03:38:28	Termina ciclo procesamiento de cada hilo
+25/09/2025 03:38:28	Termina hilo gestion de hilos
+25/09/2025 03:38:31	Validacion de version
+25/09/2025 03:38:31	No hay versiones nuevas
+25/09/2025 03:38:40	Terminando hilo THCampania
+25/09/2025 03:38:48	Inicia proceso gestion de hilos
+25/09/2025 03:38:48	Monitoreo de hilos
+25/09/2025 03:38:49	Ultima interaccion actualizada
+25/09/2025 03:38:49	Cargando configuracion actual de cada hilos
+25/09/2025 03:39:03	Termina carga de configuracion de cada hilo
+25/09/2025 03:39:03	Inicia ciclo procesamiento de cada hilo
+25/09/2025 03:39:03	Hilo Alertas
+25/09/2025 03:39:04	Hilo Eventos
+25/09/2025 03:39:04	Hillo Tickets
+25/09/2025 03:39:04	Hilo Acumulados
+25/09/2025 03:39:04	Hilo Cierres
+25/09/2025 03:39:04	Hilo Campañas
+25/09/2025 03:39:04	Hilo Documentosm de pago
+25/09/2025 03:39:04	Hilo Posciones hoy
+25/09/2025 03:39:04	Hilo Olimpiadas
+25/09/2025 03:39:04	Hilo Egresos
+25/09/2025 03:39:04	Hilo Resurtido
+25/09/2025 03:39:04	Hilo Abasto
+25/09/2025 03:39:04	Termina ciclo procesamiento de cada hilo
+25/09/2025 03:39:04	Termina hilo gestion de hilos
+25/09/2025 04:21:36	********** INICIA APLICACION **********
+25/09/2025 04:21:36	A1
+25/09/2025 04:21:36	Esperando para iniciar 5 segundos
+25/09/2025 04:21:36	A2
+25/09/2025 04:21:36	A3
+25/09/2025 04:21:36	A4
+25/09/2025 04:21:36	T1
+25/09/2025 04:21:37	T2
+25/09/2025 04:21:37	A FIN
+25/09/2025 04:21:41	B1
+25/09/2025 04:21:41	B2
+25/09/2025 04:21:41	Creando hilos
+25/09/2025 04:21:41	Inicializando la configuracion
+25/09/2025 04:21:41	Validar el archivo de conexion TNSNAMES
+25/09/2025 04:21:41	Creando conexiones
+25/09/2025 04:21:42	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 04:21:42	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 04:21:42	Descargfar guardian
+25/09/2025 04:21:42	Tarea terminada
+25/09/2025 04:21:42	Descargando
+25/09/2025 04:21:43	Descargado
+25/09/2025 04:21:43	Guardian Iniciado
+25/09/2025 04:21:43	AutoActualizador iniciado
+25/09/2025 04:21:43	Conexiones creadas
+25/09/2025 04:21:43	Configuraciones iniciales cargadas
+25/09/2025 04:21:43	Creando Hilos
+25/09/2025 04:21:43	Hilo en cola
+25/09/2025 04:21:43	Hilo de Alertas Creado
+25/09/2025 04:21:43	Hilo en cola
+25/09/2025 04:21:43	Hilo de Alertas Creado
+25/09/2025 04:21:43	Hilo en cola
+25/09/2025 04:21:43	Hilo de Tickets Creado
+25/09/2025 04:21:43	Hilo en cola
+25/09/2025 04:21:43	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Sincronizacion Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Hilo de Resurtido Creado
+25/09/2025 04:21:44	Hilo en cola
+25/09/2025 04:21:44	Hilo de Acumulados Creado
+25/09/2025 04:21:44	Termina Timer Inicial
+25/09/2025 04:21:44	B FIN
+25/09/2025 04:21:44	Auto Actualzar
+25/09/2025 04:21:44	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 04:22:04	Inicia proceso gestion de hilos
+25/09/2025 04:22:04	Monitoreo de hilos
+25/09/2025 04:22:04	Ultima interaccion actualizada
+25/09/2025 04:22:04	Cargando configuracion actual de cada hilos
+25/09/2025 04:22:05	Termina carga de configuracion de cada hilo
+25/09/2025 04:22:05	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:22:05	Hilo Alertas
+25/09/2025 04:22:05	Hilo Eventos
+25/09/2025 04:22:05	Hillo Tickets
+25/09/2025 04:22:05	Hilo Acumulados
+25/09/2025 04:22:05	Hilo Cierres
+25/09/2025 04:22:05	Hilo Campañas
+25/09/2025 04:22:05	Hilo Documentosm de pago
+25/09/2025 04:22:05	Hilo Posciones hoy
+25/09/2025 04:22:05	Hilo Olimpiadas
+25/09/2025 04:22:05	Hilo Egresos
+25/09/2025 04:22:05	Hilo Resurtido
+25/09/2025 04:22:05	Hilo Abasto
+25/09/2025 04:22:05	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:22:05	Termina hilo gestion de hilos
+25/09/2025 04:22:05	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 04:22:06	Terminando hilo TSincroAbasto
+25/09/2025 04:22:06	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 04:22:07	Terminando hilo TTProcesosCierre
+25/09/2025 04:22:09	Terminando hilo THCampania
+25/09/2025 04:22:25	Inicia proceso gestion de hilos
+25/09/2025 04:22:25	Monitoreo de hilos
+25/09/2025 04:22:26	Ultima interaccion actualizada
+25/09/2025 04:22:26	Cargando configuracion actual de cada hilos
+25/09/2025 04:22:39	Termina carga de configuracion de cada hilo
+25/09/2025 04:22:39	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:22:39	Hilo Alertas
+25/09/2025 04:22:39	Hilo Eventos
+25/09/2025 04:22:39	Hillo Tickets
+25/09/2025 04:22:39	Hilo Acumulados
+25/09/2025 04:22:39	Hilo Cierres
+25/09/2025 04:22:39	Hilo Campañas
+25/09/2025 04:22:39	Hilo Documentosm de pago
+25/09/2025 04:22:39	Hilo Posciones hoy
+25/09/2025 04:22:39	Hilo Olimpiadas
+25/09/2025 04:22:39	Hilo Egresos
+25/09/2025 04:22:39	Hilo Resurtido
+25/09/2025 04:22:39	Hilo Abasto
+25/09/2025 04:22:39	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:22:39	Termina hilo gestion de hilos
+25/09/2025 04:22:43	Inicinado actualizacion de conteo
+25/09/2025 04:22:44	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 04:23:06	INICIA SINCRONIZACION DE CONTEO
+25/09/2025 04:23:06	ERROR: ERROR sin datos de sitio
+25/09/2025 04:23:06	TERMINAL SINCRONIZACION DE CONTEO
+25/09/2025 04:23:06	Inicia proceso gestion de hilos
+25/09/2025 04:23:06	Monitoreo de hilos
+25/09/2025 04:23:06	Ultima interaccion actualizada
+25/09/2025 04:23:06	Cargando configuracion actual de cada hilos
+25/09/2025 04:23:07	Termina carga de configuracion de cada hilo
+25/09/2025 04:23:07	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:23:07	Hilo Alertas
+25/09/2025 04:23:07	Hilo Eventos
+25/09/2025 04:23:07	Hillo Tickets
+25/09/2025 04:23:07	Hilo Acumulados
+25/09/2025 04:23:07	Hilo Cierres
+25/09/2025 04:23:07	Hilo Campañas
+25/09/2025 04:23:07	Hilo Documentosm de pago
+25/09/2025 04:23:07	Hilo Posciones hoy
+25/09/2025 04:23:07	Hilo Olimpiadas
+25/09/2025 04:23:07	Hilo Egresos
+25/09/2025 04:23:07	Hilo Resurtido
+25/09/2025 04:23:07	Hilo Abasto
+25/09/2025 04:23:08	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:23:08	Termina hilo gestion de hilos
+25/09/2025 04:23:28	Inicia proceso gestion de hilos
+25/09/2025 04:23:28	Monitoreo de hilos
+25/09/2025 04:23:28	Ultima interaccion actualizada
+25/09/2025 04:23:28	Cargando configuracion actual de cada hilos
+25/09/2025 04:23:29	Termina carga de configuracion de cada hilo
+25/09/2025 04:23:29	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:23:29	Hilo Alertas
+25/09/2025 04:23:29	Hilo Eventos
+25/09/2025 04:23:29	Hillo Tickets
+25/09/2025 04:23:29	Hilo Acumulados
+25/09/2025 04:23:29	Hilo Sincronizacion
+25/09/2025 04:23:29	Hilo Sincronizacion
+25/09/2025 04:23:29	Hilo Cierres
+25/09/2025 04:23:29	Hilo Campañas
+25/09/2025 04:23:29	Hilo Documentosm de pago
+25/09/2025 04:23:29	Hilo Posciones hoy
+25/09/2025 04:23:29	Hilo Olimpiadas
+25/09/2025 04:23:29	Hilo Egresos
+25/09/2025 04:23:29	Hilo Resurtido
+25/09/2025 04:23:29	Hilo Abasto
+25/09/2025 04:23:29	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:23:29	Termina hilo gestion de hilos
+25/09/2025 04:23:49	Inicia proceso gestion de hilos
+25/09/2025 04:23:49	Monitoreo de hilos
+25/09/2025 04:23:49	Ultima interaccion actualizada
+25/09/2025 04:23:49	Cargando configuracion actual de cada hilos
+25/09/2025 04:23:50	Termina carga de configuracion de cada hilo
+25/09/2025 04:23:50	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:23:50	Hilo Alertas
+25/09/2025 04:23:50	Hilo Eventos
+25/09/2025 04:23:50	Hillo Tickets
+25/09/2025 04:23:50	Hilo Acumulados
+25/09/2025 04:23:50	Hilo Sincronizacion
+25/09/2025 04:23:50	Hilo Sincronizacion
+25/09/2025 04:23:50	Hilo Cierres
+25/09/2025 04:23:50	Hilo Campañas
+25/09/2025 04:23:50	Hilo Documentosm de pago
+25/09/2025 04:23:50	Hilo Posciones hoy
+25/09/2025 04:23:50	Hilo Olimpiadas
+25/09/2025 04:23:50	Hilo Egresos
+25/09/2025 04:23:50	Hilo Resurtido
+25/09/2025 04:23:50	Hilo Abasto
+25/09/2025 04:23:50	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:23:50	Termina hilo gestion de hilos
+25/09/2025 04:24:11	Inicia proceso gestion de hilos
+25/09/2025 04:24:11	Monitoreo de hilos
+25/09/2025 04:24:11	Ultima interaccion actualizada
+25/09/2025 04:24:11	Cargando configuracion actual de cada hilos
+25/09/2025 04:24:11	Termina carga de configuracion de cada hilo
+25/09/2025 04:24:11	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:24:11	Hilo Alertas
+25/09/2025 04:24:11	Hilo Eventos
+25/09/2025 04:24:11	Hillo Tickets
+25/09/2025 04:24:11	Hilo Acumulados
+25/09/2025 04:24:11	Hilo Sincronizacion
+25/09/2025 04:24:11	Hilo Sincronizacion
+25/09/2025 04:24:11	Hilo Cierres
+25/09/2025 04:24:11	Hilo Campañas
+25/09/2025 04:24:11	Hilo Documentosm de pago
+25/09/2025 04:24:11	Hilo Posciones hoy
+25/09/2025 04:24:11	Hilo Olimpiadas
+25/09/2025 04:24:11	Hilo Egresos
+25/09/2025 04:24:11	Hilo Resurtido
+25/09/2025 04:24:11	Hilo Abasto
+25/09/2025 04:24:11	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:24:11	Termina hilo gestion de hilos
+25/09/2025 04:24:31	Inicia proceso gestion de hilos
+25/09/2025 04:24:31	Monitoreo de hilos
+25/09/2025 04:24:31	Ultima interaccion actualizada
+25/09/2025 04:24:31	Cargando configuracion actual de cada hilos
+25/09/2025 04:24:32	Termina carga de configuracion de cada hilo
+25/09/2025 04:24:32	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:24:32	Hilo Alertas
+25/09/2025 04:24:32	Hilo Eventos
+25/09/2025 04:24:32	Hillo Tickets
+25/09/2025 04:24:32	Hilo Acumulados
+25/09/2025 04:24:32	Hilo Sincronizacion
+25/09/2025 04:24:32	Hilo Sincronizacion
+25/09/2025 04:24:32	Hilo Cierres
+25/09/2025 04:24:32	Hilo Campañas
+25/09/2025 04:24:32	Hilo Documentosm de pago
+25/09/2025 04:24:32	Hilo Posciones hoy
+25/09/2025 04:24:32	Hilo Olimpiadas
+25/09/2025 04:24:32	Hilo Egresos
+25/09/2025 04:24:32	Hilo Resurtido
+25/09/2025 04:24:32	Hilo Abasto
+25/09/2025 04:24:32	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:24:32	Termina hilo gestion de hilos
+25/09/2025 04:24:52	Inicia proceso gestion de hilos
+25/09/2025 04:24:52	Monitoreo de hilos
+25/09/2025 04:24:52	Ultima interaccion actualizada
+25/09/2025 04:24:52	Cargando configuracion actual de cada hilos
+25/09/2025 04:24:53	Termina carga de configuracion de cada hilo
+25/09/2025 04:24:53	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:24:53	Hilo Alertas
+25/09/2025 04:24:53	Hilo Eventos
+25/09/2025 04:24:53	Hillo Tickets
+25/09/2025 04:24:53	Hilo Acumulados
+25/09/2025 04:24:53	Hilo Sincronizacion
+25/09/2025 04:24:53	Hilo Sincronizacion
+25/09/2025 04:24:53	Hilo Cierres
+25/09/2025 04:24:53	Hilo Campañas
+25/09/2025 04:24:53	Hilo Documentosm de pago
+25/09/2025 04:24:53	Hilo Posciones hoy
+25/09/2025 04:24:53	Hilo Olimpiadas
+25/09/2025 04:24:53	Hilo Egresos
+25/09/2025 04:24:53	Hilo Resurtido
+25/09/2025 04:24:53	Hilo Abasto
+25/09/2025 04:24:53	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:24:53	Termina hilo gestion de hilos
+25/09/2025 04:24:57	Terminando hilo TTResurtido
+25/09/2025 04:25:13	Inicia proceso gestion de hilos
+25/09/2025 04:25:13	Monitoreo de hilos
+25/09/2025 04:25:13	Ultima interaccion actualizada
+25/09/2025 04:25:13	Cargando configuracion actual de cada hilos
+25/09/2025 04:25:14	Termina carga de configuracion de cada hilo
+25/09/2025 04:25:14	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:25:14	Hilo Alertas
+25/09/2025 04:25:14	Hilo Eventos
+25/09/2025 04:25:14	Hillo Tickets
+25/09/2025 04:25:14	Hilo Acumulados
+25/09/2025 04:25:14	Hilo Sincronizacion
+25/09/2025 04:25:14	Hilo Sincronizacion
+25/09/2025 04:25:14	Hilo Cierres
+25/09/2025 04:25:14	Hilo Campañas
+25/09/2025 04:25:14	Hilo Documentosm de pago
+25/09/2025 04:25:14	Hilo Posciones hoy
+25/09/2025 04:25:14	Hilo Olimpiadas
+25/09/2025 04:25:14	Hilo Egresos
+25/09/2025 04:25:14	Hilo Resurtido
+25/09/2025 04:25:14	Hilo Abasto
+25/09/2025 04:25:14	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:25:14	Termina hilo gestion de hilos
+25/09/2025 04:25:34	Inicia proceso gestion de hilos
+25/09/2025 04:25:34	Monitoreo de hilos
+25/09/2025 04:25:34	Ultima interaccion actualizada
+25/09/2025 04:25:34	Cargando configuracion actual de cada hilos
+25/09/2025 04:25:35	Termina carga de configuracion de cada hilo
+25/09/2025 04:25:35	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:25:35	Hilo Alertas
+25/09/2025 04:25:35	Hilo Eventos
+25/09/2025 04:25:35	Hillo Tickets
+25/09/2025 04:25:35	Hilo Acumulados
+25/09/2025 04:25:35	Hilo Sincronizacion
+25/09/2025 04:25:35	Hilo Sincronizacion
+25/09/2025 04:25:35	Hilo Cierres
+25/09/2025 04:25:35	Hilo Campañas
+25/09/2025 04:25:35	Hilo Documentosm de pago
+25/09/2025 04:25:35	Hilo Posciones hoy
+25/09/2025 04:25:35	Hilo Olimpiadas
+25/09/2025 04:25:35	Hilo Egresos
+25/09/2025 04:25:35	Hilo Resurtido
+25/09/2025 04:25:35	Hilo Abasto
+25/09/2025 04:25:35	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:25:35	Termina hilo gestion de hilos
+25/09/2025 04:25:55	Inicia proceso gestion de hilos
+25/09/2025 04:25:55	Monitoreo de hilos
+25/09/2025 04:25:55	Ultima interaccion actualizada
+25/09/2025 04:25:55	Cargando configuracion actual de cada hilos
+25/09/2025 04:25:56	Termina carga de configuracion de cada hilo
+25/09/2025 04:25:56	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:25:56	Hilo Alertas
+25/09/2025 04:25:56	Hilo Eventos
+25/09/2025 04:25:56	Hillo Tickets
+25/09/2025 04:25:56	Hilo Acumulados
+25/09/2025 04:25:56	Hilo Sincronizacion
+25/09/2025 04:25:56	Hilo Sincronizacion
+25/09/2025 04:25:56	Hilo Cierres
+25/09/2025 04:25:56	Hilo Campañas
+25/09/2025 04:25:56	Hilo Documentosm de pago
+25/09/2025 04:25:56	Hilo Posciones hoy
+25/09/2025 04:25:56	Hilo Olimpiadas
+25/09/2025 04:25:56	Hilo Egresos
+25/09/2025 04:25:56	Hilo Resurtido
+25/09/2025 04:25:56	Hilo Abasto
+25/09/2025 04:25:56	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:25:56	Termina hilo gestion de hilos
+25/09/2025 04:26:16	Inicia proceso gestion de hilos
+25/09/2025 04:26:16	Monitoreo de hilos
+25/09/2025 04:26:16	Ultima interaccion actualizada
+25/09/2025 04:26:16	Cargando configuracion actual de cada hilos
+25/09/2025 04:26:17	Termina carga de configuracion de cada hilo
+25/09/2025 04:26:17	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:26:17	Hilo Alertas
+25/09/2025 04:26:17	Hilo Eventos
+25/09/2025 04:26:17	Hillo Tickets
+25/09/2025 04:26:17	Hilo Acumulados
+25/09/2025 04:26:17	Hilo Sincronizacion
+25/09/2025 04:26:17	Hilo Sincronizacion
+25/09/2025 04:26:17	Hilo Cierres
+25/09/2025 04:26:17	Hilo Campañas
+25/09/2025 04:26:17	Hilo Documentosm de pago
+25/09/2025 04:26:17	Hilo Posciones hoy
+25/09/2025 04:26:17	Hilo Olimpiadas
+25/09/2025 04:26:17	Hilo Egresos
+25/09/2025 04:26:17	Hilo Resurtido
+25/09/2025 04:26:17	Hilo Abasto
+25/09/2025 04:26:17	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:26:17	Termina hilo gestion de hilos
+25/09/2025 04:35:34	********** INICIA APLICACION **********
+25/09/2025 04:35:34	A1
+25/09/2025 04:35:34	Esperando para iniciar 5 segundos
+25/09/2025 04:35:34	A2
+25/09/2025 04:35:34	A3
+25/09/2025 04:35:34	A4
+25/09/2025 04:35:34	T1
+25/09/2025 04:35:34	T2
+25/09/2025 04:35:34	A FIN
+25/09/2025 04:35:39	B1
+25/09/2025 04:35:39	B2
+25/09/2025 04:35:39	Creando hilos
+25/09/2025 04:35:39	Inicializando la configuracion
+25/09/2025 04:35:39	Validar el archivo de conexion TNSNAMES
+25/09/2025 04:35:39	Creando conexiones
+25/09/2025 04:35:39	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 04:35:39	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 04:35:39	Descargfar guardian
+25/09/2025 04:35:39	Tarea terminada
+25/09/2025 04:35:39	Descargando
+25/09/2025 04:35:41	Descargado
+25/09/2025 04:35:41	Guardian Iniciado
+25/09/2025 04:35:41	AutoActualizador iniciado
+25/09/2025 04:35:41	Conexiones creadas
+25/09/2025 04:35:41	Configuraciones iniciales cargadas
+25/09/2025 04:35:41	Creando Hilos
+25/09/2025 04:35:41	Hilo en cola
+25/09/2025 04:35:41	Hilo de Alertas Creado
+25/09/2025 04:35:41	Hilo en cola
+25/09/2025 04:35:41	Hilo de Alertas Creado
+25/09/2025 04:35:41	Hilo en cola
+25/09/2025 04:35:41	Hilo de Tickets Creado
+25/09/2025 04:35:41	Hilo en cola
+25/09/2025 04:35:41	Hilo de Acumulados Creado
+25/09/2025 04:35:41	Hilo en cola
+25/09/2025 04:35:41	Hilo de Sincronizacion Creado
+25/09/2025 04:35:41	Hilo en cola
+25/09/2025 04:35:41	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Hilo de Resurtido Creado
+25/09/2025 04:35:42	Hilo en cola
+25/09/2025 04:35:42	Hilo de Acumulados Creado
+25/09/2025 04:35:42	Termina Timer Inicial
+25/09/2025 04:35:42	B FIN
+25/09/2025 04:35:42	Auto Actualzar
+25/09/2025 04:35:42	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 04:36:02	Inicia proceso gestion de hilos
+25/09/2025 04:36:02	Monitoreo de hilos
+25/09/2025 04:36:02	Ultima interaccion actualizada
+25/09/2025 04:36:02	Cargando configuracion actual de cada hilos
+25/09/2025 04:36:03	Termina carga de configuracion de cada hilo
+25/09/2025 04:36:03	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:36:03	Hilo Alertas
+25/09/2025 04:36:03	Hilo Eventos
+25/09/2025 04:36:03	Hillo Tickets
+25/09/2025 04:36:03	Hilo Acumulados
+25/09/2025 04:36:03	Hilo Cierres
+25/09/2025 04:36:03	Hilo Campañas
+25/09/2025 04:36:03	Hilo Documentosm de pago
+25/09/2025 04:36:03	Hilo Posciones hoy
+25/09/2025 04:36:03	Hilo Olimpiadas
+25/09/2025 04:36:03	Hilo Egresos
+25/09/2025 04:36:03	Hilo Resurtido
+25/09/2025 04:36:03	Hilo Abasto
+25/09/2025 04:36:03	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:36:03	Termina hilo gestion de hilos
+25/09/2025 04:36:44	Inicia proceso gestion de hilos
+25/09/2025 04:36:44	Monitoreo de hilos
+25/09/2025 04:38:05	********** INICIA APLICACION **********
+25/09/2025 04:38:05	A1
+25/09/2025 04:38:05	Esperando para iniciar 5 segundos
+25/09/2025 04:38:05	A2
+25/09/2025 04:38:05	A3
+25/09/2025 04:38:05	A4
+25/09/2025 04:38:05	T1
+25/09/2025 04:38:05	T2
+25/09/2025 04:38:05	A FIN
+25/09/2025 04:38:10	B1
+25/09/2025 04:38:10	B2
+25/09/2025 04:38:10	Creando hilos
+25/09/2025 04:38:10	Inicializando la configuracion
+25/09/2025 04:38:10	Validar el archivo de conexion TNSNAMES
+25/09/2025 04:38:10	Creando conexiones
+25/09/2025 04:38:10	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 04:38:10	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 04:38:10	Descargfar guardian
+25/09/2025 04:38:10	Tarea terminada
+25/09/2025 04:38:10	Descargando
+25/09/2025 04:38:12	Descargado
+25/09/2025 04:38:12	Guardian Iniciado
+25/09/2025 04:38:12	AutoActualizador iniciado
+25/09/2025 04:38:12	Conexiones creadas
+25/09/2025 04:38:12	Configuraciones iniciales cargadas
+25/09/2025 04:38:12	Creando Hilos
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Alertas Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Alertas Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Tickets Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Acumulados Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Sincronizacion Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Acumulados Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Acumulados Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Acumulados Creado
+25/09/2025 04:38:12	Hilo en cola
+25/09/2025 04:38:12	Hilo de Acumulados Creado
+25/09/2025 04:38:13	Hilo en cola
+25/09/2025 04:38:13	Hilo de Acumulados Creado
+25/09/2025 04:38:13	Hilo en cola
+25/09/2025 04:38:13	Hilo de Acumulados Creado
+25/09/2025 04:38:13	Hilo en cola
+25/09/2025 04:38:13	Hilo de Acumulados Creado
+25/09/2025 04:38:13	Hilo en cola
+25/09/2025 04:38:13	Hilo de Acumulados Creado
+25/09/2025 04:38:13	Hilo de Resurtido Creado
+25/09/2025 04:38:13	Hilo en cola
+25/09/2025 04:38:13	Hilo de Acumulados Creado
+25/09/2025 04:38:13	Termina Timer Inicial
+25/09/2025 04:38:13	B FIN
+25/09/2025 04:38:13	Auto Actualzar
+25/09/2025 04:38:13	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 04:38:33	Inicia proceso gestion de hilos
+25/09/2025 04:38:33	Monitoreo de hilos
+25/09/2025 04:38:33	Ultima interaccion actualizada
+25/09/2025 04:38:33	Cargando configuracion actual de cada hilos
+25/09/2025 04:38:33	Termina carga de configuracion de cada hilo
+25/09/2025 04:38:33	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:38:33	Hilo Alertas
+25/09/2025 04:38:33	Hilo Eventos
+25/09/2025 04:38:33	Hillo Tickets
+25/09/2025 04:38:33	Hilo Acumulados
+25/09/2025 04:38:34	Hilo Cierres
+25/09/2025 04:38:34	Hilo Campañas
+25/09/2025 04:38:34	Hilo Documentosm de pago
+25/09/2025 04:38:34	Hilo Posciones hoy
+25/09/2025 04:38:34	Hilo Olimpiadas
+25/09/2025 04:38:34	Hilo Egresos
+25/09/2025 04:38:34	Hilo Resurtido
+25/09/2025 04:38:34	Hilo Abasto
+25/09/2025 04:38:34	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:38:34	Termina hilo gestion de hilos
+25/09/2025 04:38:34	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 04:38:34	Terminando hilo TSincroAbasto
+25/09/2025 04:38:34	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 04:38:57	Inicia proceso gestion de hilos
+25/09/2025 04:38:57	Monitoreo de hilos
+25/09/2025 04:38:57	Ultima interaccion actualizada
+25/09/2025 04:38:57	Cargando configuracion actual de cada hilos
+25/09/2025 04:39:00	Termina carga de configuracion de cada hilo
+25/09/2025 04:39:00	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:39:00	Hilo Alertas
+25/09/2025 04:39:00	Hilo Eventos
+25/09/2025 04:39:00	Hillo Tickets
+25/09/2025 04:39:00	Hilo Acumulados
+25/09/2025 04:39:00	Hilo Cierres
+25/09/2025 04:39:00	Hilo Campañas
+25/09/2025 04:39:00	Hilo Documentosm de pago
+25/09/2025 04:39:00	Hilo Posciones hoy
+25/09/2025 04:39:00	Hilo Olimpiadas
+25/09/2025 04:39:00	Hilo Egresos
+25/09/2025 04:39:00	Hilo Resurtido
+25/09/2025 04:39:00	Hilo Abasto
+25/09/2025 04:39:00	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:39:00	Termina hilo gestion de hilos
+25/09/2025 04:39:00	Terminando hilo TTProcesosCierre
+25/09/2025 04:39:00	Terminando hilo TTResurtido
+25/09/2025 04:39:03	Terminando hilo THCampania
+25/09/2025 04:39:12	Inicinado actualizacion de conteo
+25/09/2025 04:39:12	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 04:39:33	INICIA SINCRONIZACION DE CONTEO
+25/09/2025 04:39:34	ERROR: ERROR sin datos de sitio
+25/09/2025 04:39:34	TERMINAL SINCRONIZACION DE CONTEO
+25/09/2025 04:39:34	Inicia proceso gestion de hilos
+25/09/2025 04:39:34	Monitoreo de hilos
+25/09/2025 04:39:34	Ultima interaccion actualizada
+25/09/2025 04:39:34	Cargando configuracion actual de cada hilos
+25/09/2025 04:39:35	Termina carga de configuracion de cada hilo
+25/09/2025 04:39:35	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:39:35	Hilo Alertas
+25/09/2025 04:39:35	Hilo Eventos
+25/09/2025 04:39:35	Hillo Tickets
+25/09/2025 04:39:35	Hilo Acumulados
+25/09/2025 04:39:35	Hilo Cierres
+25/09/2025 04:39:35	Hilo Campañas
+25/09/2025 04:39:35	Hilo Documentosm de pago
+25/09/2025 04:39:35	Hilo Posciones hoy
+25/09/2025 04:39:35	Hilo Olimpiadas
+25/09/2025 04:39:35	Hilo Egresos
+25/09/2025 04:39:35	Hilo Resurtido
+25/09/2025 04:39:35	Hilo Abasto
+25/09/2025 04:39:35	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:39:35	Termina hilo gestion de hilos
+25/09/2025 04:41:06	********** INICIA APLICACION **********
+25/09/2025 04:41:06	A1
+25/09/2025 04:41:06	Esperando para iniciar 5 segundos
+25/09/2025 04:41:06	A2
+25/09/2025 04:41:06	A3
+25/09/2025 04:41:06	A4
+25/09/2025 04:41:06	T1
+25/09/2025 04:41:06	T2
+25/09/2025 04:41:06	A FIN
+25/09/2025 04:41:11	B1
+25/09/2025 04:41:11	B2
+25/09/2025 04:41:11	Creando hilos
+25/09/2025 04:41:11	Inicializando la configuracion
+25/09/2025 04:41:11	Validar el archivo de conexion TNSNAMES
+25/09/2025 04:41:11	Creando conexiones
+25/09/2025 04:41:11	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 04:41:11	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 04:41:11	Descargfar guardian
+25/09/2025 04:41:11	Tarea terminada
+25/09/2025 04:41:11	Descargando
+25/09/2025 04:41:13	Descargado
+25/09/2025 04:41:13	Guardian Iniciado
+25/09/2025 04:41:13	AutoActualizador iniciado
+25/09/2025 04:41:13	Conexiones creadas
+25/09/2025 04:41:13	Configuraciones iniciales cargadas
+25/09/2025 04:41:13	Creando Hilos
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Alertas Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Alertas Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Tickets Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Sincronizacion Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:13	Hilo en cola
+25/09/2025 04:41:13	Hilo de Acumulados Creado
+25/09/2025 04:41:14	Hilo de Resurtido Creado
+25/09/2025 04:41:14	Hilo en cola
+25/09/2025 04:41:14	Hilo de Acumulados Creado
+25/09/2025 04:41:14	Termina Timer Inicial
+25/09/2025 04:41:14	B FIN
+25/09/2025 04:41:14	Auto Actualzar
+25/09/2025 04:41:14	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 04:41:34	Inicia proceso gestion de hilos
+25/09/2025 04:41:34	Monitoreo de hilos
+25/09/2025 04:41:34	Ultima interaccion actualizada
+25/09/2025 04:41:34	Cargando configuracion actual de cada hilos
+25/09/2025 04:41:34	Termina carga de configuracion de cada hilo
+25/09/2025 04:41:34	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:41:34	Hilo Alertas
+25/09/2025 04:41:34	Hilo Eventos
+25/09/2025 04:41:34	Hillo Tickets
+25/09/2025 04:41:34	Hilo Acumulados
+25/09/2025 04:41:34	Hilo Cierres
+25/09/2025 04:41:34	Hilo Campañas
+25/09/2025 04:41:34	Hilo Documentosm de pago
+25/09/2025 04:41:34	Hilo Posciones hoy
+25/09/2025 04:41:34	Hilo Olimpiadas
+25/09/2025 04:41:35	Hilo Egresos
+25/09/2025 04:41:35	Hilo Resurtido
+25/09/2025 04:41:35	Hilo Abasto
+25/09/2025 04:41:35	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:41:35	Termina hilo gestion de hilos
+25/09/2025 04:41:35	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 04:41:55	Inicia proceso gestion de hilos
+25/09/2025 04:41:55	Monitoreo de hilos
+25/09/2025 04:41:55	Ultima interaccion actualizada
+25/09/2025 04:41:55	Cargando configuracion actual de cada hilos
+25/09/2025 04:41:57	Termina carga de configuracion de cada hilo
+25/09/2025 04:41:57	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:41:57	Hilo Alertas
+25/09/2025 04:41:57	Hilo Eventos
+25/09/2025 04:41:57	Hillo Tickets
+25/09/2025 04:41:57	Hilo Acumulados
+25/09/2025 04:41:57	Hilo Cierres
+25/09/2025 04:41:57	Hilo Campañas
+25/09/2025 04:41:57	Hilo Documentosm de pago
+25/09/2025 04:41:57	Hilo Posciones hoy
+25/09/2025 04:41:57	Hilo Olimpiadas
+25/09/2025 04:41:57	Hilo Egresos
+25/09/2025 04:41:57	Hilo Resurtido
+25/09/2025 04:41:57	Hilo Abasto
+25/09/2025 04:41:57	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:41:57	Termina hilo gestion de hilos
+25/09/2025 04:42:07	Terminando hilo TTResurtido
+25/09/2025 04:42:07	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 04:42:07	Terminando hilo TSincroAbasto
+25/09/2025 04:42:09	Terminando hilo TTProcesosCierre
+25/09/2025 04:42:10	Terminando hilo THCampania
+25/09/2025 04:42:13	Inicinado actualizacion de conteo
+25/09/2025 04:42:13	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 04:42:34	INICIA SINCRONIZACION DE CONTEO
+25/09/2025 04:42:35	ERROR: ERROR sin datos de sitio
+25/09/2025 04:42:35	TERMINAL SINCRONIZACION DE CONTEO
+25/09/2025 04:42:35	Inicia proceso gestion de hilos
+25/09/2025 04:42:35	Monitoreo de hilos
+25/09/2025 04:42:35	Ultima interaccion actualizada
+25/09/2025 04:42:35	Cargando configuracion actual de cada hilos
+25/09/2025 04:42:35	Termina carga de configuracion de cada hilo
+25/09/2025 04:42:35	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:42:35	Hilo Alertas
+25/09/2025 04:42:35	Hilo Eventos
+25/09/2025 04:42:35	Hillo Tickets
+25/09/2025 04:42:35	Hilo Acumulados
+25/09/2025 04:42:35	Hilo Cierres
+25/09/2025 04:42:35	Hilo Campañas
+25/09/2025 04:42:35	Hilo Documentosm de pago
+25/09/2025 04:42:35	Hilo Posciones hoy
+25/09/2025 04:42:35	Hilo Olimpiadas
+25/09/2025 04:42:35	Hilo Egresos
+25/09/2025 04:42:35	Hilo Resurtido
+25/09/2025 04:42:35	Hilo Abasto
+25/09/2025 04:42:35	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:42:35	Termina hilo gestion de hilos
+25/09/2025 04:42:56	Inicia proceso gestion de hilos
+25/09/2025 04:42:56	Monitoreo de hilos
+25/09/2025 04:42:56	Ultima interaccion actualizada
+25/09/2025 04:42:56	Cargando configuracion actual de cada hilos
+25/09/2025 04:43:09	Termina carga de configuracion de cada hilo
+25/09/2025 04:43:09	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:43:09	Hilo Alertas
+25/09/2025 04:43:09	Hilo Eventos
+25/09/2025 04:43:09	Hillo Tickets
+25/09/2025 04:43:09	Hilo Acumulados
+25/09/2025 04:43:09	Hilo Cierres
+25/09/2025 04:43:09	Hilo Campañas
+25/09/2025 04:43:09	Hilo Documentosm de pago
+25/09/2025 04:43:10	Hilo Posciones hoy
+25/09/2025 04:43:10	Hilo Olimpiadas
+25/09/2025 04:43:10	Hilo Egresos
+25/09/2025 04:43:10	Hilo Resurtido
+25/09/2025 04:43:10	Hilo Abasto
+25/09/2025 04:43:10	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:43:10	Termina hilo gestion de hilos
+25/09/2025 04:43:30	Inicia proceso gestion de hilos
+25/09/2025 04:43:30	Monitoreo de hilos
+25/09/2025 04:43:30	Ultima interaccion actualizada
+25/09/2025 04:43:30	Cargando configuracion actual de cada hilos
+25/09/2025 04:43:31	Termina carga de configuracion de cada hilo
+25/09/2025 04:43:31	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:43:31	Hilo Alertas
+25/09/2025 04:43:31	Hilo Eventos
+25/09/2025 04:43:31	Hillo Tickets
+25/09/2025 04:43:31	Hilo Acumulados
+25/09/2025 04:43:31	Hilo Sincronizacion
+25/09/2025 04:43:31	Hilo Sincronizacion
+25/09/2025 04:43:31	Hilo Cierres
+25/09/2025 04:43:31	Hilo Campañas
+25/09/2025 04:43:31	Hilo Documentosm de pago
+25/09/2025 04:43:31	Hilo Posciones hoy
+25/09/2025 04:43:31	Hilo Olimpiadas
+25/09/2025 04:43:31	Hilo Egresos
+25/09/2025 04:43:31	Hilo Resurtido
+25/09/2025 04:43:31	Hilo Abasto
+25/09/2025 04:43:31	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:43:31	Termina hilo gestion de hilos
+25/09/2025 04:43:51	Inicia proceso gestion de hilos
+25/09/2025 04:43:51	Monitoreo de hilos
+25/09/2025 04:43:51	Ultima interaccion actualizada
+25/09/2025 04:43:51	Cargando configuracion actual de cada hilos
+25/09/2025 04:43:52	Termina carga de configuracion de cada hilo
+25/09/2025 04:43:52	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:43:52	Hilo Alertas
+25/09/2025 04:43:52	Hilo Eventos
+25/09/2025 04:43:52	Hillo Tickets
+25/09/2025 04:43:52	Hilo Acumulados
+25/09/2025 04:43:52	Hilo Sincronizacion
+25/09/2025 04:43:52	Hilo Sincronizacion
+25/09/2025 04:43:52	Hilo Cierres
+25/09/2025 04:43:52	Hilo Campañas
+25/09/2025 04:43:52	Hilo Documentosm de pago
+25/09/2025 04:43:52	Hilo Posciones hoy
+25/09/2025 04:43:52	Hilo Olimpiadas
+25/09/2025 04:43:52	Hilo Egresos
+25/09/2025 04:43:52	Hilo Resurtido
+25/09/2025 04:43:52	Hilo Abasto
+25/09/2025 04:43:52	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:43:52	Termina hilo gestion de hilos
+25/09/2025 04:44:59	********** INICIA APLICACION **********
+25/09/2025 04:44:59	A1
+25/09/2025 04:44:59	Esperando para iniciar 5 segundos
+25/09/2025 04:44:59	A2
+25/09/2025 04:44:59	A3
+25/09/2025 04:44:59	A4
+25/09/2025 04:44:59	T1
+25/09/2025 04:44:59	T2
+25/09/2025 04:44:59	A FIN
+25/09/2025 04:45:04	B1
+25/09/2025 04:45:04	B2
+25/09/2025 04:45:04	Creando hilos
+25/09/2025 04:45:04	Inicializando la configuracion
+25/09/2025 04:45:04	Validar el archivo de conexion TNSNAMES
+25/09/2025 04:45:04	Creando conexiones
+25/09/2025 04:45:04	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 04:45:04	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 04:45:04	Descargfar guardian
+25/09/2025 04:45:04	Tarea terminada
+25/09/2025 04:45:04	Descargando
+25/09/2025 04:45:06	Descargado
+25/09/2025 04:45:06	Guardian Iniciado
+25/09/2025 04:45:06	AutoActualizador iniciado
+25/09/2025 04:45:06	Conexiones creadas
+25/09/2025 04:45:06	Configuraciones iniciales cargadas
+25/09/2025 04:45:06	Creando Hilos
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Alertas Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Alertas Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Tickets Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Acumulados Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Sincronizacion Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Acumulados Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Acumulados Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Acumulados Creado
+25/09/2025 04:45:06	Hilo en cola
+25/09/2025 04:45:06	Hilo de Acumulados Creado
+25/09/2025 04:45:07	Hilo en cola
+25/09/2025 04:45:07	Hilo de Acumulados Creado
+25/09/2025 04:45:07	Hilo en cola
+25/09/2025 04:45:07	Hilo de Acumulados Creado
+25/09/2025 04:45:07	Hilo en cola
+25/09/2025 04:45:07	Hilo de Acumulados Creado
+25/09/2025 04:45:07	Hilo en cola
+25/09/2025 04:45:07	Hilo de Acumulados Creado
+25/09/2025 04:45:07	Hilo de Resurtido Creado
+25/09/2025 04:45:07	Hilo en cola
+25/09/2025 04:45:07	Hilo de Acumulados Creado
+25/09/2025 04:45:07	Termina Timer Inicial
+25/09/2025 04:45:07	B FIN
+25/09/2025 04:45:07	Auto Actualzar
+25/09/2025 04:45:07	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 04:45:27	Inicia proceso gestion de hilos
+25/09/2025 04:45:27	Monitoreo de hilos
+25/09/2025 04:45:27	Ultima interaccion actualizada
+25/09/2025 04:45:27	Cargando configuracion actual de cada hilos
+25/09/2025 04:45:27	Termina carga de configuracion de cada hilo
+25/09/2025 04:45:27	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:45:27	Hilo Alertas
+25/09/2025 04:45:27	Hilo Eventos
+25/09/2025 04:45:27	Hillo Tickets
+25/09/2025 04:45:27	Hilo Acumulados
+25/09/2025 04:45:28	Hilo Cierres
+25/09/2025 04:45:28	Hilo Campañas
+25/09/2025 04:45:28	Hilo Documentosm de pago
+25/09/2025 04:45:28	Hilo Posciones hoy
+25/09/2025 04:45:28	Hilo Olimpiadas
+25/09/2025 04:45:28	Hilo Egresos
+25/09/2025 04:45:28	Hilo Resurtido
+25/09/2025 04:45:28	Hilo Abasto
+25/09/2025 04:45:28	Termina ciclo procesamiento de cada hilo
+25/09/2025 04:45:28	Termina hilo gestion de hilos
+25/09/2025 04:45:28	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 04:45:28	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 04:45:29	Terminando hilo TSincroAbasto
+25/09/2025 04:45:29	Terminando hilo TTResurtido
+25/09/2025 04:45:30	Terminando hilo TTProcesosCierre
+25/09/2025 04:52:37	********** INICIA APLICACION **********
+25/09/2025 04:52:37	A1
+25/09/2025 04:52:37	Esperando para iniciar 5 segundos
+25/09/2025 04:52:38	A2
+25/09/2025 04:52:38	A3
+25/09/2025 04:52:38	A4
+25/09/2025 04:52:38	T1
+25/09/2025 04:52:38	T2
+25/09/2025 04:52:38	A FIN
+25/09/2025 04:52:42	B1
+25/09/2025 04:52:42	B2
+25/09/2025 04:52:42	Creando hilos
+25/09/2025 04:52:42	Inicializando la configuracion
+25/09/2025 04:52:42	Validar el archivo de conexion TNSNAMES
+25/09/2025 04:52:42	Creando conexiones
+25/09/2025 04:52:43	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 04:52:43	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 04:52:43	Descargfar guardian
+25/09/2025 04:52:43	Tarea terminada
+25/09/2025 04:52:43	Descargando
+25/09/2025 04:52:44	Descargado
+25/09/2025 04:52:44	Guardian Iniciado
+25/09/2025 04:52:44	AutoActualizador iniciado
+25/09/2025 04:52:44	Conexiones creadas
+25/09/2025 04:52:44	Configuraciones iniciales cargadas
+25/09/2025 04:52:44	Creando Hilos
+25/09/2025 04:52:44	Hilo en cola
+25/09/2025 04:52:44	Hilo de Alertas Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Alertas Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Tickets Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Sincronizacion Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Hilo de Resurtido Creado
+25/09/2025 04:52:45	Hilo en cola
+25/09/2025 04:52:45	Hilo de Acumulados Creado
+25/09/2025 04:52:45	Termina Timer Inicial
+25/09/2025 04:52:45	B FIN
+25/09/2025 04:52:45	Auto Actualzar
+25/09/2025 04:52:45	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 04:53:05	Inicia proceso gestion de hilos
+25/09/2025 04:53:05	Monitoreo de hilos
+25/09/2025 04:53:05	Ultima interaccion actualizada
+25/09/2025 04:53:05	Cargando configuracion actual de cada hilos
+25/09/2025 04:53:06	Termina carga de configuracion de cada hilo
+25/09/2025 04:53:06	Inicia ciclo procesamiento de cada hilo
+25/09/2025 04:53:06	Hilo Alertas
+25/09/2025 04:53:06	Hilo Eventos
+25/09/2025 04:53:06	Hillo Tickets
+25/09/2025 04:53:06	Hilo Acumulados
+25/09/2025 05:02:21	********** INICIA APLICACION **********
+25/09/2025 05:02:21	A1
+25/09/2025 05:02:21	Esperando para iniciar 5 segundos
+25/09/2025 05:02:21	A2
+25/09/2025 05:02:21	A3
+25/09/2025 05:02:21	A4
+25/09/2025 05:02:21	T1
+25/09/2025 05:02:21	T2
+25/09/2025 05:02:21	A FIN
+25/09/2025 05:02:26	B1
+25/09/2025 05:02:26	B2
+25/09/2025 05:02:26	Creando hilos
+25/09/2025 05:02:26	Inicializando la configuracion
+25/09/2025 05:02:26	Validar el archivo de conexion TNSNAMES
+25/09/2025 05:02:26	Creando conexiones
+25/09/2025 05:02:27	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 05:02:27	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 05:02:27	Descargfar guardian
+25/09/2025 05:02:27	Tarea terminada
+25/09/2025 05:02:27	Descargando
+25/09/2025 05:02:28	Descargado
+25/09/2025 05:02:28	Guardian Iniciado
+25/09/2025 05:02:28	AutoActualizador iniciado
+25/09/2025 05:02:28	Conexiones creadas
+25/09/2025 05:02:28	Configuraciones iniciales cargadas
+25/09/2025 05:02:28	Creando Hilos
+25/09/2025 05:02:28	Hilo en cola
+25/09/2025 05:02:28	Hilo de Alertas Creado
+25/09/2025 05:02:28	Hilo en cola
+25/09/2025 05:02:28	Hilo de Alertas Creado
+25/09/2025 05:02:28	Hilo en cola
+25/09/2025 05:02:28	Hilo de Tickets Creado
+25/09/2025 05:02:28	Hilo en cola
+25/09/2025 05:02:28	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Sincronizacion Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Hilo de Resurtido Creado
+25/09/2025 05:02:29	Hilo en cola
+25/09/2025 05:02:29	Hilo de Acumulados Creado
+25/09/2025 05:02:29	Termina Timer Inicial
+25/09/2025 05:02:29	B FIN
+25/09/2025 05:02:29	Auto Actualzar
+25/09/2025 05:02:29	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 05:02:49	Inicia proceso gestion de hilos
+25/09/2025 05:02:49	Monitoreo de hilos
+25/09/2025 05:02:49	Ultima interaccion actualizada
+25/09/2025 05:02:49	Cargando configuracion actual de cada hilos
+25/09/2025 05:02:50	Termina carga de configuracion de cada hilo
+25/09/2025 05:02:50	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:02:50	Hilo Alertas
+25/09/2025 05:02:50	Hilo Eventos
+25/09/2025 05:02:50	Hillo Tickets
+25/09/2025 05:02:50	Hilo Acumulados
+25/09/2025 05:08:04	Hilo Cierres
+25/09/2025 05:08:04	Hilo Campañas
+25/09/2025 05:08:04	Hilo Documentosm de pago
+25/09/2025 05:08:04	Hilo Posciones hoy
+25/09/2025 05:08:04	Hilo Olimpiadas
+25/09/2025 05:08:04	Hilo Egresos
+25/09/2025 05:08:04	Hilo Resurtido
+25/09/2025 05:08:04	Hilo Abasto
+25/09/2025 05:08:04	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:08:05	Termina hilo gestion de hilos
+25/09/2025 05:08:05	Inicinado actualizacion de conteo
+25/09/2025 05:08:05	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 05:08:27	INICIA SINCRONIZACION DE CONTEO
+25/09/2025 05:08:27	ERROR: ERROR sin datos de sitio
+25/09/2025 05:08:27	TERMINAL SINCRONIZACION DE CONTEO
+25/09/2025 05:08:27	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 05:08:27	Validacion de version
+25/09/2025 05:08:27	No hay versiones nuevas
+25/09/2025 05:08:27	Terminando hilo TTResurtido
+25/09/2025 05:08:27	Inicia proceso gestion de hilos
+25/09/2025 05:08:27	Monitoreo de hilos
+25/09/2025 05:08:28	Ultima interaccion actualizada
+25/09/2025 05:08:28	Cargando configuracion actual de cada hilos
+25/09/2025 05:08:30	Termina carga de configuracion de cada hilo
+25/09/2025 05:08:30	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:08:30	Hilo Alertas
+25/09/2025 05:08:30	Hilo Eventos
+25/09/2025 05:08:30	Hillo Tickets
+25/09/2025 05:08:30	Hilo Acumulados
+25/09/2025 05:08:30	Hilo Cierres
+25/09/2025 05:08:30	Hilo Campañas
+25/09/2025 05:08:30	Hilo Documentosm de pago
+25/09/2025 05:08:30	Hilo Posciones hoy
+25/09/2025 05:08:30	Hilo Olimpiadas
+25/09/2025 05:08:30	Hilo Egresos
+25/09/2025 05:08:30	Hilo Resurtido
+25/09/2025 05:08:30	Hilo Abasto
+25/09/2025 05:08:30	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:08:30	Termina hilo gestion de hilos
+25/09/2025 05:09:08	Terminando hilo TTProcesosCierre
+25/09/2025 05:09:08	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 05:09:08	Inicia proceso gestion de hilos
+25/09/2025 05:09:08	Monitoreo de hilos
+25/09/2025 05:09:08	Ultima interaccion actualizada
+25/09/2025 05:09:08	Cargando configuracion actual de cada hilos
+25/09/2025 05:09:09	Termina carga de configuracion de cada hilo
+25/09/2025 05:09:09	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:09:09	Hilo Alertas
+25/09/2025 05:09:09	Hilo Eventos
+25/09/2025 05:09:09	Hillo Tickets
+25/09/2025 05:09:09	Hilo Acumulados
+25/09/2025 05:09:09	Hilo Cierres
+25/09/2025 05:09:09	Hilo Campañas
+25/09/2025 05:09:09	Hilo Documentosm de pago
+25/09/2025 05:09:09	Hilo Posciones hoy
+25/09/2025 05:09:09	Hilo Olimpiadas
+25/09/2025 05:09:09	Hilo Egresos
+25/09/2025 05:09:09	Hilo Resurtido
+25/09/2025 05:09:09	Hilo Abasto
+25/09/2025 05:09:09	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:09:09	Termina hilo gestion de hilos
+25/09/2025 05:09:09	Terminando hilo TSincroAbasto
+25/09/2025 05:09:09	Terminando hilo THCampania
+25/09/2025 05:09:29	Inicia proceso gestion de hilos
+25/09/2025 05:09:29	Monitoreo de hilos
+25/09/2025 05:09:30	Ultima interaccion actualizada
+25/09/2025 05:09:30	Cargando configuracion actual de cada hilos
+25/09/2025 05:09:43	Termina carga de configuracion de cada hilo
+25/09/2025 05:09:43	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:09:43	Hilo Alertas
+25/09/2025 05:09:44	Hilo Eventos
+25/09/2025 05:09:44	Hillo Tickets
+25/09/2025 05:09:44	Hilo Acumulados
+25/09/2025 05:09:44	Hilo Cierres
+25/09/2025 05:09:44	Hilo Campañas
+25/09/2025 05:09:44	Hilo Documentosm de pago
+25/09/2025 05:09:44	Hilo Posciones hoy
+25/09/2025 05:09:44	Hilo Olimpiadas
+25/09/2025 05:09:44	Hilo Egresos
+25/09/2025 05:09:44	Hilo Resurtido
+25/09/2025 05:09:44	Hilo Abasto
+25/09/2025 05:09:44	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:09:44	Termina hilo gestion de hilos
+25/09/2025 05:09:51	********** INICIA APLICACION **********
+25/09/2025 05:09:51	A1
+25/09/2025 05:09:51	Esperando para iniciar 5 segundos
+25/09/2025 05:09:51	A2
+25/09/2025 05:09:51	A3
+25/09/2025 05:09:51	A4
+25/09/2025 05:09:51	T1
+25/09/2025 05:09:51	T2
+25/09/2025 05:09:51	A FIN
+25/09/2025 05:09:56	B1
+25/09/2025 05:09:56	B2
+25/09/2025 05:09:56	Creando hilos
+25/09/2025 05:09:56	Inicializando la configuracion
+25/09/2025 05:09:56	Validar el archivo de conexion TNSNAMES
+25/09/2025 05:09:56	Creando conexiones
+25/09/2025 05:09:56	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 05:09:56	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 05:09:56	Descargfar guardian
+25/09/2025 05:09:56	Tarea terminada
+25/09/2025 05:09:56	Descargando
+25/09/2025 05:09:57	Descargado
+25/09/2025 05:09:57	Guardian Iniciado
+25/09/2025 05:09:57	AutoActualizador iniciado
+25/09/2025 05:09:57	Conexiones creadas
+25/09/2025 05:09:58	Configuraciones iniciales cargadas
+25/09/2025 05:09:58	Creando Hilos
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Alertas Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Alertas Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Tickets Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Sincronizacion Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Hilo de Resurtido Creado
+25/09/2025 05:09:58	Hilo en cola
+25/09/2025 05:09:58	Hilo de Acumulados Creado
+25/09/2025 05:09:58	Termina Timer Inicial
+25/09/2025 05:09:58	B FIN
+25/09/2025 05:09:58	Auto Actualzar
+25/09/2025 05:09:58	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 05:10:18	Inicia proceso gestion de hilos
+25/09/2025 05:10:18	Monitoreo de hilos
+25/09/2025 05:10:18	Ultima interaccion actualizada
+25/09/2025 05:10:18	Cargando configuracion actual de cada hilos
+25/09/2025 05:10:19	Termina carga de configuracion de cada hilo
+25/09/2025 05:10:19	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:10:19	Hilo Alertas
+25/09/2025 05:10:19	Hilo Eventos
+25/09/2025 05:10:19	Hillo Tickets
+25/09/2025 05:10:19	Hilo Acumulados
+25/09/2025 05:10:19	Hilo Cierres
+25/09/2025 05:10:19	Hilo Campañas
+25/09/2025 05:10:19	Hilo Documentosm de pago
+25/09/2025 05:10:19	Hilo Posciones hoy
+25/09/2025 05:10:19	Hilo Olimpiadas
+25/09/2025 05:10:20	Hilo Egresos
+25/09/2025 05:10:20	Hilo Resurtido
+25/09/2025 05:10:20	Hilo Abasto
+25/09/2025 05:10:20	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:10:20	Termina hilo gestion de hilos
+25/09/2025 05:10:20	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 05:10:20	Terminando hilo TSincroAbasto
+25/09/2025 05:10:20	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 05:10:22	Terminando hilo TTProcesosCierre
+25/09/2025 05:14:03	********** INICIA APLICACION **********
+25/09/2025 05:14:03	A1
+25/09/2025 05:14:03	Esperando para iniciar 5 segundos
+25/09/2025 05:14:03	A2
+25/09/2025 05:14:03	A3
+25/09/2025 05:14:03	A4
+25/09/2025 05:14:03	T1
+25/09/2025 05:14:04	T2
+25/09/2025 05:14:04	A FIN
+25/09/2025 05:14:08	B1
+25/09/2025 05:14:08	B2
+25/09/2025 05:14:08	Creando hilos
+25/09/2025 05:14:08	Inicializando la configuracion
+25/09/2025 05:14:08	Validar el archivo de conexion TNSNAMES
+25/09/2025 05:14:08	Creando conexiones
+25/09/2025 05:14:09	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 05:14:09	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 05:14:09	Descargfar guardian
+25/09/2025 05:14:09	Tarea terminada
+25/09/2025 05:14:09	Descargando
+25/09/2025 05:14:10	Descargado
+25/09/2025 05:14:10	Guardian Iniciado
+25/09/2025 05:14:10	AutoActualizador iniciado
+25/09/2025 05:14:10	Conexiones creadas
+25/09/2025 05:14:10	Configuraciones iniciales cargadas
+25/09/2025 05:14:10	Creando Hilos
+25/09/2025 05:14:10	Hilo en cola
+25/09/2025 05:14:10	Hilo de Alertas Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Alertas Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Tickets Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Sincronizacion Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Hilo de Resurtido Creado
+25/09/2025 05:14:11	Hilo en cola
+25/09/2025 05:14:11	Hilo de Acumulados Creado
+25/09/2025 05:14:11	Termina Timer Inicial
+25/09/2025 05:14:11	B FIN
+25/09/2025 05:14:11	Auto Actualzar
+25/09/2025 05:14:11	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 05:14:31	Inicia proceso gestion de hilos
+25/09/2025 05:14:31	Monitoreo de hilos
+25/09/2025 05:14:31	Ultima interaccion actualizada
+25/09/2025 05:14:31	Cargando configuracion actual de cada hilos
+25/09/2025 05:14:32	Termina carga de configuracion de cada hilo
+25/09/2025 05:14:32	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:14:32	Hilo Alertas
+25/09/2025 05:14:32	Hilo Eventos
+25/09/2025 05:14:32	Hillo Tickets
+25/09/2025 05:14:32	Hilo Acumulados
+25/09/2025 05:14:32	Hilo Cierres
+25/09/2025 05:14:32	Hilo Campañas
+25/09/2025 05:14:32	Hilo Documentosm de pago
+25/09/2025 05:14:32	Hilo Posciones hoy
+25/09/2025 05:14:32	Hilo Olimpiadas
+25/09/2025 05:14:32	Hilo Egresos
+25/09/2025 05:14:33	Hilo Resurtido
+25/09/2025 05:14:33	Hilo Abasto
+25/09/2025 05:14:33	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:14:33	Termina hilo gestion de hilos
+25/09/2025 05:14:33	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 05:14:33	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 05:14:33	Terminando hilo TSincroAbasto
+25/09/2025 05:17:30	********** INICIA APLICACION **********
+25/09/2025 05:17:30	A1
+25/09/2025 05:17:30	Esperando para iniciar 5 segundos
+25/09/2025 05:17:30	A2
+25/09/2025 05:17:30	A3
+25/09/2025 05:17:30	A4
+25/09/2025 05:17:30	T1
+25/09/2025 05:17:30	T2
+25/09/2025 05:17:30	A FIN
+25/09/2025 05:17:35	B1
+25/09/2025 05:17:35	B2
+25/09/2025 05:17:35	Creando hilos
+25/09/2025 05:17:35	Inicializando la configuracion
+25/09/2025 05:17:35	Validar el archivo de conexion TNSNAMES
+25/09/2025 05:17:35	Creando conexiones
+25/09/2025 05:17:35	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 05:17:35	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 05:17:35	Descargfar guardian
+25/09/2025 05:17:35	Tarea terminada
+25/09/2025 05:17:35	Descargando
+25/09/2025 05:17:36	Descargado
+25/09/2025 05:17:36	Guardian Iniciado
+25/09/2025 05:17:36	AutoActualizador iniciado
+25/09/2025 05:17:36	Conexiones creadas
+25/09/2025 05:17:37	Configuraciones iniciales cargadas
+25/09/2025 05:17:37	Creando Hilos
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Alertas Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Alertas Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Tickets Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Sincronizacion Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Hilo de Resurtido Creado
+25/09/2025 05:17:37	Hilo en cola
+25/09/2025 05:17:37	Hilo de Acumulados Creado
+25/09/2025 05:17:37	Termina Timer Inicial
+25/09/2025 05:17:38	B FIN
+25/09/2025 05:17:38	Auto Actualzar
+25/09/2025 05:17:38	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 05:17:57	Inicia proceso gestion de hilos
+25/09/2025 05:17:57	Monitoreo de hilos
+25/09/2025 05:17:58	Ultima interaccion actualizada
+25/09/2025 05:17:58	Cargando configuracion actual de cada hilos
+25/09/2025 05:17:58	Termina carga de configuracion de cada hilo
+25/09/2025 05:17:58	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:17:58	Hilo Alertas
+25/09/2025 05:17:58	Hilo Eventos
+25/09/2025 05:17:58	Hillo Tickets
+25/09/2025 05:17:58	Hilo Acumulados
+25/09/2025 05:17:58	Hilo Cierres
+25/09/2025 05:17:58	Hilo Campañas
+25/09/2025 05:17:58	Hilo Documentosm de pago
+25/09/2025 05:17:58	Hilo Posciones hoy
+25/09/2025 05:17:59	Hilo Olimpiadas
+25/09/2025 05:17:59	Hilo Egresos
+25/09/2025 05:17:59	Hilo Resurtido
+25/09/2025 05:17:59	Hilo Abasto
+25/09/2025 05:17:59	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:17:59	Termina hilo gestion de hilos
+25/09/2025 05:17:59	Terminando hilo TSincroAbasto
+25/09/2025 05:17:59	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 05:18:00	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 05:18:01	Terminando hilo TTProcesosCierre
+25/09/2025 05:18:31	Inicia proceso gestion de hilos
+25/09/2025 05:18:31	Monitoreo de hilos
+25/09/2025 05:18:31	Ultima interaccion actualizada
+25/09/2025 05:18:31	Cargando configuracion actual de cada hilos
+25/09/2025 05:18:33	Termina carga de configuracion de cada hilo
+25/09/2025 05:18:33	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:18:33	Hilo Alertas
+25/09/2025 05:18:33	Hilo Eventos
+25/09/2025 05:18:33	Hillo Tickets
+25/09/2025 05:18:33	Hilo Acumulados
+25/09/2025 05:18:33	Hilo Cierres
+25/09/2025 05:18:33	Hilo Campañas
+25/09/2025 05:18:33	Hilo Documentosm de pago
+25/09/2025 05:18:33	Hilo Posciones hoy
+25/09/2025 05:18:33	Hilo Olimpiadas
+25/09/2025 05:18:33	Hilo Egresos
+25/09/2025 05:18:33	Hilo Resurtido
+25/09/2025 05:18:33	Hilo Abasto
+25/09/2025 05:18:33	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:18:33	Termina hilo gestion de hilos
+25/09/2025 05:18:33	Terminando hilo TTResurtido
+25/09/2025 05:18:34	Terminando hilo THCampania
+25/09/2025 05:18:36	Inicinado actualizacion de conteo
+25/09/2025 05:18:37	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 05:18:58	INICIA SINCRONIZACION DE CONTEO
+25/09/2025 05:18:58	ERROR: ERROR sin datos de sitio
+25/09/2025 05:18:58	TERMINAL SINCRONIZACION DE CONTEO
+25/09/2025 05:18:58	Inicia proceso gestion de hilos
+25/09/2025 05:18:58	Monitoreo de hilos
+25/09/2025 05:18:58	Ultima interaccion actualizada
+25/09/2025 05:18:58	Cargando configuracion actual de cada hilos
+25/09/2025 05:18:59	Termina carga de configuracion de cada hilo
+25/09/2025 05:18:59	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:18:59	Hilo Alertas
+25/09/2025 05:18:59	Hilo Eventos
+25/09/2025 05:18:59	Hillo Tickets
+25/09/2025 05:18:59	Hilo Acumulados
+25/09/2025 05:18:59	Hilo Cierres
+25/09/2025 05:18:59	Hilo Campañas
+25/09/2025 05:18:59	Hilo Documentosm de pago
+25/09/2025 05:18:59	Hilo Posciones hoy
+25/09/2025 05:18:59	Hilo Olimpiadas
+25/09/2025 05:18:59	Hilo Egresos
+25/09/2025 05:18:59	Hilo Resurtido
+25/09/2025 05:18:59	Hilo Abasto
+25/09/2025 05:18:59	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:18:59	Termina hilo gestion de hilos
+25/09/2025 05:19:19	Inicia proceso gestion de hilos
+25/09/2025 05:19:19	Monitoreo de hilos
+25/09/2025 05:19:20	Ultima interaccion actualizada
+25/09/2025 05:19:20	Cargando configuracion actual de cada hilos
+25/09/2025 05:20:18	********** INICIA APLICACION **********
+25/09/2025 05:20:18	A1
+25/09/2025 05:20:18	Esperando para iniciar 5 segundos
+25/09/2025 05:20:18	A2
+25/09/2025 05:20:18	A3
+25/09/2025 05:20:18	A4
+25/09/2025 05:20:18	T1
+25/09/2025 05:20:18	T2
+25/09/2025 05:20:18	A FIN
+25/09/2025 05:20:23	B1
+25/09/2025 05:20:23	B2
+25/09/2025 05:20:23	Creando hilos
+25/09/2025 05:20:23	Inicializando la configuracion
+25/09/2025 05:20:23	Validar el archivo de conexion TNSNAMES
+25/09/2025 05:20:23	Creando conexiones
+25/09/2025 05:20:23	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 05:20:23	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 05:20:23	Descargfar guardian
+25/09/2025 05:20:23	Tarea terminada
+25/09/2025 05:20:23	Descargando
+25/09/2025 05:20:25	Descargado
+25/09/2025 05:20:25	Guardian Iniciado
+25/09/2025 05:20:25	AutoActualizador iniciado
+25/09/2025 05:20:25	Conexiones creadas
+25/09/2025 05:20:25	Configuraciones iniciales cargadas
+25/09/2025 05:20:25	Creando Hilos
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Alertas Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Alertas Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Tickets Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Acumulados Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Sincronizacion Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Acumulados Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Acumulados Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Acumulados Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Acumulados Creado
+25/09/2025 05:20:25	Hilo en cola
+25/09/2025 05:20:25	Hilo de Acumulados Creado
+25/09/2025 05:20:26	Hilo en cola
+25/09/2025 05:20:26	Hilo de Acumulados Creado
+25/09/2025 05:20:26	Hilo en cola
+25/09/2025 05:20:26	Hilo de Acumulados Creado
+25/09/2025 05:20:26	Hilo en cola
+25/09/2025 05:20:26	Hilo de Acumulados Creado
+25/09/2025 05:20:26	Hilo de Resurtido Creado
+25/09/2025 05:20:26	Hilo en cola
+25/09/2025 05:20:26	Hilo de Acumulados Creado
+25/09/2025 05:20:26	Termina Timer Inicial
+25/09/2025 05:20:26	B FIN
+25/09/2025 05:20:26	Auto Actualzar
+25/09/2025 05:20:26	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 05:20:46	Inicia proceso gestion de hilos
+25/09/2025 05:20:46	Monitoreo de hilos
+25/09/2025 05:20:46	Ultima interaccion actualizada
+25/09/2025 05:20:46	Cargando configuracion actual de cada hilos
+25/09/2025 05:20:47	Termina carga de configuracion de cada hilo
+25/09/2025 05:20:47	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:20:47	Hilo Alertas
+25/09/2025 05:20:47	Hilo Eventos
+25/09/2025 05:20:47	Hillo Tickets
+25/09/2025 05:20:47	Hilo Acumulados
+25/09/2025 05:20:47	Hilo Cierres
+25/09/2025 05:20:47	Hilo Campañas
+25/09/2025 05:20:47	Hilo Documentosm de pago
+25/09/2025 05:20:47	Hilo Posciones hoy
+25/09/2025 05:20:47	Hilo Olimpiadas
+25/09/2025 05:20:47	Hilo Egresos
+25/09/2025 05:20:47	Hilo Resurtido
+25/09/2025 05:20:47	Hilo Abasto
+25/09/2025 05:20:47	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:20:47	Termina hilo gestion de hilos
+25/09/2025 05:20:47	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 05:20:48	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 05:20:48	Terminando hilo TSincroAbasto
+25/09/2025 05:20:48	Terminando hilo TTProcesosCierre
+25/09/2025 05:21:50	Inicia proceso gestion de hilos
+25/09/2025 05:21:50	Monitoreo de hilos
+25/09/2025 05:21:50	Ultima interaccion actualizada
+25/09/2025 05:21:50	Cargando configuracion actual de cada hilos
+25/09/2025 05:21:52	Termina carga de configuracion de cada hilo
+25/09/2025 05:21:52	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:21:52	Hilo Alertas
+25/09/2025 05:21:52	Hilo Eventos
+25/09/2025 05:21:52	Hillo Tickets
+25/09/2025 05:21:52	Hilo Acumulados
+25/09/2025 05:21:52	Hilo Cierres
+25/09/2025 05:21:52	Hilo Campañas
+25/09/2025 05:21:52	Hilo Documentosm de pago
+25/09/2025 05:21:52	Hilo Posciones hoy
+25/09/2025 05:21:52	Hilo Olimpiadas
+25/09/2025 05:21:52	Hilo Egresos
+25/09/2025 05:21:52	Hilo Resurtido
+25/09/2025 05:21:52	Hilo Abasto
+25/09/2025 05:21:52	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:21:52	Termina hilo gestion de hilos
+25/09/2025 05:21:52	Terminando hilo TTResurtido
+25/09/2025 05:21:52	Inicinado actualizacion de conteo
+25/09/2025 05:21:52	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 05:22:34	********** INICIA APLICACION **********
+25/09/2025 05:22:34	A1
+25/09/2025 05:22:34	Esperando para iniciar 5 segundos
+25/09/2025 05:22:34	A2
+25/09/2025 05:22:34	A3
+25/09/2025 05:22:34	A4
+25/09/2025 05:22:34	T1
+25/09/2025 05:22:34	T2
+25/09/2025 05:22:34	A FIN
+25/09/2025 05:22:38	B1
+25/09/2025 05:22:38	B2
+25/09/2025 05:22:38	Creando hilos
+25/09/2025 05:22:38	Inicializando la configuracion
+25/09/2025 05:22:38	Validar el archivo de conexion TNSNAMES
+25/09/2025 05:22:39	Creando conexiones
+25/09/2025 05:22:39	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 05:22:39	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 05:22:39	Descargfar guardian
+25/09/2025 05:22:39	Tarea terminada
+25/09/2025 05:22:39	Descargando
+25/09/2025 05:22:40	Descargado
+25/09/2025 05:22:40	Guardian Iniciado
+25/09/2025 05:22:40	AutoActualizador iniciado
+25/09/2025 05:22:40	Conexiones creadas
+25/09/2025 05:22:41	Configuraciones iniciales cargadas
+25/09/2025 05:22:41	Creando Hilos
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Alertas Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Alertas Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Tickets Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Sincronizacion Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Hilo de Resurtido Creado
+25/09/2025 05:22:41	Hilo en cola
+25/09/2025 05:22:41	Hilo de Acumulados Creado
+25/09/2025 05:22:41	Termina Timer Inicial
+25/09/2025 05:22:41	B FIN
+25/09/2025 05:22:41	Auto Actualzar
+25/09/2025 05:22:41	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 05:23:01	Inicia proceso gestion de hilos
+25/09/2025 05:23:01	Monitoreo de hilos
+25/09/2025 05:23:01	Ultima interaccion actualizada
+25/09/2025 05:23:01	Cargando configuracion actual de cada hilos
+25/09/2025 05:23:02	Termina carga de configuracion de cada hilo
+25/09/2025 05:23:02	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:23:02	Hilo Alertas
+25/09/2025 05:23:02	Hilo Eventos
+25/09/2025 05:23:02	Hillo Tickets
+25/09/2025 05:23:02	Hilo Acumulados
+25/09/2025 05:23:02	Hilo Cierres
+25/09/2025 05:23:02	Hilo Campañas
+25/09/2025 05:23:02	Hilo Documentosm de pago
+25/09/2025 05:23:02	Hilo Posciones hoy
+25/09/2025 05:23:02	Hilo Olimpiadas
+25/09/2025 05:23:02	Hilo Egresos
+25/09/2025 05:23:03	Hilo Resurtido
+25/09/2025 05:23:03	Hilo Abasto
+25/09/2025 05:23:03	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:23:03	Termina hilo gestion de hilos
+25/09/2025 05:23:03	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 05:23:03	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 05:23:04	Terminando hilo TSincroAbasto
+25/09/2025 05:23:05	Terminando hilo TTProcesosCierre
+25/09/2025 05:23:05	Terminando hilo TTResurtido
+25/09/2025 05:25:48	********** INICIA APLICACION **********
+25/09/2025 05:25:48	A1
+25/09/2025 05:25:48	Esperando para iniciar 5 segundos
+25/09/2025 05:25:48	A2
+25/09/2025 05:25:48	A3
+25/09/2025 05:25:48	A4
+25/09/2025 05:25:48	T1
+25/09/2025 05:25:48	T2
+25/09/2025 05:25:48	A FIN
+25/09/2025 05:25:52	B1
+25/09/2025 05:25:52	B2
+25/09/2025 05:25:53	Creando hilos
+25/09/2025 05:25:53	Inicializando la configuracion
+25/09/2025 05:25:53	Validar el archivo de conexion TNSNAMES
+25/09/2025 05:25:53	Creando conexiones
+25/09/2025 05:25:53	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+25/09/2025 05:25:53	La tabla TJM_JSON_TEMP ya existe
+25/09/2025 05:25:53	Descargfar guardian
+25/09/2025 05:25:53	Tarea terminada
+25/09/2025 05:25:53	Descargando
+25/09/2025 05:25:54	Descargado
+25/09/2025 05:25:54	Guardian Iniciado
+25/09/2025 05:25:54	AutoActualizador iniciado
+25/09/2025 05:25:54	Conexiones creadas
+25/09/2025 05:25:55	Configuraciones iniciales cargadas
+25/09/2025 05:25:55	Creando Hilos
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Alertas Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Alertas Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Tickets Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Sincronizacion Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Sincronizacion Acum CreadoCreado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Hilo de Resurtido Creado
+25/09/2025 05:25:55	Hilo en cola
+25/09/2025 05:25:55	Hilo de Acumulados Creado
+25/09/2025 05:25:55	Termina Timer Inicial
+25/09/2025 05:25:55	B FIN
+25/09/2025 05:25:56	Auto Actualzar
+25/09/2025 05:25:56	Esperando siguiente ejeucion de autoactualizar
+25/09/2025 05:26:15	Inicia proceso gestion de hilos
+25/09/2025 05:26:15	Monitoreo de hilos
+25/09/2025 05:26:16	Ultima interaccion actualizada
+25/09/2025 05:26:16	Cargando configuracion actual de cada hilos
+25/09/2025 05:26:16	Termina carga de configuracion de cada hilo
+25/09/2025 05:26:16	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:26:16	Hilo Alertas
+25/09/2025 05:26:16	Hilo Eventos
+25/09/2025 05:26:16	Hillo Tickets
+25/09/2025 05:26:16	Hilo Acumulados
+25/09/2025 05:26:16	Hilo Cierres
+25/09/2025 05:26:16	Hilo Campañas
+25/09/2025 05:26:16	Hilo Documentosm de pago
+25/09/2025 05:26:16	Hilo Posciones hoy
+25/09/2025 05:26:17	Hilo Olimpiadas
+25/09/2025 05:26:17	Hilo Egresos
+25/09/2025 05:26:17	Hilo Resurtido
+25/09/2025 05:26:17	Hilo Abasto
+25/09/2025 05:26:17	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:26:17	Termina hilo gestion de hilos
+25/09/2025 05:26:17	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+25/09/2025 05:26:17	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+25/09/2025 05:26:18	Terminando hilo TSincroAbasto
+25/09/2025 05:27:07	Inicia proceso gestion de hilos
+25/09/2025 05:27:07	Monitoreo de hilos
+25/09/2025 05:27:07	Ultima interaccion actualizada
+25/09/2025 05:27:07	Cargando configuracion actual de cada hilos
+25/09/2025 05:27:22	Termina carga de configuracion de cada hilo
+25/09/2025 05:27:22	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:27:22	Hilo Alertas
+25/09/2025 05:27:22	Hilo Eventos
+25/09/2025 05:27:22	Hillo Tickets
+25/09/2025 05:27:22	Hilo Acumulados
+25/09/2025 05:27:22	Hilo Cierres
+25/09/2025 05:27:22	Hilo Campañas
+25/09/2025 05:27:22	Hilo Documentosm de pago
+25/09/2025 05:27:22	Hilo Posciones hoy
+25/09/2025 05:27:22	Hilo Olimpiadas
+25/09/2025 05:27:22	Hilo Egresos
+25/09/2025 05:27:22	Hilo Resurtido
+25/09/2025 05:27:22	Hilo Abasto
+25/09/2025 05:27:22	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:27:22	Termina hilo gestion de hilos
+25/09/2025 05:27:22	Inicinado actualizacion de conteo
+25/09/2025 05:27:27	Obteniendo informacion de conteo de: 2025-09-25
+25/09/2025 05:27:48	INICIA SINCRONIZACION DE CONTEO
+25/09/2025 05:27:49	ERROR: ERROR sin datos de sitio
+25/09/2025 05:27:49	TERMINAL SINCRONIZACION DE CONTEO
+25/09/2025 05:27:49	Terminando hilo TTProcesosCierre
+25/09/2025 05:27:49	Terminando hilo TTResurtido
+25/09/2025 05:27:49	Inicia proceso gestion de hilos
+25/09/2025 05:27:49	Monitoreo de hilos
+25/09/2025 05:27:49	Ultima interaccion actualizada
+25/09/2025 05:27:49	Cargando configuracion actual de cada hilos
+25/09/2025 05:27:51	Termina carga de configuracion de cada hilo
+25/09/2025 05:27:51	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:27:51	Hilo Alertas
+25/09/2025 05:27:51	Hilo Eventos
+25/09/2025 05:27:51	Hillo Tickets
+25/09/2025 05:27:51	Hilo Acumulados
+25/09/2025 05:27:51	Hilo Cierres
+25/09/2025 05:27:51	Hilo Campañas
+25/09/2025 05:27:51	Hilo Documentosm de pago
+25/09/2025 05:27:51	Hilo Posciones hoy
+25/09/2025 05:27:51	Hilo Olimpiadas
+25/09/2025 05:27:51	Hilo Egresos
+25/09/2025 05:27:51	Hilo Resurtido
+25/09/2025 05:27:51	Hilo Abasto
+25/09/2025 05:27:51	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:27:51	Termina hilo gestion de hilos
+25/09/2025 05:27:51	Terminando hilo THCampania
+25/09/2025 05:28:11	Inicia proceso gestion de hilos
+25/09/2025 05:28:11	Monitoreo de hilos
+25/09/2025 05:28:11	Ultima interaccion actualizada
+25/09/2025 05:28:11	Cargando configuracion actual de cada hilos
+25/09/2025 05:28:22	Termina carga de configuracion de cada hilo
+25/09/2025 05:28:22	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:28:22	Hilo Alertas
+25/09/2025 05:28:22	Hilo Eventos
+25/09/2025 05:28:22	Hillo Tickets
+25/09/2025 05:28:22	Hilo Acumulados
+25/09/2025 05:28:22	Hilo Cierres
+25/09/2025 05:28:22	Hilo Campañas
+25/09/2025 05:28:22	Hilo Documentosm de pago
+25/09/2025 05:28:22	Hilo Posciones hoy
+25/09/2025 05:28:22	Hilo Olimpiadas
+25/09/2025 05:28:22	Hilo Egresos
+25/09/2025 05:28:22	Hilo Resurtido
+25/09/2025 05:28:23	Hilo Abasto
+25/09/2025 05:28:23	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:28:23	Termina hilo gestion de hilos
+25/09/2025 05:28:43	Inicia proceso gestion de hilos
+25/09/2025 05:28:43	Monitoreo de hilos
+25/09/2025 05:28:43	Ultima interaccion actualizada
+25/09/2025 05:28:43	Cargando configuracion actual de cada hilos
+25/09/2025 05:28:44	Termina carga de configuracion de cada hilo
+25/09/2025 05:28:44	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:28:44	Hilo Alertas
+25/09/2025 05:28:44	Hilo Eventos
+25/09/2025 05:28:44	Hillo Tickets
+25/09/2025 05:28:44	Hilo Acumulados
+25/09/2025 05:28:44	Hilo Cierres
+25/09/2025 05:28:44	Hilo Campañas
+25/09/2025 05:28:44	Hilo Documentosm de pago
+25/09/2025 05:28:44	Hilo Posciones hoy
+25/09/2025 05:28:44	Hilo Olimpiadas
+25/09/2025 05:28:44	Hilo Egresos
+25/09/2025 05:28:44	Hilo Resurtido
+25/09/2025 05:28:44	Hilo Abasto
+25/09/2025 05:28:44	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:28:44	Termina hilo gestion de hilos
+25/09/2025 05:29:04	Inicia proceso gestion de hilos
+25/09/2025 05:29:04	Monitoreo de hilos
+25/09/2025 05:29:04	Ultima interaccion actualizada
+25/09/2025 05:29:04	Cargando configuracion actual de cada hilos
+25/09/2025 05:29:05	Termina carga de configuracion de cada hilo
+25/09/2025 05:29:05	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:29:05	Hilo Alertas
+25/09/2025 05:29:05	Hilo Eventos
+25/09/2025 05:29:05	Hillo Tickets
+25/09/2025 05:29:05	Hilo Acumulados
+25/09/2025 05:29:05	Hilo Sincronizacion
+25/09/2025 05:29:05	Hilo Sincronizacion
+25/09/2025 05:29:05	Hilo Cierres
+25/09/2025 05:29:05	Hilo Campañas
+25/09/2025 05:29:05	Hilo Documentosm de pago
+25/09/2025 05:29:05	Hilo Posciones hoy
+25/09/2025 05:29:05	Hilo Olimpiadas
+25/09/2025 05:29:05	Hilo Egresos
+25/09/2025 05:29:05	Hilo Resurtido
+25/09/2025 05:29:05	Hilo Abasto
+25/09/2025 05:29:05	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:29:05	Termina hilo gestion de hilos
+25/09/2025 05:29:25	Inicia proceso gestion de hilos
+25/09/2025 05:29:25	Monitoreo de hilos
+25/09/2025 05:29:25	Ultima interaccion actualizada
+25/09/2025 05:29:25	Cargando configuracion actual de cada hilos
+25/09/2025 05:29:26	Termina carga de configuracion de cada hilo
+25/09/2025 05:29:26	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:29:26	Hilo Alertas
+25/09/2025 05:29:26	Hilo Eventos
+25/09/2025 05:29:26	Hillo Tickets
+25/09/2025 05:29:26	Hilo Acumulados
+25/09/2025 05:29:26	Hilo Sincronizacion
+25/09/2025 05:29:26	Hilo Sincronizacion
+25/09/2025 05:29:26	Hilo Cierres
+25/09/2025 05:29:26	Hilo Campañas
+25/09/2025 05:29:26	Hilo Documentosm de pago
+25/09/2025 05:29:26	Hilo Posciones hoy
+25/09/2025 05:29:26	Hilo Olimpiadas
+25/09/2025 05:29:26	Hilo Egresos
+25/09/2025 05:29:26	Hilo Resurtido
+25/09/2025 05:29:26	Hilo Abasto
+25/09/2025 05:29:26	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:29:26	Termina hilo gestion de hilos
+25/09/2025 05:29:46	Inicia proceso gestion de hilos
+25/09/2025 05:29:46	Monitoreo de hilos
+25/09/2025 05:29:46	Ultima interaccion actualizada
+25/09/2025 05:29:46	Cargando configuracion actual de cada hilos
+25/09/2025 05:29:47	Termina carga de configuracion de cada hilo
+25/09/2025 05:29:47	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:29:47	Hilo Alertas
+25/09/2025 05:29:47	Hilo Eventos
+25/09/2025 05:29:47	Hillo Tickets
+25/09/2025 05:29:47	Hilo Acumulados
+25/09/2025 05:29:47	Hilo Sincronizacion
+25/09/2025 05:29:47	Hilo Sincronizacion
+25/09/2025 05:29:47	Hilo Cierres
+25/09/2025 05:29:47	Hilo Campañas
+25/09/2025 05:29:47	Hilo Documentosm de pago
+25/09/2025 05:29:47	Hilo Posciones hoy
+25/09/2025 05:29:47	Hilo Olimpiadas
+25/09/2025 05:29:47	Hilo Egresos
+25/09/2025 05:29:47	Hilo Resurtido
+25/09/2025 05:29:47	Hilo Abasto
+25/09/2025 05:29:47	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:29:47	Termina hilo gestion de hilos
+25/09/2025 05:30:07	Inicia proceso gestion de hilos
+25/09/2025 05:30:07	Monitoreo de hilos
+25/09/2025 05:30:07	Ultima interaccion actualizada
+25/09/2025 05:30:07	Cargando configuracion actual de cada hilos
+25/09/2025 05:30:08	Termina carga de configuracion de cada hilo
+25/09/2025 05:30:08	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:30:08	Hilo Alertas
+25/09/2025 05:30:08	Hilo Eventos
+25/09/2025 05:30:08	Hillo Tickets
+25/09/2025 05:30:08	Hilo Acumulados
+25/09/2025 05:30:08	Hilo Sincronizacion
+25/09/2025 05:30:08	Hilo Sincronizacion
+25/09/2025 05:30:08	Hilo Cierres
+25/09/2025 05:30:08	Hilo Campañas
+25/09/2025 05:30:08	Hilo Documentosm de pago
+25/09/2025 05:30:08	Hilo Posciones hoy
+25/09/2025 05:30:08	Hilo Olimpiadas
+25/09/2025 05:30:08	Hilo Egresos
+25/09/2025 05:30:08	Hilo Resurtido
+25/09/2025 05:30:08	Hilo Abasto
+25/09/2025 05:30:08	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:30:08	Termina hilo gestion de hilos
+25/09/2025 05:30:28	Inicia proceso gestion de hilos
+25/09/2025 05:30:28	Monitoreo de hilos
+25/09/2025 05:30:28	Ultima interaccion actualizada
+25/09/2025 05:30:28	Cargando configuracion actual de cada hilos
+25/09/2025 05:30:29	Termina carga de configuracion de cada hilo
+25/09/2025 05:30:29	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:30:29	Hilo Alertas
+25/09/2025 05:30:29	Hilo Eventos
+25/09/2025 05:30:29	Hillo Tickets
+25/09/2025 05:30:29	Hilo Acumulados
+25/09/2025 05:30:29	Hilo Sincronizacion
+25/09/2025 05:30:29	Hilo Sincronizacion
+25/09/2025 05:30:29	Hilo Cierres
+25/09/2025 05:30:29	Hilo Campañas
+25/09/2025 05:30:29	Hilo Documentosm de pago
+25/09/2025 05:30:29	Hilo Posciones hoy
+25/09/2025 05:30:29	Hilo Olimpiadas
+25/09/2025 05:30:29	Hilo Egresos
+25/09/2025 05:30:29	Hilo Resurtido
+25/09/2025 05:30:29	Hilo Abasto
+25/09/2025 05:30:29	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:30:29	Termina hilo gestion de hilos
+25/09/2025 05:30:49	Inicia proceso gestion de hilos
+25/09/2025 05:30:49	Monitoreo de hilos
+25/09/2025 05:30:49	Ultima interaccion actualizada
+25/09/2025 05:30:49	Cargando configuracion actual de cada hilos
+25/09/2025 05:30:50	Termina carga de configuracion de cada hilo
+25/09/2025 05:30:50	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:30:50	Hilo Alertas
+25/09/2025 05:30:50	Hilo Eventos
+25/09/2025 05:30:50	Hillo Tickets
+25/09/2025 05:30:50	Hilo Acumulados
+25/09/2025 05:30:50	Hilo Sincronizacion
+25/09/2025 05:30:50	Hilo Sincronizacion
+25/09/2025 05:30:50	Hilo Cierres
+25/09/2025 05:30:50	Hilo Campañas
+25/09/2025 05:30:50	Hilo Documentosm de pago
+25/09/2025 05:30:50	Hilo Posciones hoy
+25/09/2025 05:30:50	Hilo Olimpiadas
+25/09/2025 05:30:50	Hilo Egresos
+25/09/2025 05:30:50	Hilo Resurtido
+25/09/2025 05:30:50	Hilo Abasto
+25/09/2025 05:30:50	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:30:50	Termina hilo gestion de hilos
+25/09/2025 05:30:54	Validacion de version
+25/09/2025 05:30:54	No hay versiones nuevas
+25/09/2025 05:31:10	Inicia proceso gestion de hilos
+25/09/2025 05:31:10	Monitoreo de hilos
+25/09/2025 05:31:10	Ultima interaccion actualizada
+25/09/2025 05:31:10	Cargando configuracion actual de cada hilos
+25/09/2025 05:31:11	Termina carga de configuracion de cada hilo
+25/09/2025 05:31:11	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:31:11	Hilo Alertas
+25/09/2025 05:31:11	Hilo Eventos
+25/09/2025 05:31:11	Hillo Tickets
+25/09/2025 05:31:11	Hilo Acumulados
+25/09/2025 05:31:11	Hilo Sincronizacion
+25/09/2025 05:31:11	Hilo Sincronizacion
+25/09/2025 05:31:11	Hilo Cierres
+25/09/2025 05:31:11	Hilo Campañas
+25/09/2025 05:31:11	Hilo Documentosm de pago
+25/09/2025 05:31:11	Hilo Posciones hoy
+25/09/2025 05:31:11	Hilo Olimpiadas
+25/09/2025 05:31:11	Hilo Egresos
+25/09/2025 05:31:11	Hilo Resurtido
+25/09/2025 05:31:11	Hilo Abasto
+25/09/2025 05:31:11	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:31:11	Termina hilo gestion de hilos
+25/09/2025 05:31:31	Inicia proceso gestion de hilos
+25/09/2025 05:31:31	Monitoreo de hilos
+25/09/2025 05:31:31	Ultima interaccion actualizada
+25/09/2025 05:31:31	Cargando configuracion actual de cada hilos
+25/09/2025 05:31:32	Termina carga de configuracion de cada hilo
+25/09/2025 05:31:32	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:31:32	Hilo Alertas
+25/09/2025 05:31:32	Hilo Eventos
+25/09/2025 05:31:32	Hillo Tickets
+25/09/2025 05:31:32	Hilo Acumulados
+25/09/2025 05:31:32	Hilo Sincronizacion
+25/09/2025 05:31:32	Hilo Sincronizacion
+25/09/2025 05:31:32	Hilo Cierres
+25/09/2025 05:31:32	Hilo Campañas
+25/09/2025 05:31:32	Hilo Documentosm de pago
+25/09/2025 05:31:32	Hilo Posciones hoy
+25/09/2025 05:31:32	Hilo Olimpiadas
+25/09/2025 05:31:32	Hilo Egresos
+25/09/2025 05:31:32	Hilo Resurtido
+25/09/2025 05:31:32	Hilo Abasto
+25/09/2025 05:31:32	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:31:32	Termina hilo gestion de hilos
+25/09/2025 05:31:52	Inicia proceso gestion de hilos
+25/09/2025 05:31:52	Monitoreo de hilos
+25/09/2025 05:31:53	Ultima interaccion actualizada
+25/09/2025 05:31:53	Cargando configuracion actual de cada hilos
+25/09/2025 05:31:53	Termina carga de configuracion de cada hilo
+25/09/2025 05:31:53	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:31:53	Hilo Alertas
+25/09/2025 05:31:53	Hilo Eventos
+25/09/2025 05:31:53	Hillo Tickets
+25/09/2025 05:31:53	Hilo Acumulados
+25/09/2025 05:31:53	Hilo Sincronizacion
+25/09/2025 05:31:53	Hilo Sincronizacion
+25/09/2025 05:31:53	Hilo Cierres
+25/09/2025 05:31:53	Hilo Campañas
+25/09/2025 05:31:53	Hilo Documentosm de pago
+25/09/2025 05:31:53	Hilo Posciones hoy
+25/09/2025 05:31:54	Hilo Olimpiadas
+25/09/2025 05:31:54	Hilo Egresos
+25/09/2025 05:31:54	Hilo Resurtido
+25/09/2025 05:31:54	Hilo Abasto
+25/09/2025 05:31:54	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:31:54	Termina hilo gestion de hilos
+25/09/2025 05:32:14	Inicia proceso gestion de hilos
+25/09/2025 05:32:14	Monitoreo de hilos
+25/09/2025 05:32:14	Ultima interaccion actualizada
+25/09/2025 05:32:14	Cargando configuracion actual de cada hilos
+25/09/2025 05:32:14	Termina carga de configuracion de cada hilo
+25/09/2025 05:32:14	Inicia ciclo procesamiento de cada hilo
+25/09/2025 05:32:14	Hilo Alertas
+25/09/2025 05:32:14	Hilo Eventos
+25/09/2025 05:32:14	Hillo Tickets
+25/09/2025 05:32:14	Hilo Acumulados
+25/09/2025 05:32:14	Hilo Sincronizacion
+25/09/2025 05:32:14	Hilo Sincronizacion
+25/09/2025 05:32:15	Hilo Cierres
+25/09/2025 05:32:15	Hilo Campañas
+25/09/2025 05:32:15	Hilo Documentosm de pago
+25/09/2025 05:32:15	Hilo Posciones hoy
+25/09/2025 05:32:15	Hilo Olimpiadas
+25/09/2025 05:32:15	Hilo Egresos
+25/09/2025 05:32:15	Hilo Resurtido
+25/09/2025 05:32:15	Hilo Abasto
+25/09/2025 05:32:15	Termina ciclo procesamiento de cada hilo
+25/09/2025 05:32:15	Termina hilo gestion de hilos

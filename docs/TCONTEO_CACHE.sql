@@ -1,0 +1,20 @@
+/*
+  Tabla para almacenar checksums de la última sincronización de cámaras
+  Permite detectar cambios y evitar actualizaciones innecesarias
+*/
+
+CREATE TABLE TCONTEO_CACHE (
+  CTCA_DOMINIO VARCHAR(20) NOT NULL,
+  CTCA_SITIO VARCHAR(10) NOT NULL,
+  CTCA_FECHA DATE NOT NULL,
+  CTCA_HORA VARCHAR(10) NOT NULL,
+  CTCA_CHECKSUM_CAMARA VARCHAR(32),     -- MD5 de datos de cámara
+  CTCA_CHECKSUM_VENTAS VARCHAR(32),     -- MD5 de datos de ventas
+  CTCA_ULTIMA_ACTUALIZACION TIMESTAMP,  -- Timestamp de última actualización
+  PRIMARY KEY (CTCA_DOMINIO, CTCA_SITIO, CTCA_FECHA, CTCA_HORA)
+);
+
+CREATE INDEX IDX_CTCA_FECHA ON TCONTEO_CACHE (CTCA_FECHA);
+CREATE INDEX IDX_CTCA_SITIO_FECHA ON TCONTEO_CACHE (CTCA_SITIO, CTCA_FECHA);
+
+COMMIT;

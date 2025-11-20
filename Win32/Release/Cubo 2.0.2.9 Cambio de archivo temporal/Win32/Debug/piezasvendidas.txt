@@ -1,0 +1,7 @@
+select cast(vent_fecha as date),detv_articulo,sum(coalesce(detv_cantidad,0)) detv_cantidad
+from tventas left outer join tdetventas
+on vent_sitio=detv_Sitio and vent_bodega=detv_bodega and vent_tmov=Detv_tmov and vent_nventa=Detv_nventas
+where vent_fecha >='2024-12-15 00:00:00'
+and detv_articulo='AUKXHENCA2AC'
+group by cast(vent_fecha as date),detv_articulo
+order by detv_cantidad desc

@@ -1,0 +1,2489 @@
+18/09/2025 01:21:32	********** INICIA APLICACION **********
+18/09/2025 01:21:32	A1
+18/09/2025 01:21:32	Esperando para iniciar 5 segundos
+18/09/2025 01:21:32	A2
+18/09/2025 01:21:32	A3
+18/09/2025 01:21:32	A4
+18/09/2025 01:21:32	T1
+18/09/2025 01:21:32	T2
+18/09/2025 01:21:32	A FIN
+18/09/2025 01:21:37	B1
+18/09/2025 01:21:37	B2
+18/09/2025 01:21:37	Creando hilos
+18/09/2025 01:21:37	Inicializando la configuracion
+18/09/2025 01:21:37	Validar el archivo de conexion TNSNAMES
+18/09/2025 01:21:37	Creando conexiones
+18/09/2025 01:21:37	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 01:21:37	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 01:21:38	Descargfar guardian
+18/09/2025 01:21:38	Tarea terminada
+18/09/2025 01:21:38	Descargando
+18/09/2025 01:21:39	Descargado
+18/09/2025 01:21:39	Guardian Iniciado
+18/09/2025 01:21:39	AutoActualizador iniciado
+18/09/2025 01:21:39	Conexiones creadas
+18/09/2025 01:21:39	Configuraciones iniciales cargadas
+18/09/2025 01:21:39	Creando Hilos
+18/09/2025 01:21:39	Hilo en cola
+18/09/2025 01:21:39	Hilo de Alertas Creado
+18/09/2025 01:21:39	Hilo en cola
+18/09/2025 01:21:39	Hilo de Alertas Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Tickets Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Sincronizacion Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo en cola
+18/09/2025 01:21:40	Hilo de Acumulados Creado
+18/09/2025 01:21:40	Hilo de Resurtido Creado
+18/09/2025 01:21:41	Hilo en cola
+18/09/2025 01:21:41	Hilo de Acumulados Creado
+18/09/2025 01:21:41	Termina Timer Inicial
+18/09/2025 01:21:41	B FIN
+18/09/2025 01:21:41	Auto Actualzar
+18/09/2025 01:21:41	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 01:34:46	********** INICIA APLICACION **********
+18/09/2025 01:34:46	A1
+18/09/2025 01:34:46	Esperando para iniciar 5 segundos
+18/09/2025 01:34:46	A2
+18/09/2025 01:34:46	A3
+18/09/2025 01:34:46	A4
+18/09/2025 01:34:46	T1
+18/09/2025 01:34:46	T2
+18/09/2025 01:34:46	A FIN
+18/09/2025 01:34:51	B1
+18/09/2025 01:34:51	B2
+18/09/2025 01:34:51	Creando hilos
+18/09/2025 01:34:51	Inicializando la configuracion
+18/09/2025 01:34:51	Validar el archivo de conexion TNSNAMES
+18/09/2025 01:34:51	Creando conexiones
+18/09/2025 01:34:51	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 01:34:51	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 01:34:51	Descargfar guardian
+18/09/2025 01:34:51	Tarea terminada
+18/09/2025 01:34:51	Descargando
+18/09/2025 01:34:53	Descargado
+18/09/2025 01:34:53	Guardian Iniciado
+18/09/2025 01:34:53	AutoActualizador iniciado
+18/09/2025 01:34:53	Conexiones creadas
+18/09/2025 01:34:53	Configuraciones iniciales cargadas
+18/09/2025 01:34:53	Creando Hilos
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Alertas Creado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Alertas Creado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Tickets Creado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Acumulados Creado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Sincronizacion Creado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Acumulados Creado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Acumulados Creado
+18/09/2025 01:34:53	Hilo en cola
+18/09/2025 01:34:53	Hilo de Acumulados Creado
+18/09/2025 01:34:54	Hilo en cola
+18/09/2025 01:34:54	Hilo de Acumulados Creado
+18/09/2025 01:34:54	Hilo en cola
+18/09/2025 01:34:54	Hilo de Acumulados Creado
+18/09/2025 01:34:54	Hilo en cola
+18/09/2025 01:34:54	Hilo de Acumulados Creado
+18/09/2025 01:34:54	Hilo en cola
+18/09/2025 01:34:54	Hilo de Acumulados Creado
+18/09/2025 01:34:54	Hilo en cola
+18/09/2025 01:34:54	Hilo de Acumulados Creado
+18/09/2025 01:34:54	Hilo de Resurtido Creado
+18/09/2025 01:34:54	Hilo en cola
+18/09/2025 01:34:54	Hilo de Acumulados Creado
+18/09/2025 01:34:54	Termina Timer Inicial
+18/09/2025 01:34:54	B FIN
+18/09/2025 01:34:54	Auto Actualzar
+18/09/2025 01:34:54	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 01:35:14	Inicia proceso gestion de hilos
+18/09/2025 01:35:14	Monitoreo de hilos
+18/09/2025 01:35:14	Ultima interaccion actualizada
+18/09/2025 01:35:14	Cargando configuracion actual de cada hilos
+18/09/2025 01:35:15	Termina carga de configuracion de cada hilo
+18/09/2025 01:35:15	Inicia ciclo procesamiento de cada hilo
+18/09/2025 01:43:23	Hilo Cierres
+18/09/2025 01:44:04	Termina ciclo procesamiento de cada hilo
+18/09/2025 01:44:04	Termina hilo gestion de hilos
+18/09/2025 01:44:04	Inicinado actualizacion de conteo
+18/09/2025 01:44:04	Obteniendo informacion de conteo de: 2025-09-17
+18/09/2025 01:44:30	********** INICIA APLICACION **********
+18/09/2025 01:44:30	A1
+18/09/2025 01:44:30	Esperando para iniciar 5 segundos
+18/09/2025 01:44:30	A2
+18/09/2025 01:44:30	A3
+18/09/2025 01:44:30	A4
+18/09/2025 01:44:30	T1
+18/09/2025 01:44:30	T2
+18/09/2025 01:44:30	A FIN
+18/09/2025 01:44:35	B1
+18/09/2025 01:44:35	B2
+18/09/2025 01:44:35	Creando hilos
+18/09/2025 01:44:35	Inicializando la configuracion
+18/09/2025 01:44:35	Validar el archivo de conexion TNSNAMES
+18/09/2025 01:44:35	Creando conexiones
+18/09/2025 01:44:35	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 01:44:35	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 01:44:35	Descargfar guardian
+18/09/2025 01:44:35	Tarea terminada
+18/09/2025 01:44:35	Descargando
+18/09/2025 01:44:37	Descargado
+18/09/2025 01:44:37	Guardian Iniciado
+18/09/2025 01:44:37	AutoActualizador iniciado
+18/09/2025 01:44:37	Conexiones creadas
+18/09/2025 01:44:37	Configuraciones iniciales cargadas
+18/09/2025 01:44:37	Creando Hilos
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Alertas Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Alertas Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Tickets Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Sincronizacion Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo en cola
+18/09/2025 01:44:37	Hilo de Acumulados Creado
+18/09/2025 01:44:37	Hilo de Resurtido Creado
+18/09/2025 01:44:38	Hilo en cola
+18/09/2025 01:44:38	Hilo de Acumulados Creado
+18/09/2025 01:44:38	Termina Timer Inicial
+18/09/2025 01:44:38	B FIN
+18/09/2025 01:44:38	Auto Actualzar
+18/09/2025 01:44:38	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 01:44:58	Inicia proceso gestion de hilos
+18/09/2025 01:44:58	Monitoreo de hilos
+18/09/2025 01:44:58	Ultima interaccion actualizada
+18/09/2025 01:44:58	Cargando configuracion actual de cada hilos
+18/09/2025 01:44:58	Termina carga de configuracion de cada hilo
+18/09/2025 01:44:58	Inicia ciclo procesamiento de cada hilo
+18/09/2025 01:44:58	Hilo Cierres
+18/09/2025 01:46:10	Termina ciclo procesamiento de cada hilo
+18/09/2025 01:46:28	Termina hilo gestion de hilos
+18/09/2025 01:46:28	Inicinado actualizacion de conteo
+18/09/2025 01:46:28	Obteniendo informacion de conteo de: 2025-09-17
+18/09/2025 01:47:39	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 01:48:00	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 01:48:01	ERROR: ERROR sin datos de sitio
+18/09/2025 01:48:01	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 01:48:01	Inicia proceso gestion de hilos
+18/09/2025 01:48:01	Monitoreo de hilos
+18/09/2025 01:48:01	Ultima interaccion actualizada
+18/09/2025 01:48:01	Cargando configuracion actual de cada hilos
+18/09/2025 01:48:02	Termina carga de configuracion de cada hilo
+18/09/2025 01:48:02	Inicia ciclo procesamiento de cada hilo
+18/09/2025 01:48:02	Hilo Cierres
+18/09/2025 01:48:02	Termina ciclo procesamiento de cada hilo
+18/09/2025 01:48:02	Termina hilo gestion de hilos
+18/09/2025 02:02:26	Inicia proceso gestion de hilos
+18/09/2025 02:02:26	Monitoreo de hilos
+18/09/2025 02:02:44	Ultima interaccion actualizada
+18/09/2025 02:02:44	Cargando configuracion actual de cada hilos
+18/09/2025 02:03:37	Termina carga de configuracion de cada hilo
+18/09/2025 02:03:37	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:03:37	Hilo Cierres
+18/09/2025 02:03:37	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:03:37	Termina hilo gestion de hilos
+18/09/2025 02:03:37	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 02:03:37	Validacion de version
+18/09/2025 02:03:37	No hay versiones nuevas
+18/09/2025 02:04:06	Inicia proceso gestion de hilos
+18/09/2025 02:04:06	Monitoreo de hilos
+18/09/2025 02:04:06	Ultima interaccion actualizada
+18/09/2025 02:04:06	Cargando configuracion actual de cada hilos
+18/09/2025 02:04:06	Termina carga de configuracion de cada hilo
+18/09/2025 02:04:06	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:04:06	Hilo Cierres
+18/09/2025 02:04:06	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:04:06	Termina hilo gestion de hilos
+18/09/2025 02:04:26	Inicia proceso gestion de hilos
+18/09/2025 02:04:26	Monitoreo de hilos
+18/09/2025 02:04:27	Ultima interaccion actualizada
+18/09/2025 02:04:27	Cargando configuracion actual de cada hilos
+18/09/2025 02:04:27	Termina carga de configuracion de cada hilo
+18/09/2025 02:04:27	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:04:27	Hilo Cierres
+18/09/2025 02:04:27	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:04:27	Termina hilo gestion de hilos
+18/09/2025 02:04:47	Inicia proceso gestion de hilos
+18/09/2025 02:04:47	Monitoreo de hilos
+18/09/2025 02:04:47	Ultima interaccion actualizada
+18/09/2025 02:04:47	Cargando configuracion actual de cada hilos
+18/09/2025 02:04:48	Termina carga de configuracion de cada hilo
+18/09/2025 02:04:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:04:48	Hilo Cierres
+18/09/2025 02:04:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:04:48	Termina hilo gestion de hilos
+18/09/2025 02:05:08	Inicia proceso gestion de hilos
+18/09/2025 02:05:08	Monitoreo de hilos
+18/09/2025 02:05:08	Ultima interaccion actualizada
+18/09/2025 02:05:08	Cargando configuracion actual de cada hilos
+18/09/2025 02:05:09	Termina carga de configuracion de cada hilo
+18/09/2025 02:05:09	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:05:09	Hilo Cierres
+18/09/2025 02:05:09	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:05:09	Termina hilo gestion de hilos
+18/09/2025 02:05:29	Inicia proceso gestion de hilos
+18/09/2025 02:05:29	Monitoreo de hilos
+18/09/2025 02:05:29	Ultima interaccion actualizada
+18/09/2025 02:05:29	Cargando configuracion actual de cada hilos
+18/09/2025 02:05:30	Termina carga de configuracion de cada hilo
+18/09/2025 02:05:30	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:05:30	Hilo Cierres
+18/09/2025 02:05:30	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:05:30	Termina hilo gestion de hilos
+18/09/2025 02:05:50	Inicia proceso gestion de hilos
+18/09/2025 02:05:50	Monitoreo de hilos
+18/09/2025 02:05:50	Ultima interaccion actualizada
+18/09/2025 02:05:50	Cargando configuracion actual de cada hilos
+18/09/2025 02:05:50	Termina carga de configuracion de cada hilo
+18/09/2025 02:05:50	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:05:50	Hilo Cierres
+18/09/2025 02:05:50	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:05:50	Termina hilo gestion de hilos
+18/09/2025 02:06:10	Inicia proceso gestion de hilos
+18/09/2025 02:06:10	Monitoreo de hilos
+18/09/2025 02:06:10	Ultima interaccion actualizada
+18/09/2025 02:06:10	Cargando configuracion actual de cada hilos
+18/09/2025 02:06:11	Termina carga de configuracion de cada hilo
+18/09/2025 02:06:11	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:06:11	Hilo Cierres
+18/09/2025 02:06:11	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:06:11	Termina hilo gestion de hilos
+18/09/2025 02:06:31	Inicia proceso gestion de hilos
+18/09/2025 02:06:31	Monitoreo de hilos
+18/09/2025 02:06:31	Ultima interaccion actualizada
+18/09/2025 02:06:31	Cargando configuracion actual de cada hilos
+18/09/2025 02:06:32	Termina carga de configuracion de cada hilo
+18/09/2025 02:06:32	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:06:32	Hilo Cierres
+18/09/2025 02:06:32	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:06:32	Termina hilo gestion de hilos
+18/09/2025 02:06:52	Inicia proceso gestion de hilos
+18/09/2025 02:06:52	Monitoreo de hilos
+18/09/2025 02:06:52	Ultima interaccion actualizada
+18/09/2025 02:06:52	Cargando configuracion actual de cada hilos
+18/09/2025 02:06:53	Termina carga de configuracion de cada hilo
+18/09/2025 02:06:53	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:06:53	Hilo Cierres
+18/09/2025 02:06:53	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:06:53	Termina hilo gestion de hilos
+18/09/2025 02:07:13	Inicia proceso gestion de hilos
+18/09/2025 02:07:13	Monitoreo de hilos
+18/09/2025 02:07:13	Ultima interaccion actualizada
+18/09/2025 02:07:13	Cargando configuracion actual de cada hilos
+18/09/2025 02:07:14	Termina carga de configuracion de cada hilo
+18/09/2025 02:07:14	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:07:14	Hilo Cierres
+18/09/2025 02:07:14	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:07:14	Termina hilo gestion de hilos
+18/09/2025 02:07:34	Inicia proceso gestion de hilos
+18/09/2025 02:07:34	Monitoreo de hilos
+18/09/2025 02:07:34	Ultima interaccion actualizada
+18/09/2025 02:07:34	Cargando configuracion actual de cada hilos
+18/09/2025 02:07:34	Termina carga de configuracion de cada hilo
+18/09/2025 02:07:34	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:07:34	Hilo Cierres
+18/09/2025 02:07:34	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:07:34	Termina hilo gestion de hilos
+18/09/2025 02:07:54	Inicia proceso gestion de hilos
+18/09/2025 02:07:54	Monitoreo de hilos
+18/09/2025 02:07:54	Ultima interaccion actualizada
+18/09/2025 02:07:54	Cargando configuracion actual de cada hilos
+18/09/2025 02:07:55	Termina carga de configuracion de cada hilo
+18/09/2025 02:07:55	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:07:55	Hilo Cierres
+18/09/2025 02:07:55	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:07:55	Termina hilo gestion de hilos
+18/09/2025 02:08:15	Inicia proceso gestion de hilos
+18/09/2025 02:08:15	Monitoreo de hilos
+18/09/2025 02:08:15	Ultima interaccion actualizada
+18/09/2025 02:08:15	Cargando configuracion actual de cada hilos
+18/09/2025 02:08:16	Termina carga de configuracion de cada hilo
+18/09/2025 02:08:16	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:08:16	Hilo Cierres
+18/09/2025 02:08:16	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:08:16	Termina hilo gestion de hilos
+18/09/2025 02:08:36	Inicia proceso gestion de hilos
+18/09/2025 02:08:36	Monitoreo de hilos
+18/09/2025 02:08:36	Ultima interaccion actualizada
+18/09/2025 02:08:36	Cargando configuracion actual de cada hilos
+18/09/2025 02:08:37	Termina carga de configuracion de cada hilo
+18/09/2025 02:08:37	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:08:37	Hilo Cierres
+18/09/2025 02:08:37	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:08:37	Termina hilo gestion de hilos
+18/09/2025 02:08:37	Validacion de version
+18/09/2025 02:08:37	No hay versiones nuevas
+18/09/2025 02:08:57	Inicia proceso gestion de hilos
+18/09/2025 02:08:57	Monitoreo de hilos
+18/09/2025 02:08:57	Ultima interaccion actualizada
+18/09/2025 02:08:57	Cargando configuracion actual de cada hilos
+18/09/2025 02:08:58	Termina carga de configuracion de cada hilo
+18/09/2025 02:08:58	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:08:58	Hilo Cierres
+18/09/2025 02:08:58	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:08:58	Termina hilo gestion de hilos
+18/09/2025 02:18:32	********** INICIA APLICACION **********
+18/09/2025 02:18:33	A1
+18/09/2025 02:18:33	Esperando para iniciar 5 segundos
+18/09/2025 02:18:33	A2
+18/09/2025 02:18:33	A3
+18/09/2025 02:18:33	A4
+18/09/2025 02:18:33	T1
+18/09/2025 02:18:33	T2
+18/09/2025 02:18:33	A FIN
+18/09/2025 02:18:37	B1
+18/09/2025 02:18:37	B2
+18/09/2025 02:18:37	Creando hilos
+18/09/2025 02:18:38	Inicializando la configuracion
+18/09/2025 02:18:38	Validar el archivo de conexion TNSNAMES
+18/09/2025 02:18:38	Creando conexiones
+18/09/2025 02:18:38	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 02:18:38	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 02:18:38	Descargfar guardian
+18/09/2025 02:18:38	Tarea terminada
+18/09/2025 02:18:38	Descargando
+18/09/2025 02:18:39	Descargado
+18/09/2025 02:18:39	Guardian Iniciado
+18/09/2025 02:18:39	AutoActualizador iniciado
+18/09/2025 02:18:39	Conexiones creadas
+18/09/2025 02:18:39	Configuraciones iniciales cargadas
+18/09/2025 02:18:39	Creando Hilos
+18/09/2025 02:18:39	Hilo en cola
+18/09/2025 02:18:39	Hilo de Alertas Creado
+18/09/2025 02:18:39	Hilo en cola
+18/09/2025 02:18:39	Hilo de Alertas Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Tickets Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Sincronizacion Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Hilo de Resurtido Creado
+18/09/2025 02:18:40	Hilo en cola
+18/09/2025 02:18:40	Hilo de Acumulados Creado
+18/09/2025 02:18:40	Termina Timer Inicial
+18/09/2025 02:18:40	B FIN
+18/09/2025 02:18:40	Auto Actualzar
+18/09/2025 02:18:40	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 02:19:00	Inicia proceso gestion de hilos
+18/09/2025 02:19:00	Monitoreo de hilos
+18/09/2025 02:19:00	Ultima interaccion actualizada
+18/09/2025 02:19:00	Cargando configuracion actual de cada hilos
+18/09/2025 02:19:01	Termina carga de configuracion de cada hilo
+18/09/2025 02:19:01	Inicia ciclo procesamiento de cada hilo
+18/09/2025 02:19:01	Hilo Cierres
+18/09/2025 02:41:35	Termina ciclo procesamiento de cada hilo
+18/09/2025 02:41:43	Termina hilo gestion de hilos
+18/09/2025 02:41:43	Inicinado actualizacion de conteo
+18/09/2025 02:41:43	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 02:42:04	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 02:42:05	ERROR: ERROR sin datos de sitio
+18/09/2025 02:42:05	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 02:42:05	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 02:42:05	Validacion de version
+18/09/2025 02:54:16	No hay versiones nuevas
+18/09/2025 02:54:19	Inicia proceso gestion de hilos
+18/09/2025 02:54:22	Monitoreo de hilos
+18/09/2025 05:54:35	********** INICIA APLICACION **********
+18/09/2025 05:54:35	A1
+18/09/2025 05:54:35	Esperando para iniciar 5 segundos
+18/09/2025 05:54:35	A2
+18/09/2025 05:54:35	A3
+18/09/2025 05:54:36	A4
+18/09/2025 05:54:36	T1
+18/09/2025 05:54:36	T2
+18/09/2025 05:54:36	A FIN
+18/09/2025 05:54:40	B1
+18/09/2025 05:54:40	B2
+18/09/2025 05:54:40	Creando hilos
+18/09/2025 05:54:40	Inicializando la configuracion
+18/09/2025 05:54:40	Validar el archivo de conexion TNSNAMES
+18/09/2025 05:54:40	Creando conexiones
+18/09/2025 05:54:41	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 05:54:41	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 05:54:41	Descargfar guardian
+18/09/2025 05:54:41	Tarea terminada
+18/09/2025 05:54:41	Descargando
+18/09/2025 05:54:42	Descargado
+18/09/2025 05:54:42	Guardian Iniciado
+18/09/2025 05:54:42	AutoActualizador iniciado
+18/09/2025 05:54:42	Conexiones creadas
+18/09/2025 05:54:42	Configuraciones iniciales cargadas
+18/09/2025 05:54:42	Creando Hilos
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Alertas Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Alertas Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Tickets Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Sincronizacion Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Hilo de Resurtido Creado
+18/09/2025 05:54:43	Hilo en cola
+18/09/2025 05:54:43	Hilo de Acumulados Creado
+18/09/2025 05:54:43	Termina Timer Inicial
+18/09/2025 05:54:43	B FIN
+18/09/2025 05:54:43	Auto Actualzar
+18/09/2025 05:54:43	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 05:55:03	Inicia proceso gestion de hilos
+18/09/2025 05:55:03	Monitoreo de hilos
+18/09/2025 05:55:03	Ultima interaccion actualizada
+18/09/2025 05:55:03	Cargando configuracion actual de cada hilos
+18/09/2025 05:55:04	Termina carga de configuracion de cada hilo
+18/09/2025 05:55:04	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:55:04	Hilo Cierres
+18/09/2025 05:55:04	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:55:04	Termina hilo gestion de hilos
+18/09/2025 05:55:28	Inicia proceso gestion de hilos
+18/09/2025 05:55:28	Monitoreo de hilos
+18/09/2025 05:55:28	Ultima interaccion actualizada
+18/09/2025 05:55:28	Cargando configuracion actual de cada hilos
+18/09/2025 05:55:28	Termina carga de configuracion de cada hilo
+18/09/2025 05:55:28	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:55:28	Hilo Cierres
+18/09/2025 05:55:28	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:55:28	Termina hilo gestion de hilos
+18/09/2025 05:55:42	Inicinado actualizacion de conteo
+18/09/2025 05:55:42	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 05:56:04	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 05:56:04	ERROR: ERROR sin datos de sitio
+18/09/2025 05:56:04	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 05:56:04	Inicia proceso gestion de hilos
+18/09/2025 05:56:04	Monitoreo de hilos
+18/09/2025 05:56:04	Ultima interaccion actualizada
+18/09/2025 05:56:04	Cargando configuracion actual de cada hilos
+18/09/2025 05:56:05	Termina carga de configuracion de cada hilo
+18/09/2025 05:56:05	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:56:05	Hilo Cierres
+18/09/2025 05:56:05	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:56:05	Termina hilo gestion de hilos
+18/09/2025 05:56:25	Inicia proceso gestion de hilos
+18/09/2025 05:56:25	Monitoreo de hilos
+18/09/2025 05:56:25	Ultima interaccion actualizada
+18/09/2025 05:56:25	Cargando configuracion actual de cada hilos
+18/09/2025 05:56:26	Termina carga de configuracion de cada hilo
+18/09/2025 05:56:26	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:56:26	Hilo Cierres
+18/09/2025 05:56:26	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:56:26	Termina hilo gestion de hilos
+18/09/2025 05:56:46	Inicia proceso gestion de hilos
+18/09/2025 05:56:46	Monitoreo de hilos
+18/09/2025 05:56:46	Ultima interaccion actualizada
+18/09/2025 05:56:46	Cargando configuracion actual de cada hilos
+18/09/2025 05:56:47	Termina carga de configuracion de cada hilo
+18/09/2025 05:56:47	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:56:47	Hilo Cierres
+18/09/2025 05:56:47	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:56:47	Termina hilo gestion de hilos
+18/09/2025 05:57:07	Inicia proceso gestion de hilos
+18/09/2025 05:57:07	Monitoreo de hilos
+18/09/2025 05:57:07	Ultima interaccion actualizada
+18/09/2025 05:57:07	Cargando configuracion actual de cada hilos
+18/09/2025 05:57:07	Termina carga de configuracion de cada hilo
+18/09/2025 05:57:07	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:57:07	Hilo Cierres
+18/09/2025 05:57:07	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:57:07	Termina hilo gestion de hilos
+18/09/2025 05:57:27	Inicia proceso gestion de hilos
+18/09/2025 05:57:27	Monitoreo de hilos
+18/09/2025 05:57:28	Ultima interaccion actualizada
+18/09/2025 05:57:28	Cargando configuracion actual de cada hilos
+18/09/2025 05:57:28	Termina carga de configuracion de cada hilo
+18/09/2025 05:57:28	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:57:28	Hilo Cierres
+18/09/2025 05:57:28	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:57:28	Termina hilo gestion de hilos
+18/09/2025 05:57:48	Inicia proceso gestion de hilos
+18/09/2025 05:57:48	Monitoreo de hilos
+18/09/2025 05:57:48	Ultima interaccion actualizada
+18/09/2025 05:57:48	Cargando configuracion actual de cada hilos
+18/09/2025 05:57:49	Termina carga de configuracion de cada hilo
+18/09/2025 05:57:49	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:57:49	Hilo Cierres
+18/09/2025 05:57:49	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:57:49	Termina hilo gestion de hilos
+18/09/2025 05:58:09	Inicia proceso gestion de hilos
+18/09/2025 05:58:09	Monitoreo de hilos
+18/09/2025 05:58:09	Ultima interaccion actualizada
+18/09/2025 05:58:09	Cargando configuracion actual de cada hilos
+18/09/2025 05:58:10	Termina carga de configuracion de cada hilo
+18/09/2025 05:58:10	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:58:10	Hilo Cierres
+18/09/2025 05:58:10	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:58:10	Termina hilo gestion de hilos
+18/09/2025 05:58:30	Inicia proceso gestion de hilos
+18/09/2025 05:58:30	Monitoreo de hilos
+18/09/2025 05:58:30	Ultima interaccion actualizada
+18/09/2025 05:58:30	Cargando configuracion actual de cada hilos
+18/09/2025 05:58:31	Termina carga de configuracion de cada hilo
+18/09/2025 05:58:31	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:58:31	Hilo Cierres
+18/09/2025 05:58:31	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:58:31	Termina hilo gestion de hilos
+18/09/2025 05:58:51	Inicia proceso gestion de hilos
+18/09/2025 05:58:51	Monitoreo de hilos
+18/09/2025 05:58:51	Ultima interaccion actualizada
+18/09/2025 05:58:51	Cargando configuracion actual de cada hilos
+18/09/2025 05:58:52	Termina carga de configuracion de cada hilo
+18/09/2025 05:58:52	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:58:52	Hilo Cierres
+18/09/2025 05:58:52	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:58:52	Termina hilo gestion de hilos
+18/09/2025 05:59:12	Inicia proceso gestion de hilos
+18/09/2025 05:59:12	Monitoreo de hilos
+18/09/2025 05:59:12	Ultima interaccion actualizada
+18/09/2025 05:59:12	Cargando configuracion actual de cada hilos
+18/09/2025 05:59:13	Termina carga de configuracion de cada hilo
+18/09/2025 05:59:13	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:59:13	Hilo Cierres
+18/09/2025 05:59:13	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:59:13	Termina hilo gestion de hilos
+18/09/2025 05:59:33	Inicia proceso gestion de hilos
+18/09/2025 05:59:33	Monitoreo de hilos
+18/09/2025 05:59:33	Ultima interaccion actualizada
+18/09/2025 05:59:33	Cargando configuracion actual de cada hilos
+18/09/2025 05:59:33	Termina carga de configuracion de cada hilo
+18/09/2025 05:59:33	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:59:33	Hilo Cierres
+18/09/2025 05:59:33	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:59:33	Termina hilo gestion de hilos
+18/09/2025 05:59:42	Validacion de version
+18/09/2025 05:59:42	No hay versiones nuevas
+18/09/2025 05:59:53	Inicia proceso gestion de hilos
+18/09/2025 05:59:53	Monitoreo de hilos
+18/09/2025 05:59:53	Ultima interaccion actualizada
+18/09/2025 05:59:53	Cargando configuracion actual de cada hilos
+18/09/2025 05:59:54	Termina carga de configuracion de cada hilo
+18/09/2025 05:59:54	Inicia ciclo procesamiento de cada hilo
+18/09/2025 05:59:54	Hilo Cierres
+18/09/2025 05:59:54	Termina ciclo procesamiento de cada hilo
+18/09/2025 05:59:54	Termina hilo gestion de hilos
+18/09/2025 06:00:14	Inicia proceso gestion de hilos
+18/09/2025 06:00:14	Monitoreo de hilos
+18/09/2025 06:00:14	Ultima interaccion actualizada
+18/09/2025 06:00:14	Cargando configuracion actual de cada hilos
+18/09/2025 06:00:15	Termina carga de configuracion de cada hilo
+18/09/2025 06:00:15	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:00:15	Hilo Cierres
+18/09/2025 06:00:15	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:00:15	Termina hilo gestion de hilos
+18/09/2025 06:00:35	Inicia proceso gestion de hilos
+18/09/2025 06:00:35	Monitoreo de hilos
+18/09/2025 06:00:35	Ultima interaccion actualizada
+18/09/2025 06:00:35	Cargando configuracion actual de cada hilos
+18/09/2025 06:00:36	Termina carga de configuracion de cada hilo
+18/09/2025 06:00:36	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:00:36	Hilo Cierres
+18/09/2025 06:00:36	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:00:36	Termina hilo gestion de hilos
+18/09/2025 06:00:56	Inicia proceso gestion de hilos
+18/09/2025 06:00:56	Monitoreo de hilos
+18/09/2025 06:00:56	Ultima interaccion actualizada
+18/09/2025 06:00:56	Cargando configuracion actual de cada hilos
+18/09/2025 06:00:57	Termina carga de configuracion de cada hilo
+18/09/2025 06:00:57	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:00:57	Hilo Cierres
+18/09/2025 06:00:57	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:00:57	Termina hilo gestion de hilos
+18/09/2025 06:01:17	Inicia proceso gestion de hilos
+18/09/2025 06:01:17	Monitoreo de hilos
+18/09/2025 06:01:17	Ultima interaccion actualizada
+18/09/2025 06:01:17	Cargando configuracion actual de cada hilos
+18/09/2025 06:01:18	Termina carga de configuracion de cada hilo
+18/09/2025 06:01:18	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:01:18	Hilo Cierres
+18/09/2025 06:01:18	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:01:18	Termina hilo gestion de hilos
+18/09/2025 06:01:38	Inicia proceso gestion de hilos
+18/09/2025 06:01:38	Monitoreo de hilos
+18/09/2025 06:01:38	Ultima interaccion actualizada
+18/09/2025 06:01:38	Cargando configuracion actual de cada hilos
+18/09/2025 06:01:39	Termina carga de configuracion de cada hilo
+18/09/2025 06:01:39	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:01:39	Hilo Cierres
+18/09/2025 06:01:39	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:01:39	Termina hilo gestion de hilos
+18/09/2025 06:02:09	********** INICIA APLICACION **********
+18/09/2025 06:02:09	A1
+18/09/2025 06:02:09	Esperando para iniciar 5 segundos
+18/09/2025 06:02:09	A2
+18/09/2025 06:02:09	A3
+18/09/2025 06:02:09	A4
+18/09/2025 06:02:09	T1
+18/09/2025 06:02:09	T2
+18/09/2025 06:02:09	A FIN
+18/09/2025 06:02:14	B1
+18/09/2025 06:02:14	B2
+18/09/2025 06:02:14	Creando hilos
+18/09/2025 06:02:14	Inicializando la configuracion
+18/09/2025 06:02:14	Validar el archivo de conexion TNSNAMES
+18/09/2025 06:02:14	Creando conexiones
+18/09/2025 06:02:14	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 06:02:14	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 06:02:14	Descargfar guardian
+18/09/2025 06:02:14	Tarea terminada
+18/09/2025 06:02:14	Descargando
+18/09/2025 06:02:16	Descargado
+18/09/2025 06:02:16	Guardian Iniciado
+18/09/2025 06:02:16	AutoActualizador iniciado
+18/09/2025 06:02:16	Conexiones creadas
+18/09/2025 06:02:16	Configuraciones iniciales cargadas
+18/09/2025 06:02:16	Creando Hilos
+18/09/2025 06:02:16	Hilo en cola
+18/09/2025 06:02:16	Hilo de Alertas Creado
+18/09/2025 06:02:16	Hilo en cola
+18/09/2025 06:02:16	Hilo de Alertas Creado
+18/09/2025 06:02:16	Hilo en cola
+18/09/2025 06:02:16	Hilo de Tickets Creado
+18/09/2025 06:02:16	Hilo en cola
+18/09/2025 06:02:16	Hilo de Acumulados Creado
+18/09/2025 06:02:16	Hilo en cola
+18/09/2025 06:02:16	Hilo de Sincronizacion Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Hilo de Resurtido Creado
+18/09/2025 06:02:17	Hilo en cola
+18/09/2025 06:02:17	Hilo de Acumulados Creado
+18/09/2025 06:02:17	Termina Timer Inicial
+18/09/2025 06:02:17	B FIN
+18/09/2025 06:02:17	Auto Actualzar
+18/09/2025 06:02:17	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 06:02:37	Inicia proceso gestion de hilos
+18/09/2025 06:02:37	Monitoreo de hilos
+18/09/2025 06:02:37	Ultima interaccion actualizada
+18/09/2025 06:02:37	Cargando configuracion actual de cada hilos
+18/09/2025 06:02:38	Termina carga de configuracion de cada hilo
+18/09/2025 06:02:38	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:02:38	Hilo Cierres
+18/09/2025 06:02:38	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:02:38	Termina hilo gestion de hilos
+18/09/2025 06:02:58	Inicia proceso gestion de hilos
+18/09/2025 06:02:58	Monitoreo de hilos
+18/09/2025 06:02:58	Ultima interaccion actualizada
+18/09/2025 06:02:58	Cargando configuracion actual de cada hilos
+18/09/2025 06:02:59	Termina carga de configuracion de cada hilo
+18/09/2025 06:02:59	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:02:59	Hilo Cierres
+18/09/2025 06:02:59	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:02:59	Termina hilo gestion de hilos
+18/09/2025 06:03:16	Inicinado actualizacion de conteo
+18/09/2025 06:03:16	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 06:03:37	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 06:03:38	ERROR: ERROR sin datos de sitio
+18/09/2025 06:03:38	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 06:03:38	Inicia proceso gestion de hilos
+18/09/2025 06:03:38	Monitoreo de hilos
+18/09/2025 06:03:38	Ultima interaccion actualizada
+18/09/2025 06:03:38	Cargando configuracion actual de cada hilos
+18/09/2025 06:03:38	Termina carga de configuracion de cada hilo
+18/09/2025 06:03:38	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:03:38	Hilo Cierres
+18/09/2025 06:03:38	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:03:38	Termina hilo gestion de hilos
+18/09/2025 06:03:58	Inicia proceso gestion de hilos
+18/09/2025 06:03:58	Monitoreo de hilos
+18/09/2025 06:03:59	Ultima interaccion actualizada
+18/09/2025 06:03:59	Cargando configuracion actual de cada hilos
+18/09/2025 06:03:59	Termina carga de configuracion de cada hilo
+18/09/2025 06:03:59	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:03:59	Hilo Cierres
+18/09/2025 06:03:59	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:03:59	Termina hilo gestion de hilos
+18/09/2025 06:04:19	Inicia proceso gestion de hilos
+18/09/2025 06:04:19	Monitoreo de hilos
+18/09/2025 06:04:19	Ultima interaccion actualizada
+18/09/2025 06:04:19	Cargando configuracion actual de cada hilos
+18/09/2025 06:04:20	Termina carga de configuracion de cada hilo
+18/09/2025 06:04:20	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:04:20	Hilo Cierres
+18/09/2025 06:04:20	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:04:20	Termina hilo gestion de hilos
+18/09/2025 06:04:40	Inicia proceso gestion de hilos
+18/09/2025 06:04:40	Monitoreo de hilos
+18/09/2025 06:04:40	Ultima interaccion actualizada
+18/09/2025 06:04:40	Cargando configuracion actual de cada hilos
+18/09/2025 06:04:41	Termina carga de configuracion de cada hilo
+18/09/2025 06:04:41	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:04:41	Hilo Cierres
+18/09/2025 06:04:41	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:04:41	Termina hilo gestion de hilos
+18/09/2025 06:05:01	Inicia proceso gestion de hilos
+18/09/2025 06:05:01	Monitoreo de hilos
+18/09/2025 06:05:01	Ultima interaccion actualizada
+18/09/2025 06:05:01	Cargando configuracion actual de cada hilos
+18/09/2025 06:05:02	Termina carga de configuracion de cada hilo
+18/09/2025 06:05:02	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:05:02	Hilo Cierres
+18/09/2025 06:05:02	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:05:02	Termina hilo gestion de hilos
+18/09/2025 06:05:22	Inicia proceso gestion de hilos
+18/09/2025 06:05:22	Monitoreo de hilos
+18/09/2025 06:05:22	Ultima interaccion actualizada
+18/09/2025 06:05:22	Cargando configuracion actual de cada hilos
+18/09/2025 06:05:22	Termina carga de configuracion de cada hilo
+18/09/2025 06:05:22	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:05:22	Hilo Cierres
+18/09/2025 06:05:22	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:05:23	Termina hilo gestion de hilos
+18/09/2025 06:05:37	********** INICIA APLICACION **********
+18/09/2025 06:05:37	A1
+18/09/2025 06:05:37	Esperando para iniciar 5 segundos
+18/09/2025 06:05:37	A2
+18/09/2025 06:05:37	A3
+18/09/2025 06:05:37	A4
+18/09/2025 06:05:37	T1
+18/09/2025 06:05:37	T2
+18/09/2025 06:05:37	A FIN
+18/09/2025 06:05:42	B1
+18/09/2025 06:05:42	B2
+18/09/2025 06:05:42	Creando hilos
+18/09/2025 06:05:42	Inicializando la configuracion
+18/09/2025 06:05:42	Validar el archivo de conexion TNSNAMES
+18/09/2025 06:05:42	Creando conexiones
+18/09/2025 06:05:43	Inicia proceso gestion de hilos
+18/09/2025 06:05:43	Monitoreo de hilos
+18/09/2025 06:05:43	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 06:05:43	Ultima interaccion actualizada
+18/09/2025 06:05:43	Cargando configuracion actual de cada hilos
+18/09/2025 06:05:43	Termina carga de configuracion de cada hilo
+18/09/2025 06:05:43	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:05:43	Hilo Cierres
+18/09/2025 06:05:43	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:05:43	Termina hilo gestion de hilos
+18/09/2025 06:06:03	Inicia proceso gestion de hilos
+18/09/2025 06:06:03	Monitoreo de hilos
+18/09/2025 06:06:03	Ultima interaccion actualizada
+18/09/2025 06:06:03	Cargando configuracion actual de cada hilos
+18/09/2025 06:06:04	Termina carga de configuracion de cada hilo
+18/09/2025 06:06:04	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:06:04	Hilo Cierres
+18/09/2025 06:06:04	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:06:04	Termina hilo gestion de hilos
+18/09/2025 06:06:24	Inicia proceso gestion de hilos
+18/09/2025 06:06:24	Monitoreo de hilos
+18/09/2025 06:06:24	Ultima interaccion actualizada
+18/09/2025 06:06:24	Cargando configuracion actual de cada hilos
+18/09/2025 06:06:25	Termina carga de configuracion de cada hilo
+18/09/2025 06:06:25	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:06:25	Hilo Cierres
+18/09/2025 06:06:25	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:06:25	Termina hilo gestion de hilos
+18/09/2025 06:06:45	Inicia proceso gestion de hilos
+18/09/2025 06:06:45	Monitoreo de hilos
+18/09/2025 06:06:45	Ultima interaccion actualizada
+18/09/2025 06:06:45	Cargando configuracion actual de cada hilos
+18/09/2025 06:06:46	Termina carga de configuracion de cada hilo
+18/09/2025 06:06:46	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:06:46	Hilo Cierres
+18/09/2025 06:06:46	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:06:46	Termina hilo gestion de hilos
+18/09/2025 06:07:06	Inicia proceso gestion de hilos
+18/09/2025 06:07:06	Monitoreo de hilos
+18/09/2025 06:07:06	Ultima interaccion actualizada
+18/09/2025 06:07:06	Cargando configuracion actual de cada hilos
+18/09/2025 06:07:07	Termina carga de configuracion de cada hilo
+18/09/2025 06:07:07	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:07:07	Hilo Cierres
+18/09/2025 06:07:07	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:07:07	Termina hilo gestion de hilos
+18/09/2025 06:07:16	Validacion de version
+18/09/2025 06:07:16	No hay versiones nuevas
+18/09/2025 06:07:27	Inicia proceso gestion de hilos
+18/09/2025 06:07:27	Monitoreo de hilos
+18/09/2025 06:07:27	Ultima interaccion actualizada
+18/09/2025 06:07:27	Cargando configuracion actual de cada hilos
+18/09/2025 06:07:27	Termina carga de configuracion de cada hilo
+18/09/2025 06:07:27	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:07:27	Hilo Cierres
+18/09/2025 06:07:27	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:07:27	Termina hilo gestion de hilos
+18/09/2025 06:07:47	Inicia proceso gestion de hilos
+18/09/2025 06:07:47	Monitoreo de hilos
+18/09/2025 06:07:47	Ultima interaccion actualizada
+18/09/2025 06:07:47	Cargando configuracion actual de cada hilos
+18/09/2025 06:07:48	Termina carga de configuracion de cada hilo
+18/09/2025 06:07:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:07:48	Hilo Cierres
+18/09/2025 06:07:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:07:48	Termina hilo gestion de hilos
+18/09/2025 06:08:08	Inicia proceso gestion de hilos
+18/09/2025 06:08:08	Monitoreo de hilos
+18/09/2025 06:08:08	Ultima interaccion actualizada
+18/09/2025 06:08:08	Cargando configuracion actual de cada hilos
+18/09/2025 06:08:09	Termina carga de configuracion de cada hilo
+18/09/2025 06:08:09	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:08:09	Hilo Cierres
+18/09/2025 06:08:09	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:08:09	Termina hilo gestion de hilos
+18/09/2025 06:08:29	Inicia proceso gestion de hilos
+18/09/2025 06:08:29	Monitoreo de hilos
+18/09/2025 06:08:29	Ultima interaccion actualizada
+18/09/2025 06:08:29	Cargando configuracion actual de cada hilos
+18/09/2025 06:08:30	Termina carga de configuracion de cada hilo
+18/09/2025 06:08:30	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:08:30	Hilo Cierres
+18/09/2025 06:08:30	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:08:30	Termina hilo gestion de hilos
+18/09/2025 06:08:50	Inicia proceso gestion de hilos
+18/09/2025 06:08:50	Monitoreo de hilos
+18/09/2025 06:08:50	Ultima interaccion actualizada
+18/09/2025 06:08:50	Cargando configuracion actual de cada hilos
+18/09/2025 06:08:51	Termina carga de configuracion de cada hilo
+18/09/2025 06:08:51	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:08:51	Hilo Cierres
+18/09/2025 06:08:51	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:08:51	Termina hilo gestion de hilos
+18/09/2025 06:09:03	********** INICIA APLICACION **********
+18/09/2025 06:09:03	A1
+18/09/2025 06:09:03	Esperando para iniciar 5 segundos
+18/09/2025 06:09:03	A2
+18/09/2025 06:09:03	A3
+18/09/2025 06:09:03	A4
+18/09/2025 06:09:03	T1
+18/09/2025 06:09:03	T2
+18/09/2025 06:09:03	A FIN
+18/09/2025 06:09:08	B1
+18/09/2025 06:09:08	B2
+18/09/2025 06:09:08	Creando hilos
+18/09/2025 06:09:08	Inicializando la configuracion
+18/09/2025 06:09:08	Validar el archivo de conexion TNSNAMES
+18/09/2025 06:09:08	Creando conexiones
+18/09/2025 06:09:08	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 06:09:08	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 06:09:08	Descargfar guardian
+18/09/2025 06:09:08	Tarea terminada
+18/09/2025 06:09:08	Descargando
+18/09/2025 06:09:09	Descargado
+18/09/2025 06:09:09	Guardian Iniciado
+18/09/2025 06:09:10	AutoActualizador iniciado
+18/09/2025 06:09:10	Conexiones creadas
+18/09/2025 06:09:10	Configuraciones iniciales cargadas
+18/09/2025 06:09:10	Creando Hilos
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Alertas Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Alertas Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Tickets Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Sincronizacion Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:10	Hilo en cola
+18/09/2025 06:09:10	Hilo de Acumulados Creado
+18/09/2025 06:09:11	Hilo de Resurtido Creado
+18/09/2025 06:09:11	Inicia proceso gestion de hilos
+18/09/2025 06:09:11	Monitoreo de hilos
+18/09/2025 06:09:11	Ultima interaccion actualizada
+18/09/2025 06:09:11	Cargando configuracion actual de cada hilos
+18/09/2025 06:09:11	Termina carga de configuracion de cada hilo
+18/09/2025 06:09:11	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:09:11	Hilo Cierres
+18/09/2025 06:09:11	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:09:11	Termina hilo gestion de hilos
+18/09/2025 06:09:31	Inicia proceso gestion de hilos
+18/09/2025 06:09:31	Monitoreo de hilos
+18/09/2025 06:09:31	Ultima interaccion actualizada
+18/09/2025 06:09:31	Cargando configuracion actual de cada hilos
+18/09/2025 06:09:32	Termina carga de configuracion de cada hilo
+18/09/2025 06:09:32	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:09:32	Hilo Cierres
+18/09/2025 06:09:32	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:09:32	Termina hilo gestion de hilos
+18/09/2025 06:13:00	********** INICIA APLICACION **********
+18/09/2025 06:13:00	A1
+18/09/2025 06:13:00	Esperando para iniciar 5 segundos
+18/09/2025 06:13:00	A2
+18/09/2025 06:13:00	A3
+18/09/2025 06:13:00	A4
+18/09/2025 06:13:00	T1
+18/09/2025 06:13:00	T2
+18/09/2025 06:13:00	A FIN
+18/09/2025 06:13:05	B1
+18/09/2025 06:13:05	B2
+18/09/2025 06:13:05	Creando hilos
+18/09/2025 06:13:05	Inicializando la configuracion
+18/09/2025 06:13:05	Validar el archivo de conexion TNSNAMES
+18/09/2025 06:13:05	Creando conexiones
+18/09/2025 06:13:06	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 06:13:06	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 06:13:06	Descargfar guardian
+18/09/2025 06:13:06	Tarea terminada
+18/09/2025 06:13:06	Descargando
+18/09/2025 06:13:07	Descargado
+18/09/2025 06:13:07	Guardian Iniciado
+18/09/2025 06:13:08	AutoActualizador iniciado
+18/09/2025 06:13:08	Conexiones creadas
+18/09/2025 06:13:08	Configuraciones iniciales cargadas
+18/09/2025 06:13:08	Creando Hilos
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Alertas Creado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Alertas Creado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Tickets Creado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Acumulados Creado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Sincronizacion Creado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Acumulados Creado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Acumulados Creado
+18/09/2025 06:13:08	Hilo en cola
+18/09/2025 06:13:08	Hilo de Acumulados Creado
+18/09/2025 06:13:09	Hilo en cola
+18/09/2025 06:13:09	Hilo de Acumulados Creado
+18/09/2025 06:13:09	Hilo en cola
+18/09/2025 06:13:09	Hilo de Acumulados Creado
+18/09/2025 06:13:09	Hilo en cola
+18/09/2025 06:13:09	Hilo de Acumulados Creado
+18/09/2025 06:13:09	Hilo en cola
+18/09/2025 06:13:09	Hilo de Acumulados Creado
+18/09/2025 06:13:09	Hilo en cola
+18/09/2025 06:13:09	Hilo de Acumulados Creado
+18/09/2025 06:13:09	Hilo de Resurtido Creado
+18/09/2025 06:13:09	Hilo en cola
+18/09/2025 06:13:09	Hilo de Acumulados Creado
+18/09/2025 06:13:09	Termina Timer Inicial
+18/09/2025 06:13:09	B FIN
+18/09/2025 06:13:09	Auto Actualzar
+18/09/2025 06:13:09	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 06:13:29	Inicia proceso gestion de hilos
+18/09/2025 06:13:29	Monitoreo de hilos
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	Ultima interaccion actualizada
+18/09/2025 06:13:29	Cargando configuracion actual de cada hilos
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:29	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:29	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:30	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:30	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:13:31	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 06:13:31	Termina carga de configuracion de cada hilo
+18/09/2025 06:13:31	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:13:31	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:13:31	Termina hilo gestion de hilos
+18/09/2025 06:13:51	Inicia proceso gestion de hilos
+18/09/2025 06:13:51	Monitoreo de hilos
+18/09/2025 06:13:51	Ultima interaccion actualizada
+18/09/2025 06:13:51	Cargando configuracion actual de cada hilos
+18/09/2025 06:13:53	Termina carga de configuracion de cada hilo
+18/09/2025 06:13:53	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:13:53	Hilo Cierres
+18/09/2025 06:13:53	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:13:53	Termina hilo gestion de hilos
+18/09/2025 06:15:59	Inicinado actualizacion de conteo
+18/09/2025 06:16:13	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 06:16:34	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 06:16:37	ERROR: ERROR sin datos de sitio
+18/09/2025 06:16:37	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 06:16:59	Inicia proceso gestion de hilos
+18/09/2025 06:16:59	Monitoreo de hilos
+18/09/2025 06:16:59	Ultima interaccion actualizada
+18/09/2025 06:16:59	Cargando configuracion actual de cada hilos
+18/09/2025 06:17:00	Termina carga de configuracion de cada hilo
+18/09/2025 06:17:00	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:17:00	Hilo Cierres
+18/09/2025 06:17:00	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:17:00	Termina hilo gestion de hilos
+18/09/2025 06:17:20	Inicia proceso gestion de hilos
+18/09/2025 06:17:20	Monitoreo de hilos
+18/09/2025 06:17:20	Ultima interaccion actualizada
+18/09/2025 06:17:20	Cargando configuracion actual de cada hilos
+18/09/2025 06:17:21	Termina carga de configuracion de cada hilo
+18/09/2025 06:17:21	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:17:21	Hilo Cierres
+18/09/2025 06:17:21	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:17:21	Termina hilo gestion de hilos
+18/09/2025 06:17:35	********** INICIA APLICACION **********
+18/09/2025 06:17:35	A1
+18/09/2025 06:17:35	Esperando para iniciar 5 segundos
+18/09/2025 06:17:36	A2
+18/09/2025 06:17:36	A3
+18/09/2025 06:17:36	A4
+18/09/2025 06:17:36	T1
+18/09/2025 06:17:36	T2
+18/09/2025 06:17:36	A FIN
+18/09/2025 06:17:40	B1
+18/09/2025 06:17:40	B2
+18/09/2025 06:17:41	Creando hilos
+18/09/2025 06:17:41	Inicializando la configuracion
+18/09/2025 06:17:41	Validar el archivo de conexion TNSNAMES
+18/09/2025 06:17:41	Creando conexiones
+18/09/2025 06:17:41	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 06:17:41	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 06:17:41	Descargfar guardian
+18/09/2025 06:17:41	Tarea terminada
+18/09/2025 06:17:41	Descargando
+18/09/2025 06:17:42	Descargado
+18/09/2025 06:17:42	Guardian Iniciado
+18/09/2025 06:17:42	AutoActualizador iniciado
+18/09/2025 06:17:42	Conexiones creadas
+18/09/2025 06:17:42	No se puede conectar a la base SISTEMA: Error al conectar con la base SISTEMA: no permission for read-write access to database SISTEMA
+18/09/2025 06:17:42	Id de sitio no disponible
+18/09/2025 06:17:42	El valor de la configuracion de intervalo de hilos no es valida
+18/09/2025 06:17:42	El valor del numero maximo de hilos no es valida
+18/09/2025 06:17:42	Termina Timer Inicial
+18/09/2025 06:17:42	B FIN
+18/09/2025 06:17:42	Auto Actualzar
+18/09/2025 06:17:42	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 06:18:18	********** INICIA APLICACION **********
+18/09/2025 06:18:18	A1
+18/09/2025 06:18:18	Esperando para iniciar 5 segundos
+18/09/2025 06:18:18	A2
+18/09/2025 06:18:18	A3
+18/09/2025 06:18:18	A4
+18/09/2025 06:18:18	T1
+18/09/2025 06:18:18	T2
+18/09/2025 06:18:18	A FIN
+18/09/2025 06:18:23	B1
+18/09/2025 06:18:23	B2
+18/09/2025 06:18:23	Creando hilos
+18/09/2025 06:18:23	Inicializando la configuracion
+18/09/2025 06:18:23	Validar el archivo de conexion TNSNAMES
+18/09/2025 06:18:23	Creando conexiones
+18/09/2025 06:18:23	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 06:18:23	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 06:18:23	Descargfar guardian
+18/09/2025 06:18:23	Tarea terminada
+18/09/2025 06:18:23	Descargando
+18/09/2025 06:18:25	Descargado
+18/09/2025 06:18:25	Guardian Iniciado
+18/09/2025 06:18:25	AutoActualizador iniciado
+18/09/2025 06:18:25	Conexiones creadas
+18/09/2025 06:18:25	Configuraciones iniciales cargadas
+18/09/2025 06:18:25	Creando Hilos
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Alertas Creado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Alertas Creado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Tickets Creado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Acumulados Creado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Sincronizacion Creado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Acumulados Creado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Acumulados Creado
+18/09/2025 06:18:25	Hilo en cola
+18/09/2025 06:18:25	Hilo de Acumulados Creado
+18/09/2025 06:18:26	Hilo en cola
+18/09/2025 06:18:26	Hilo de Acumulados Creado
+18/09/2025 06:18:26	Hilo en cola
+18/09/2025 06:18:26	Hilo de Acumulados Creado
+18/09/2025 06:18:26	Hilo en cola
+18/09/2025 06:18:26	Hilo de Acumulados Creado
+18/09/2025 06:18:26	Hilo en cola
+18/09/2025 06:18:26	Hilo de Acumulados Creado
+18/09/2025 06:18:26	Hilo en cola
+18/09/2025 06:18:26	Hilo de Acumulados Creado
+18/09/2025 06:18:26	Hilo de Resurtido Creado
+18/09/2025 06:18:26	Hilo en cola
+18/09/2025 06:18:26	Hilo de Acumulados Creado
+18/09/2025 06:18:26	Termina Timer Inicial
+18/09/2025 06:18:26	B FIN
+18/09/2025 06:18:26	Auto Actualzar
+18/09/2025 06:18:26	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 06:18:42	Inicinado actualizacion de conteo
+18/09/2025 06:18:42	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:18:42	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:18:42	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 06:18:46	Inicia proceso gestion de hilos
+18/09/2025 06:18:46	Monitoreo de hilos
+18/09/2025 06:18:46	Ultima interaccion actualizada
+18/09/2025 06:18:46	Cargando configuracion actual de cada hilos
+18/09/2025 06:18:48	Termina carga de configuracion de cada hilo
+18/09/2025 06:18:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 06:18:48	Hilo Cierres
+18/09/2025 06:18:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 06:18:48	Termina hilo gestion de hilos
+18/09/2025 06:22:42	Validacion de version
+18/09/2025 06:22:42	No hay versiones nuevas
+18/09/2025 06:27:42	Validacion de version
+18/09/2025 06:27:42	No hay versiones nuevas
+18/09/2025 06:32:42	Validacion de version
+18/09/2025 06:32:42	No hay versiones nuevas
+18/09/2025 06:32:43	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 06:37:42	Validacion de version
+18/09/2025 06:37:42	No hay versiones nuevas
+18/09/2025 06:42:42	Validacion de version
+18/09/2025 06:42:42	No hay versiones nuevas
+18/09/2025 06:47:42	Validacion de version
+18/09/2025 06:47:42	No hay versiones nuevas
+18/09/2025 06:47:44	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 06:48:42	Inicinado actualizacion de conteo
+18/09/2025 06:48:43	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 06:49:04	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 06:49:04	ERROR: ERROR sin datos de sitio
+18/09/2025 06:49:04	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 06:52:42	Validacion de version
+18/09/2025 06:52:42	No hay versiones nuevas
+18/09/2025 06:57:42	Validacion de version
+18/09/2025 06:57:42	No hay versiones nuevas
+18/09/2025 07:02:42	Validacion de version
+18/09/2025 07:02:42	No hay versiones nuevas
+18/09/2025 07:02:45	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 07:07:42	Validacion de version
+18/09/2025 07:07:42	No hay versiones nuevas
+18/09/2025 07:12:42	Validacion de version
+18/09/2025 07:12:42	No hay versiones nuevas
+18/09/2025 07:17:43	Validacion de version
+18/09/2025 07:17:43	No hay versiones nuevas
+18/09/2025 07:17:46	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 07:19:04	Inicinado actualizacion de conteo
+18/09/2025 07:19:05	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 07:19:26	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 07:19:26	ERROR: ERROR sin datos de sitio
+18/09/2025 07:19:26	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 07:22:43	Validacion de version
+18/09/2025 07:22:43	No hay versiones nuevas
+18/09/2025 07:27:43	Validacion de version
+18/09/2025 07:27:43	No hay versiones nuevas
+18/09/2025 07:32:43	Validacion de version
+18/09/2025 07:32:43	No hay versiones nuevas
+18/09/2025 07:32:46	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 07:37:43	Validacion de version
+18/09/2025 07:37:43	No hay versiones nuevas
+18/09/2025 07:42:43	Validacion de version
+18/09/2025 07:42:43	No hay versiones nuevas
+18/09/2025 07:47:43	Validacion de version
+18/09/2025 07:47:43	No hay versiones nuevas
+18/09/2025 07:47:47	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 07:49:26	Inicinado actualizacion de conteo
+18/09/2025 07:49:27	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 07:49:48	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 07:49:49	ERROR: ERROR sin datos de sitio
+18/09/2025 07:49:49	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 07:52:43	Validacion de version
+18/09/2025 07:52:43	No hay versiones nuevas
+18/09/2025 07:57:43	Validacion de version
+18/09/2025 07:57:43	No hay versiones nuevas
+18/09/2025 08:02:43	Validacion de version
+18/09/2025 08:02:43	No hay versiones nuevas
+18/09/2025 08:02:48	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 08:07:43	Validacion de version
+18/09/2025 08:07:43	No hay versiones nuevas
+18/09/2025 08:12:43	Validacion de version
+18/09/2025 08:12:43	No hay versiones nuevas
+18/09/2025 08:17:43	Validacion de version
+18/09/2025 08:17:43	No hay versiones nuevas
+18/09/2025 08:17:49	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 08:19:49	Inicinado actualizacion de conteo
+18/09/2025 08:19:49	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 08:20:10	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 08:20:11	ERROR: ERROR sin datos de sitio
+18/09/2025 08:20:11	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 08:22:43	Validacion de version
+18/09/2025 08:22:43	No hay versiones nuevas
+18/09/2025 08:27:43	Validacion de version
+18/09/2025 08:27:43	No hay versiones nuevas
+18/09/2025 08:32:43	Validacion de version
+18/09/2025 08:32:43	No hay versiones nuevas
+18/09/2025 08:32:49	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 08:37:43	Validacion de version
+18/09/2025 08:37:43	No hay versiones nuevas
+18/09/2025 08:42:43	Validacion de version
+18/09/2025 08:42:43	No hay versiones nuevas
+18/09/2025 08:47:43	Validacion de version
+18/09/2025 08:47:43	No hay versiones nuevas
+18/09/2025 08:47:50	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 08:50:11	Inicinado actualizacion de conteo
+18/09/2025 08:50:11	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 08:50:32	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 08:50:33	ERROR: ERROR sin datos de sitio
+18/09/2025 08:50:33	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 08:52:43	Validacion de version
+18/09/2025 08:52:43	No hay versiones nuevas
+18/09/2025 08:57:43	Validacion de version
+18/09/2025 08:57:43	No hay versiones nuevas
+18/09/2025 09:02:43	Validacion de version
+18/09/2025 09:02:43	No hay versiones nuevas
+18/09/2025 09:02:51	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 09:07:43	Validacion de version
+18/09/2025 09:07:43	No hay versiones nuevas
+18/09/2025 09:12:43	Validacion de version
+18/09/2025 09:12:43	No hay versiones nuevas
+18/09/2025 09:17:43	Validacion de version
+18/09/2025 09:17:43	No hay versiones nuevas
+18/09/2025 09:17:52	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 09:20:33	Inicinado actualizacion de conteo
+18/09/2025 09:20:33	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 09:20:54	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 09:20:55	ERROR: ERROR sin datos de sitio
+18/09/2025 09:20:55	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 09:22:43	Validacion de version
+18/09/2025 09:22:43	No hay versiones nuevas
+18/09/2025 09:27:43	Validacion de version
+18/09/2025 09:27:43	No hay versiones nuevas
+18/09/2025 09:32:43	Validacion de version
+18/09/2025 09:32:43	No hay versiones nuevas
+18/09/2025 09:32:53	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 09:37:43	Validacion de version
+18/09/2025 09:37:43	No hay versiones nuevas
+18/09/2025 09:42:43	Validacion de version
+18/09/2025 09:42:43	No hay versiones nuevas
+18/09/2025 09:47:43	Validacion de version
+18/09/2025 09:47:43	No hay versiones nuevas
+18/09/2025 09:47:53	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 09:50:55	Inicinado actualizacion de conteo
+18/09/2025 09:50:55	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 09:51:16	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 09:51:16	ERROR: ERROR sin datos de sitio
+18/09/2025 09:51:17	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 09:52:43	Validacion de version
+18/09/2025 09:52:43	No hay versiones nuevas
+18/09/2025 09:57:43	Validacion de version
+18/09/2025 09:57:43	No hay versiones nuevas
+18/09/2025 10:02:43	Validacion de version
+18/09/2025 10:02:43	No hay versiones nuevas
+18/09/2025 10:02:54	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 10:07:43	Validacion de version
+18/09/2025 10:07:43	No hay versiones nuevas
+18/09/2025 10:12:43	Validacion de version
+18/09/2025 10:12:43	No hay versiones nuevas
+18/09/2025 10:17:43	Validacion de version
+18/09/2025 10:17:43	No hay versiones nuevas
+18/09/2025 10:17:55	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 10:21:17	Inicinado actualizacion de conteo
+18/09/2025 10:21:17	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 10:21:38	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 10:21:38	ERROR: ERROR sin datos de sitio
+18/09/2025 10:21:38	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 10:22:43	Validacion de version
+18/09/2025 10:22:43	No hay versiones nuevas
+18/09/2025 10:27:43	Validacion de version
+18/09/2025 10:27:43	No hay versiones nuevas
+18/09/2025 10:32:43	Validacion de version
+18/09/2025 10:32:43	No hay versiones nuevas
+18/09/2025 10:32:56	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 10:37:43	Validacion de version
+18/09/2025 10:37:43	No hay versiones nuevas
+18/09/2025 10:42:43	Validacion de version
+18/09/2025 10:42:43	No hay versiones nuevas
+18/09/2025 10:47:43	Validacion de version
+18/09/2025 10:47:43	No hay versiones nuevas
+18/09/2025 10:47:56	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 10:51:39	Inicinado actualizacion de conteo
+18/09/2025 10:51:39	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 10:52:00	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 10:52:00	ERROR: ERROR sin datos de sitio
+18/09/2025 10:52:01	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 10:52:43	Validacion de version
+18/09/2025 10:52:43	No hay versiones nuevas
+18/09/2025 10:57:43	Validacion de version
+18/09/2025 10:57:43	No hay versiones nuevas
+18/09/2025 11:02:43	Validacion de version
+18/09/2025 11:02:43	No hay versiones nuevas
+18/09/2025 11:02:57	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 11:07:44	Validacion de version
+18/09/2025 11:07:44	No hay versiones nuevas
+18/09/2025 11:12:44	Validacion de version
+18/09/2025 11:12:44	No hay versiones nuevas
+18/09/2025 11:17:44	Validacion de version
+18/09/2025 11:17:44	No hay versiones nuevas
+18/09/2025 11:17:58	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 11:22:01	Inicinado actualizacion de conteo
+18/09/2025 11:22:01	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 11:22:22	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 11:22:23	ERROR: ERROR sin datos de sitio
+18/09/2025 11:22:23	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 11:22:44	Validacion de version
+18/09/2025 11:22:44	No hay versiones nuevas
+18/09/2025 11:27:44	Validacion de version
+18/09/2025 11:27:44	No hay versiones nuevas
+18/09/2025 11:32:44	Validacion de version
+18/09/2025 11:32:44	No hay versiones nuevas
+18/09/2025 11:32:59	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 11:37:44	Validacion de version
+18/09/2025 11:37:44	No hay versiones nuevas
+18/09/2025 11:42:44	Validacion de version
+18/09/2025 11:42:44	No hay versiones nuevas
+18/09/2025 11:47:44	Validacion de version
+18/09/2025 11:47:44	No hay versiones nuevas
+18/09/2025 11:47:59	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 11:52:23	Inicinado actualizacion de conteo
+18/09/2025 11:52:23	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 11:52:44	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 11:52:45	ERROR: ERROR sin datos de sitio
+18/09/2025 11:52:45	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 11:52:45	Validacion de version
+18/09/2025 11:52:45	No hay versiones nuevas
+18/09/2025 11:57:45	Validacion de version
+18/09/2025 11:57:45	No hay versiones nuevas
+18/09/2025 12:02:45	Validacion de version
+18/09/2025 12:02:45	No hay versiones nuevas
+18/09/2025 12:03:00	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 12:07:45	Validacion de version
+18/09/2025 12:07:45	No hay versiones nuevas
+18/09/2025 12:12:45	Validacion de version
+18/09/2025 12:12:45	No hay versiones nuevas
+18/09/2025 12:18:06	********** INICIA APLICACION **********
+18/09/2025 12:18:06	A1
+18/09/2025 12:18:06	Esperando para iniciar 5 segundos
+18/09/2025 12:18:06	A2
+18/09/2025 12:18:06	A3
+18/09/2025 12:18:06	A4
+18/09/2025 12:18:06	T1
+18/09/2025 12:18:06	T2
+18/09/2025 12:18:06	A FIN
+18/09/2025 12:18:11	B1
+18/09/2025 12:18:11	B2
+18/09/2025 12:18:11	Creando hilos
+18/09/2025 12:18:11	Inicializando la configuracion
+18/09/2025 12:18:11	Validar el archivo de conexion TNSNAMES
+18/09/2025 12:18:11	Creando conexiones
+18/09/2025 12:18:11	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 12:18:11	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 12:18:11	Descargfar guardian
+18/09/2025 12:18:11	Tarea terminada
+18/09/2025 12:18:11	Descargando
+18/09/2025 12:18:13	Descargado
+18/09/2025 12:18:13	Guardian Iniciado
+18/09/2025 12:18:13	AutoActualizador iniciado
+18/09/2025 12:18:13	Conexiones creadas
+18/09/2025 12:18:13	Configuraciones iniciales cargadas
+18/09/2025 12:18:13	Creando Hilos
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Alertas Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Alertas Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Tickets Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Acumulados Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Sincronizacion Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Acumulados Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Acumulados Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Acumulados Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Acumulados Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Acumulados Creado
+18/09/2025 12:18:14	Hilo en cola
+18/09/2025 12:18:14	Hilo de Acumulados Creado
+18/09/2025 12:18:15	Hilo en cola
+18/09/2025 12:18:15	Hilo de Acumulados Creado
+18/09/2025 12:18:15	Hilo en cola
+18/09/2025 12:18:15	Hilo de Acumulados Creado
+18/09/2025 12:18:15	Hilo de Resurtido Creado
+18/09/2025 12:18:15	Hilo en cola
+18/09/2025 12:18:15	Hilo de Acumulados Creado
+18/09/2025 12:18:15	Termina Timer Inicial
+18/09/2025 12:18:15	B FIN
+18/09/2025 12:18:15	Auto Actualzar
+18/09/2025 12:18:15	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 12:18:35	Inicia proceso gestion de hilos
+18/09/2025 12:18:35	Monitoreo de hilos
+18/09/2025 12:18:35	Ultima interaccion actualizada
+18/09/2025 12:18:35	Cargando configuracion actual de cada hilos
+18/09/2025 12:18:37	Termina carga de configuracion de cada hilo
+18/09/2025 12:18:37	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:18:37	Hilo Cierres
+18/09/2025 12:18:37	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:18:37	Termina hilo gestion de hilos
+18/09/2025 12:19:13	Inicia proceso gestion de hilos
+18/09/2025 12:19:13	Monitoreo de hilos
+18/09/2025 12:19:18	Ultima interaccion actualizada
+18/09/2025 12:19:18	Cargando configuracion actual de cada hilos
+18/09/2025 12:19:18	Termina carga de configuracion de cada hilo
+18/09/2025 12:19:18	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:19:18	Hilo Cierres
+18/09/2025 12:19:18	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:19:18	Termina hilo gestion de hilos
+18/09/2025 12:21:17	********** INICIA APLICACION **********
+18/09/2025 12:21:17	A1
+18/09/2025 12:21:17	Esperando para iniciar 5 segundos
+18/09/2025 12:21:17	A2
+18/09/2025 12:21:17	A3
+18/09/2025 12:21:17	A4
+18/09/2025 12:21:17	T1
+18/09/2025 12:21:17	T2
+18/09/2025 12:21:17	A FIN
+18/09/2025 12:21:22	B1
+18/09/2025 12:21:22	B2
+18/09/2025 12:21:22	Creando hilos
+18/09/2025 12:21:22	Inicializando la configuracion
+18/09/2025 12:21:22	Validar el archivo de conexion TNSNAMES
+18/09/2025 12:21:22	Creando conexiones
+18/09/2025 12:21:22	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 12:21:22	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 12:21:23	Descargfar guardian
+18/09/2025 12:21:23	Tarea terminada
+18/09/2025 12:21:23	Descargando
+18/09/2025 12:21:24	Descargado
+18/09/2025 12:21:24	Guardian Iniciado
+18/09/2025 12:21:24	AutoActualizador iniciado
+18/09/2025 12:21:24	Conexiones creadas
+18/09/2025 12:21:24	Configuraciones iniciales cargadas
+18/09/2025 12:21:24	Creando Hilos
+18/09/2025 12:21:24	Hilo en cola
+18/09/2025 12:21:24	Hilo de Alertas Creado
+18/09/2025 12:21:24	Hilo en cola
+18/09/2025 12:21:24	Hilo de Alertas Creado
+18/09/2025 12:21:24	Hilo en cola
+18/09/2025 12:21:24	Hilo de Tickets Creado
+18/09/2025 12:21:24	Hilo en cola
+18/09/2025 12:21:24	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Sincronizacion Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo en cola
+18/09/2025 12:21:25	Hilo de Acumulados Creado
+18/09/2025 12:21:25	Hilo de Resurtido Creado
+18/09/2025 12:21:26	Hilo en cola
+18/09/2025 12:21:26	Hilo de Acumulados Creado
+18/09/2025 12:21:26	Termina Timer Inicial
+18/09/2025 12:21:26	B FIN
+18/09/2025 12:21:26	Auto Actualzar
+18/09/2025 12:21:26	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 12:21:46	Inicia proceso gestion de hilos
+18/09/2025 12:21:46	Monitoreo de hilos
+18/09/2025 12:21:46	Ultima interaccion actualizada
+18/09/2025 12:21:46	Cargando configuracion actual de cada hilos
+18/09/2025 12:21:48	Termina carga de configuracion de cada hilo
+18/09/2025 12:21:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:21:48	Hilo Cierres
+18/09/2025 12:21:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:21:48	Termina hilo gestion de hilos
+18/09/2025 12:22:26	********** INICIA APLICACION **********
+18/09/2025 12:22:26	A1
+18/09/2025 12:22:26	Esperando para iniciar 5 segundos
+18/09/2025 12:22:26	A2
+18/09/2025 12:22:26	A3
+18/09/2025 12:22:26	A4
+18/09/2025 12:22:26	T1
+18/09/2025 12:22:26	T2
+18/09/2025 12:22:26	A FIN
+18/09/2025 12:22:31	B1
+18/09/2025 12:22:31	B2
+18/09/2025 12:22:31	Creando hilos
+18/09/2025 12:22:31	Inicializando la configuracion
+18/09/2025 12:22:31	Validar el archivo de conexion TNSNAMES
+18/09/2025 12:22:31	Creando conexiones
+18/09/2025 12:22:31	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 12:22:31	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 12:22:31	Descargfar guardian
+18/09/2025 12:22:31	Tarea terminada
+18/09/2025 12:22:31	Descargando
+18/09/2025 12:23:07	Descargado
+18/09/2025 12:23:07	Guardian Iniciado
+18/09/2025 12:23:07	AutoActualizador iniciado
+18/09/2025 12:23:07	Conexiones creadas
+18/09/2025 12:23:07	Configuraciones iniciales cargadas
+18/09/2025 12:23:07	Creando Hilos
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Alertas Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Alertas Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Tickets Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Acumulados Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Sincronizacion Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Acumulados Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Acumulados Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Acumulados Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Acumulados Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Acumulados Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:08	Hilo de Acumulados Creado
+18/09/2025 12:23:08	Hilo en cola
+18/09/2025 12:23:09	Hilo de Acumulados Creado
+18/09/2025 12:23:09	Hilo en cola
+18/09/2025 12:23:09	Hilo de Acumulados Creado
+18/09/2025 12:23:09	Hilo de Resurtido Creado
+18/09/2025 12:23:09	Hilo en cola
+18/09/2025 12:23:09	Hilo de Acumulados Creado
+18/09/2025 12:23:09	Termina Timer Inicial
+18/09/2025 12:23:09	B FIN
+18/09/2025 12:23:09	Auto Actualzar
+18/09/2025 12:23:09	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 12:23:33	********** INICIA APLICACION **********
+18/09/2025 12:23:33	A1
+18/09/2025 12:23:33	Esperando para iniciar 5 segundos
+18/09/2025 12:23:33	A2
+18/09/2025 12:23:33	A3
+18/09/2025 12:23:33	A4
+18/09/2025 12:23:33	T1
+18/09/2025 12:23:33	T2
+18/09/2025 12:23:33	A FIN
+18/09/2025 12:23:38	B1
+18/09/2025 12:23:38	B2
+18/09/2025 12:23:38	Creando hilos
+18/09/2025 12:23:38	Inicializando la configuracion
+18/09/2025 12:23:38	Validar el archivo de conexion TNSNAMES
+18/09/2025 12:23:38	Creando conexiones
+18/09/2025 12:23:38	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 12:23:38	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 12:23:38	Descargfar guardian
+18/09/2025 12:23:38	Tarea terminada
+18/09/2025 12:23:38	Descargando
+18/09/2025 12:23:47	Descargado
+18/09/2025 12:23:47	Guardian Iniciado
+18/09/2025 12:23:47	AutoActualizador iniciado
+18/09/2025 12:23:47	Conexiones creadas
+18/09/2025 12:23:47	Configuraciones iniciales cargadas
+18/09/2025 12:23:47	Creando Hilos
+18/09/2025 12:23:47	Hilo en cola
+18/09/2025 12:23:47	Hilo de Alertas Creado
+18/09/2025 12:23:47	Hilo en cola
+18/09/2025 12:23:47	Hilo de Alertas Creado
+18/09/2025 12:23:47	Hilo en cola
+18/09/2025 12:23:47	Hilo de Tickets Creado
+18/09/2025 12:23:47	Hilo en cola
+18/09/2025 12:23:47	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Sincronizacion Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo en cola
+18/09/2025 12:23:48	Hilo de Acumulados Creado
+18/09/2025 12:23:48	Hilo de Resurtido Creado
+18/09/2025 12:23:49	Hilo en cola
+18/09/2025 12:23:49	Hilo de Acumulados Creado
+18/09/2025 12:23:49	Termina Timer Inicial
+18/09/2025 12:23:49	B FIN
+18/09/2025 12:23:49	Auto Actualzar
+18/09/2025 12:23:49	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 12:24:09	Inicia proceso gestion de hilos
+18/09/2025 12:24:09	Monitoreo de hilos
+18/09/2025 12:24:09	Ultima interaccion actualizada
+18/09/2025 12:24:09	Cargando configuracion actual de cada hilos
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:09	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:10	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:24:11	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:24:11	Termina carga de configuracion de cada hilo
+18/09/2025 12:24:11	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:24:11	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:24:11	Termina hilo gestion de hilos
+18/09/2025 12:24:31	Inicia proceso gestion de hilos
+18/09/2025 12:24:31	Monitoreo de hilos
+18/09/2025 12:24:31	Ultima interaccion actualizada
+18/09/2025 12:24:31	Cargando configuracion actual de cada hilos
+18/09/2025 12:24:33	Termina carga de configuracion de cada hilo
+18/09/2025 12:24:33	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:24:33	Hilo Cierres
+18/09/2025 12:24:33	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:24:33	Termina hilo gestion de hilos
+18/09/2025 12:25:24	Inicinado actualizacion de conteo
+18/09/2025 12:25:46	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 12:27:53	********** INICIA APLICACION **********
+18/09/2025 12:27:53	A1
+18/09/2025 12:27:53	Esperando para iniciar 5 segundos
+18/09/2025 12:27:53	A2
+18/09/2025 12:27:53	A3
+18/09/2025 12:27:54	A4
+18/09/2025 12:27:54	T1
+18/09/2025 12:27:54	T2
+18/09/2025 12:27:54	A FIN
+18/09/2025 12:27:58	B1
+18/09/2025 12:27:58	B2
+18/09/2025 12:27:58	Creando hilos
+18/09/2025 12:27:58	Inicializando la configuracion
+18/09/2025 12:27:58	Validar el archivo de conexion TNSNAMES
+18/09/2025 12:27:58	Creando conexiones
+18/09/2025 12:27:59	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 12:27:59	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 12:27:59	Descargfar guardian
+18/09/2025 12:27:59	Tarea terminada
+18/09/2025 12:27:59	Descargando
+18/09/2025 12:28:02	Descargado
+18/09/2025 12:28:02	Guardian Iniciado
+18/09/2025 12:28:03	AutoActualizador iniciado
+18/09/2025 12:28:03	Conexiones creadas
+18/09/2025 12:28:03	Configuraciones iniciales cargadas
+18/09/2025 12:28:03	Creando Hilos
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Alertas Creado
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Alertas Creado
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Tickets Creado
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Acumulados Creado
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Sincronizacion Creado
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Acumulados Creado
+18/09/2025 12:28:03	Hilo en cola
+18/09/2025 12:28:03	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Hilo en cola
+18/09/2025 12:28:04	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Hilo en cola
+18/09/2025 12:28:04	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Hilo en cola
+18/09/2025 12:28:04	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Hilo en cola
+18/09/2025 12:28:04	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Hilo en cola
+18/09/2025 12:28:04	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Hilo en cola
+18/09/2025 12:28:04	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Hilo de Resurtido Creado
+18/09/2025 12:28:04	Hilo en cola
+18/09/2025 12:28:04	Hilo de Acumulados Creado
+18/09/2025 12:28:04	Termina Timer Inicial
+18/09/2025 12:28:04	B FIN
+18/09/2025 12:28:04	Auto Actualzar
+18/09/2025 12:28:04	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 12:28:24	Inicia proceso gestion de hilos
+18/09/2025 12:28:24	Monitoreo de hilos
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Ultima interaccion actualizada
+18/09/2025 12:28:24	Cargando configuracion actual de cada hilos
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:24	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:25	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:25	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:26	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:26	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:26	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:26	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: no permission for read-write access to database JARMICH
+18/09/2025 12:28:26	Configuracion de intervalo incorrecta, se usa default
+18/09/2025 12:28:26	Termina carga de configuracion de cada hilo
+18/09/2025 12:28:26	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:28:26	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:28:26	Termina hilo gestion de hilos
+18/09/2025 12:28:46	Inicia proceso gestion de hilos
+18/09/2025 12:28:46	Monitoreo de hilos
+18/09/2025 12:28:46	Ultima interaccion actualizada
+18/09/2025 12:28:46	Cargando configuracion actual de cada hilos
+18/09/2025 12:28:48	Termina carga de configuracion de cada hilo
+18/09/2025 12:28:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:28:48	Hilo Cierres
+18/09/2025 12:28:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:28:48	Termina hilo gestion de hilos
+18/09/2025 12:30:42	Inicinado actualizacion de conteo
+18/09/2025 12:30:42	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 12:31:04	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 12:56:32	********** INICIA APLICACION **********
+18/09/2025 12:56:32	A1
+18/09/2025 12:56:32	Esperando para iniciar 5 segundos
+18/09/2025 12:56:33	A2
+18/09/2025 12:56:33	A3
+18/09/2025 12:56:33	A4
+18/09/2025 12:56:33	T1
+18/09/2025 12:56:33	T2
+18/09/2025 12:56:33	A FIN
+18/09/2025 12:56:37	B1
+18/09/2025 12:56:37	B2
+18/09/2025 12:56:37	Creando hilos
+18/09/2025 12:56:37	Inicializando la configuracion
+18/09/2025 12:56:37	Validar el archivo de conexion TNSNAMES
+18/09/2025 12:56:37	Creando conexiones
+18/09/2025 12:56:38	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 12:56:38	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 12:56:38	Descargfar guardian
+18/09/2025 12:56:38	Tarea terminada
+18/09/2025 12:56:38	Descargando
+18/09/2025 12:56:42	Descargado
+18/09/2025 12:56:42	Guardian Iniciado
+18/09/2025 12:56:42	AutoActualizador iniciado
+18/09/2025 12:56:42	Conexiones creadas
+18/09/2025 12:56:42	Configuraciones iniciales cargadas
+18/09/2025 12:56:42	Creando Hilos
+18/09/2025 12:56:42	Hilo en cola
+18/09/2025 12:56:42	Hilo de Alertas Creado
+18/09/2025 12:56:42	Hilo en cola
+18/09/2025 12:56:42	Hilo de Alertas Creado
+18/09/2025 12:56:42	Hilo en cola
+18/09/2025 12:56:42	Hilo de Tickets Creado
+18/09/2025 12:56:42	Hilo en cola
+18/09/2025 12:56:42	Hilo de Acumulados Creado
+18/09/2025 12:56:42	Hilo en cola
+18/09/2025 12:56:42	Hilo de Sincronizacion Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Hilo de Resurtido Creado
+18/09/2025 12:56:43	Hilo en cola
+18/09/2025 12:56:43	Hilo de Acumulados Creado
+18/09/2025 12:56:43	Termina Timer Inicial
+18/09/2025 12:56:43	B FIN
+18/09/2025 12:56:43	Auto Actualzar
+18/09/2025 12:56:43	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 12:57:03	Inicia proceso gestion de hilos
+18/09/2025 12:57:03	Monitoreo de hilos
+18/09/2025 12:57:03	Ultima interaccion actualizada
+18/09/2025 12:57:03	Cargando configuracion actual de cada hilos
+18/09/2025 12:57:05	Termina carga de configuracion de cada hilo
+18/09/2025 12:57:05	Inicia ciclo procesamiento de cada hilo
+18/09/2025 12:57:05	Hilo Cierres
+18/09/2025 12:57:05	Termina ciclo procesamiento de cada hilo
+18/09/2025 12:57:05	Termina hilo gestion de hilos
+18/09/2025 13:00:02	Inicia proceso gestion de hilos
+18/09/2025 13:00:03	Monitoreo de hilos
+18/09/2025 13:00:14	Ultima interaccion actualizada
+18/09/2025 13:00:14	Cargando configuracion actual de cada hilos
+18/09/2025 13:00:39	Termina carga de configuracion de cada hilo
+18/09/2025 13:00:39	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:00:39	Hilo Cierres
+18/09/2025 13:00:39	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:00:39	Termina hilo gestion de hilos
+18/09/2025 13:00:44	Inicinado actualizacion de conteo
+18/09/2025 13:00:44	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 13:01:21	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 13:01:36	ERROR: ERROR sin datos de sitio
+18/09/2025 13:01:36	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 13:01:36	Inicia proceso gestion de hilos
+18/09/2025 13:01:36	Monitoreo de hilos
+18/09/2025 13:01:36	Ultima interaccion actualizada
+18/09/2025 13:01:36	Cargando configuracion actual de cada hilos
+18/09/2025 13:01:38	Termina carga de configuracion de cada hilo
+18/09/2025 13:01:38	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:01:38	Hilo Cierres
+18/09/2025 13:01:38	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:01:38	Termina hilo gestion de hilos
+18/09/2025 13:01:42	Validacion de version
+18/09/2025 13:01:42	No hay versiones nuevas
+18/09/2025 13:05:37	********** INICIA APLICACION **********
+18/09/2025 13:05:37	A1
+18/09/2025 13:05:37	Esperando para iniciar 5 segundos
+18/09/2025 13:05:37	A2
+18/09/2025 13:05:37	A3
+18/09/2025 13:05:38	A4
+18/09/2025 13:05:38	T1
+18/09/2025 13:05:38	T2
+18/09/2025 13:05:38	A FIN
+18/09/2025 13:05:42	B1
+18/09/2025 13:05:42	B2
+18/09/2025 13:05:42	Creando hilos
+18/09/2025 13:05:42	Inicializando la configuracion
+18/09/2025 13:05:42	Validar el archivo de conexion TNSNAMES
+18/09/2025 13:05:42	Creando conexiones
+18/09/2025 13:05:43	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 13:05:43	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 13:05:43	Descargfar guardian
+18/09/2025 13:05:43	Tarea terminada
+18/09/2025 13:05:43	Descargando
+18/09/2025 13:06:59	Descargado
+18/09/2025 13:06:59	Guardian Iniciado
+18/09/2025 13:07:00	AutoActualizador iniciado
+18/09/2025 13:07:00	Conexiones creadas
+18/09/2025 13:07:00	Configuraciones iniciales cargadas
+18/09/2025 13:07:00	Creando Hilos
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Alertas Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Alertas Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Tickets Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Sincronizacion Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:00	Hilo de Acumulados Creado
+18/09/2025 13:07:00	Hilo de Resurtido Creado
+18/09/2025 13:07:00	Hilo en cola
+18/09/2025 13:07:01	Hilo de Acumulados Creado
+18/09/2025 13:07:01	Termina Timer Inicial
+18/09/2025 13:07:01	B FIN
+18/09/2025 13:07:01	Auto Actualzar
+18/09/2025 13:07:01	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 13:07:21	Inicia proceso gestion de hilos
+18/09/2025 13:07:21	Monitoreo de hilos
+18/09/2025 13:07:21	Ultima interaccion actualizada
+18/09/2025 13:07:21	Cargando configuracion actual de cada hilos
+18/09/2025 13:07:21	Termina carga de configuracion de cada hilo
+18/09/2025 13:07:21	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:07:21	Hilo Cierres
+18/09/2025 13:07:21	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:07:21	Termina hilo gestion de hilos
+18/09/2025 13:13:03	Inicia proceso gestion de hilos
+18/09/2025 13:13:06	Monitoreo de hilos
+18/09/2025 13:13:06	Ultima interaccion actualizada
+18/09/2025 13:13:06	Cargando configuracion actual de cada hilos
+18/09/2025 13:13:07	Termina carga de configuracion de cada hilo
+18/09/2025 13:13:07	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:13:07	Hilo Cierres
+18/09/2025 13:13:08	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:13:08	Termina hilo gestion de hilos
+18/09/2025 13:13:08	Inicinado actualizacion de conteo
+18/09/2025 13:13:08	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 13:13:29	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 13:13:29	ERROR: ERROR sin datos de sitio
+18/09/2025 13:13:29	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 13:13:30	Validacion de version
+18/09/2025 13:13:30	No hay versiones nuevas
+18/09/2025 13:13:30	Inicia proceso gestion de hilos
+18/09/2025 13:13:30	Monitoreo de hilos
+18/09/2025 13:13:30	Ultima interaccion actualizada
+18/09/2025 13:13:30	Cargando configuracion actual de cada hilos
+18/09/2025 13:13:30	Termina carga de configuracion de cada hilo
+18/09/2025 13:13:30	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:13:30	Hilo Cierres
+18/09/2025 13:13:30	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:13:30	Termina hilo gestion de hilos
+18/09/2025 13:13:50	Inicia proceso gestion de hilos
+18/09/2025 13:13:50	Monitoreo de hilos
+18/09/2025 13:13:51	Ultima interaccion actualizada
+18/09/2025 13:13:51	Cargando configuracion actual de cada hilos
+18/09/2025 13:13:51	Termina carga de configuracion de cada hilo
+18/09/2025 13:13:51	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:13:51	Hilo Cierres
+18/09/2025 13:13:51	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:13:51	Termina hilo gestion de hilos
+18/09/2025 13:14:11	Inicia proceso gestion de hilos
+18/09/2025 13:14:11	Monitoreo de hilos
+18/09/2025 13:14:11	Ultima interaccion actualizada
+18/09/2025 13:14:11	Cargando configuracion actual de cada hilos
+18/09/2025 13:14:12	Termina carga de configuracion de cada hilo
+18/09/2025 13:14:12	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:14:12	Hilo Cierres
+18/09/2025 13:14:12	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:14:12	Termina hilo gestion de hilos
+18/09/2025 13:14:32	Inicia proceso gestion de hilos
+18/09/2025 13:14:32	Monitoreo de hilos
+18/09/2025 13:14:32	Ultima interaccion actualizada
+18/09/2025 13:14:32	Cargando configuracion actual de cada hilos
+18/09/2025 13:14:33	Termina carga de configuracion de cada hilo
+18/09/2025 13:14:33	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:14:33	Hilo Cierres
+18/09/2025 13:14:33	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:14:33	Termina hilo gestion de hilos
+18/09/2025 13:14:53	Inicia proceso gestion de hilos
+18/09/2025 13:14:53	Monitoreo de hilos
+18/09/2025 13:14:53	Ultima interaccion actualizada
+18/09/2025 13:14:53	Cargando configuracion actual de cada hilos
+18/09/2025 13:14:54	Termina carga de configuracion de cada hilo
+18/09/2025 13:14:54	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:14:54	Hilo Cierres
+18/09/2025 13:14:54	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:14:54	Termina hilo gestion de hilos
+18/09/2025 13:15:14	Inicia proceso gestion de hilos
+18/09/2025 13:15:14	Monitoreo de hilos
+18/09/2025 13:15:14	Ultima interaccion actualizada
+18/09/2025 13:15:14	Cargando configuracion actual de cada hilos
+18/09/2025 13:15:15	Termina carga de configuracion de cada hilo
+18/09/2025 13:15:15	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:15:15	Hilo Cierres
+18/09/2025 13:15:15	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:15:15	Termina hilo gestion de hilos
+18/09/2025 13:15:35	Inicia proceso gestion de hilos
+18/09/2025 13:15:35	Monitoreo de hilos
+18/09/2025 13:15:35	Ultima interaccion actualizada
+18/09/2025 13:15:35	Cargando configuracion actual de cada hilos
+18/09/2025 13:15:36	Termina carga de configuracion de cada hilo
+18/09/2025 13:15:36	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:15:36	Hilo Cierres
+18/09/2025 13:15:36	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:15:36	Termina hilo gestion de hilos
+18/09/2025 13:15:56	Inicia proceso gestion de hilos
+18/09/2025 13:15:56	Monitoreo de hilos
+18/09/2025 13:15:56	Ultima interaccion actualizada
+18/09/2025 13:15:56	Cargando configuracion actual de cada hilos
+18/09/2025 13:15:57	Termina carga de configuracion de cada hilo
+18/09/2025 13:15:57	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:15:57	Hilo Cierres
+18/09/2025 13:15:57	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:15:57	Termina hilo gestion de hilos
+18/09/2025 13:16:17	Inicia proceso gestion de hilos
+18/09/2025 13:16:17	Monitoreo de hilos
+18/09/2025 13:16:17	Ultima interaccion actualizada
+18/09/2025 13:16:17	Cargando configuracion actual de cada hilos
+18/09/2025 13:16:18	Termina carga de configuracion de cada hilo
+18/09/2025 13:16:18	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:16:18	Hilo Cierres
+18/09/2025 13:16:18	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:16:18	Termina hilo gestion de hilos
+18/09/2025 13:16:38	Inicia proceso gestion de hilos
+18/09/2025 13:16:38	Monitoreo de hilos
+18/09/2025 13:16:38	Ultima interaccion actualizada
+18/09/2025 13:16:38	Cargando configuracion actual de cada hilos
+18/09/2025 13:16:39	Termina carga de configuracion de cada hilo
+18/09/2025 13:16:39	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:16:39	Hilo Cierres
+18/09/2025 13:16:39	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:16:39	Termina hilo gestion de hilos
+18/09/2025 13:16:59	Inicia proceso gestion de hilos
+18/09/2025 13:16:59	Monitoreo de hilos
+18/09/2025 13:16:59	Ultima interaccion actualizada
+18/09/2025 13:16:59	Cargando configuracion actual de cada hilos
+18/09/2025 13:17:00	Termina carga de configuracion de cada hilo
+18/09/2025 13:17:00	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:17:00	Hilo Cierres
+18/09/2025 13:17:00	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:17:00	Termina hilo gestion de hilos
+18/09/2025 13:17:20	Inicia proceso gestion de hilos
+18/09/2025 13:17:20	Monitoreo de hilos
+18/09/2025 13:17:20	Ultima interaccion actualizada
+18/09/2025 13:17:20	Cargando configuracion actual de cada hilos
+18/09/2025 13:17:21	Termina carga de configuracion de cada hilo
+18/09/2025 13:17:21	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:17:21	Hilo Cierres
+18/09/2025 13:17:21	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:17:21	Termina hilo gestion de hilos
+18/09/2025 13:17:41	Inicia proceso gestion de hilos
+18/09/2025 13:17:41	Monitoreo de hilos
+18/09/2025 13:17:41	Ultima interaccion actualizada
+18/09/2025 13:17:41	Cargando configuracion actual de cada hilos
+18/09/2025 13:17:42	Termina carga de configuracion de cada hilo
+18/09/2025 13:17:42	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:17:42	Hilo Cierres
+18/09/2025 13:17:42	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:17:42	Termina hilo gestion de hilos
+18/09/2025 13:18:02	Inicia proceso gestion de hilos
+18/09/2025 13:18:02	Monitoreo de hilos
+18/09/2025 13:18:02	Ultima interaccion actualizada
+18/09/2025 13:18:02	Cargando configuracion actual de cada hilos
+18/09/2025 13:18:03	Termina carga de configuracion de cada hilo
+18/09/2025 13:18:03	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:18:03	Hilo Cierres
+18/09/2025 13:18:03	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:18:03	Termina hilo gestion de hilos
+18/09/2025 13:18:23	Inicia proceso gestion de hilos
+18/09/2025 13:18:23	Monitoreo de hilos
+18/09/2025 13:18:23	Ultima interaccion actualizada
+18/09/2025 13:18:23	Cargando configuracion actual de cada hilos
+18/09/2025 13:18:24	Termina carga de configuracion de cada hilo
+18/09/2025 13:18:24	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:18:24	Hilo Cierres
+18/09/2025 13:18:24	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:18:24	Termina hilo gestion de hilos
+18/09/2025 13:18:30	Validacion de version
+18/09/2025 13:18:30	No hay versiones nuevas
+18/09/2025 13:18:44	Inicia proceso gestion de hilos
+18/09/2025 13:18:44	Monitoreo de hilos
+18/09/2025 13:18:44	Ultima interaccion actualizada
+18/09/2025 13:18:44	Cargando configuracion actual de cada hilos
+18/09/2025 13:18:45	Termina carga de configuracion de cada hilo
+18/09/2025 13:18:45	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:18:45	Hilo Cierres
+18/09/2025 13:18:45	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:18:45	Termina hilo gestion de hilos
+18/09/2025 13:19:05	Inicia proceso gestion de hilos
+18/09/2025 13:19:05	Monitoreo de hilos
+18/09/2025 13:19:05	Ultima interaccion actualizada
+18/09/2025 13:19:05	Cargando configuracion actual de cada hilos
+18/09/2025 13:19:06	Termina carga de configuracion de cada hilo
+18/09/2025 13:19:06	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:19:06	Hilo Cierres
+18/09/2025 13:19:06	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:19:06	Termina hilo gestion de hilos
+18/09/2025 13:19:26	Inicia proceso gestion de hilos
+18/09/2025 13:19:26	Monitoreo de hilos
+18/09/2025 13:19:26	Ultima interaccion actualizada
+18/09/2025 13:19:26	Cargando configuracion actual de cada hilos
+18/09/2025 13:19:27	Termina carga de configuracion de cada hilo
+18/09/2025 13:19:27	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:19:27	Hilo Cierres
+18/09/2025 13:19:27	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:19:27	Termina hilo gestion de hilos
+18/09/2025 13:19:47	Inicia proceso gestion de hilos
+18/09/2025 13:19:47	Monitoreo de hilos
+18/09/2025 13:19:48	Ultima interaccion actualizada
+18/09/2025 13:19:48	Cargando configuracion actual de cada hilos
+18/09/2025 13:19:48	Termina carga de configuracion de cada hilo
+18/09/2025 13:19:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:19:48	Hilo Cierres
+18/09/2025 13:19:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:19:48	Termina hilo gestion de hilos
+18/09/2025 13:20:08	Inicia proceso gestion de hilos
+18/09/2025 13:20:08	Monitoreo de hilos
+18/09/2025 13:20:09	Ultima interaccion actualizada
+18/09/2025 13:20:09	Cargando configuracion actual de cada hilos
+18/09/2025 13:20:09	Termina carga de configuracion de cada hilo
+18/09/2025 13:20:09	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:20:09	Hilo Cierres
+18/09/2025 13:20:09	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:20:09	Termina hilo gestion de hilos
+18/09/2025 13:20:29	Inicia proceso gestion de hilos
+18/09/2025 13:20:29	Monitoreo de hilos
+18/09/2025 13:20:29	Ultima interaccion actualizada
+18/09/2025 13:20:29	Cargando configuracion actual de cada hilos
+18/09/2025 13:20:30	Termina carga de configuracion de cada hilo
+18/09/2025 13:20:30	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:20:30	Hilo Cierres
+18/09/2025 13:20:30	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:20:30	Termina hilo gestion de hilos
+18/09/2025 13:20:50	Inicia proceso gestion de hilos
+18/09/2025 13:20:50	Monitoreo de hilos
+18/09/2025 13:20:50	Ultima interaccion actualizada
+18/09/2025 13:20:50	Cargando configuracion actual de cada hilos
+18/09/2025 13:20:51	Termina carga de configuracion de cada hilo
+18/09/2025 13:20:51	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:20:51	Hilo Cierres
+18/09/2025 13:20:51	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:20:51	Termina hilo gestion de hilos
+18/09/2025 13:21:11	Inicia proceso gestion de hilos
+18/09/2025 13:21:11	Monitoreo de hilos
+18/09/2025 13:21:11	Ultima interaccion actualizada
+18/09/2025 13:21:11	Cargando configuracion actual de cada hilos
+18/09/2025 13:21:12	Termina carga de configuracion de cada hilo
+18/09/2025 13:21:12	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:21:12	Hilo Cierres
+18/09/2025 13:21:12	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:21:12	Termina hilo gestion de hilos
+18/09/2025 13:21:32	Inicia proceso gestion de hilos
+18/09/2025 13:21:32	Monitoreo de hilos
+18/09/2025 13:21:32	Ultima interaccion actualizada
+18/09/2025 13:21:32	Cargando configuracion actual de cada hilos
+18/09/2025 13:21:33	Termina carga de configuracion de cada hilo
+18/09/2025 13:21:33	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:21:33	Hilo Cierres
+18/09/2025 13:21:33	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:21:33	Termina hilo gestion de hilos
+18/09/2025 13:21:53	Inicia proceso gestion de hilos
+18/09/2025 13:21:53	Monitoreo de hilos
+18/09/2025 13:21:53	Ultima interaccion actualizada
+18/09/2025 13:21:53	Cargando configuracion actual de cada hilos
+18/09/2025 13:21:54	Termina carga de configuracion de cada hilo
+18/09/2025 13:21:54	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:21:54	Hilo Cierres
+18/09/2025 13:21:54	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:21:54	Termina hilo gestion de hilos
+18/09/2025 13:22:10	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 13:22:14	Inicia proceso gestion de hilos
+18/09/2025 13:22:14	Monitoreo de hilos
+18/09/2025 13:22:14	Ultima interaccion actualizada
+18/09/2025 13:22:14	Cargando configuracion actual de cada hilos
+18/09/2025 13:22:15	Termina carga de configuracion de cada hilo
+18/09/2025 13:22:15	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:22:15	Hilo Cierres
+18/09/2025 13:22:15	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:22:15	Termina hilo gestion de hilos
+18/09/2025 13:22:15	Terminando hilo TTProcesosCierre
+18/09/2025 13:22:35	Inicia proceso gestion de hilos
+18/09/2025 13:22:35	Monitoreo de hilos
+18/09/2025 13:22:35	Ultima interaccion actualizada
+18/09/2025 13:22:35	Cargando configuracion actual de cada hilos
+18/09/2025 13:22:36	Termina carga de configuracion de cada hilo
+18/09/2025 13:22:36	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:22:36	Hilo Cierres
+18/09/2025 13:22:36	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:22:36	Termina hilo gestion de hilos
+18/09/2025 13:22:56	Inicia proceso gestion de hilos
+18/09/2025 13:22:56	Monitoreo de hilos
+18/09/2025 13:22:56	Ultima interaccion actualizada
+18/09/2025 13:22:56	Cargando configuracion actual de cada hilos
+18/09/2025 13:22:57	Termina carga de configuracion de cada hilo
+18/09/2025 13:22:57	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:22:57	Hilo Cierres
+18/09/2025 13:22:57	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:22:57	Termina hilo gestion de hilos

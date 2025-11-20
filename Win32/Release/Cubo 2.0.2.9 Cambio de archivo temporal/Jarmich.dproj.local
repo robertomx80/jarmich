@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2024/12/04 13:43:52.000.589,=C:\Users\Programador\Documents\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2024/12/04 13:47:33.000.696,C:\Users\Programador\Documents\Embarcadero\Studio\Projects\Unit3.dfm=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Umain.dfm</Transaction>
+    <Transaction>2024/12/04 13:47:33.000.696,C:\Users\Programador\Documents\Embarcadero\Studio\Projects\Unit3.pas=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Umain.pas</Transaction>
+    <Transaction>2024/12/04 13:47:44.000.728,C:\Users\Programador\Documents\Embarcadero\Studio\Projects\Project4.dproj=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Jarmich.dproj</Transaction>
+    <Transaction>2024/12/05 12:16:15.000.350,=C:\Users\Programador\Documents\Componentes\TnsNames\UTnsNames.pas</Transaction>
+    <Transaction>2024/12/06 03:30:44.000.428,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas</Transaction>
+    <Transaction>2024/12/09 16:04:06.000.873,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UHiloAcumulados.pas</Transaction>
+    <Transaction>2024/12/09 18:08:32.000.039,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UHiloSincro.pas</Transaction>
+    <Transaction>2024/12/09 19:26:24.000.746,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UHiloDistribucion.pas</Transaction>
+    <Transaction>2024/12/09 19:34:29.000.320,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\CUBO - 1.1.7.0 No se actualiza posiciones hoy\UHiloCierre.pas</Transaction>
+    <Transaction>2024/12/09 20:12:04.000.287,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas</Transaction>
+    <Transaction>2024/12/09 21:30:31.000.314,C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UHiloCamara.pas=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas</Transaction>
+    <Transaction>2024/12/10 00:36:25.000.757,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas</Transaction>
+    <Transaction>2024/12/10 00:57:33.000.700,C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UTHCampania.pas</Transaction>
+    <Transaction>2024/12/10 01:25:36.000.056,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas</Transaction>
+    <Transaction>2024/12/10 01:26:38.000.915,C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UTHPagos.pas</Transaction>
+    <Transaction>2024/12/10 02:03:14.000.871,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UHiloCierrePeriodo.pas</Transaction>
+    <Transaction>2024/12/10 02:14:59.000.322,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UHiloSincroEgresos.pas</Transaction>
+    <Transaction>2024/12/10 02:21:08.000.093,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas</Transaction>
+    <Transaction>2024/12/10 02:24:32.000.120,C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UTHRanking.pas</Transaction>
+    <Transaction>2024/12/10 02:52:29.000.778,=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas</Transaction>
+    <Transaction>2024/12/10 02:52:40.000.003,C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\Unit1.pas=C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.0\UTHRankingHoy.pas</Transaction>
+    <Transaction>2024/12/10 14:02:22.000.206,=C:\Users\Programador\Documents\Componentes\AutoActualizar\UAutoActualizar.pas</Transaction>
+    <Transaction>2024/12/17 00:45:19.000.777,C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.1\UTHCampania.pas=</Transaction>
+    <Transaction>2024/12/17 00:45:23.000.691,C:\Users\Programador\Desktop\_FUENTES_\JARMICH\Cubo 2.0.0.1\UTHPagos.pas=</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="..\..\JARMICH"/>
+    <File Path="..\CUBO - 1.1.7.0 No se actualiza posiciones hoy"/>
+    <File Path="..\CUBO - 1.1.7.0 No se actualiza posiciones hoy\UHiloCierre.pas"/>
+    <File Path="..\..\..\..\..\Programador"/>
+    <File Path="..\..\..\..\Documents"/>
+    <File Path="..\..\..\..\Documents\Componentes"/>
+    <File Path="..\..\..\..\Documents\Componentes\AutoActualizar"/>
+    <File Path="..\..\..\..\Documents\Componentes\AutoActualizar\UAutoActualizar.pas"/>
+    <File Path="..\..\..\..\Documents\Componentes\TnsNames"/>
+    <File Path="..\..\..\..\Documents\Componentes\TnsNames\UTnsNames.pas"/>
+    <File Path="UHiloAcumulados.pas"/>
+    <File Path="UHiloCamara.pas"/>
+    <File Path="UHiloCierrePeriodo.pas"/>
+    <File Path="UHiloDistribucion.pas"/>
+    <File Path="UHiloSincro.pas"/>
+    <File Path="UHiloSincroEgresos.pas"/>
+    <File Path="Umain.pas"/>
+    <File Path="Umain.dfm"/>
+    <File Path="UTHRanking.pas"/>
+    <File Path="UTHRankingHoy.pas"/>
+  </ProjectSortOrder>
+</BorlandProject>

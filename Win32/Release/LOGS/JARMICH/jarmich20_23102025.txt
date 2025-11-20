@@ -1,0 +1,221 @@
+23/10/2025 11:53:00	********** INICIA APLICACION **********
+23/10/2025 11:53:00	A1
+23/10/2025 11:53:00	Esperando para iniciar 5 segundos
+23/10/2025 11:53:00	A2
+23/10/2025 11:53:00	A3
+23/10/2025 11:53:00	A4
+23/10/2025 11:53:00	T1
+23/10/2025 11:53:00	T2
+23/10/2025 11:53:00	A FIN
+23/10/2025 11:53:05	B1
+23/10/2025 11:53:05	B2
+23/10/2025 11:53:05	Creando hilos
+23/10/2025 11:53:05	Inicializando la configuracion
+23/10/2025 11:53:05	Validar el archivo de conexion TNSNAMES
+23/10/2025 11:53:05	Creando conexiones
+23/10/2025 11:53:05	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+23/10/2025 11:53:05	La tabla TJM_JSON_TEMP ya existe
+23/10/2025 11:53:05	Descargfar guardian
+23/10/2025 11:53:05	Tarea terminada
+23/10/2025 11:53:05	Descargando
+23/10/2025 11:53:07	Descargado
+23/10/2025 11:53:07	Guardian Iniciado
+23/10/2025 11:53:07	AutoActualizador iniciado
+23/10/2025 11:53:07	Conexiones creadas
+23/10/2025 11:53:07	Configuraciones iniciales cargadas
+23/10/2025 11:53:07	Creando Hilos
+23/10/2025 11:53:07	Hilo en cola
+23/10/2025 11:53:07	Hilo de Alertas Creado
+23/10/2025 11:53:07	Hilo en cola
+23/10/2025 11:53:07	Hilo de Alertas Creado
+23/10/2025 11:53:07	Hilo en cola
+23/10/2025 11:53:07	Hilo de Tickets Creado
+23/10/2025 11:53:07	Hilo en cola
+23/10/2025 11:53:07	Hilo de Acumulados Creado
+23/10/2025 11:53:07	Hilo en cola
+23/10/2025 11:53:07	Hilo de Sincronizacion Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Sincronizacion Acum CreadoCreado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo de Resurtido Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Acumulados Creado
+23/10/2025 11:53:08	Hilo en cola
+23/10/2025 11:53:08	Hilo de Alertas Creado
+23/10/2025 11:53:08	Termina Timer Inicial
+23/10/2025 11:53:08	B FIN
+23/10/2025 11:53:08	Auto Actualzar
+23/10/2025 11:53:08	Esperando siguiente ejeucion de autoactualizar
+23/10/2025 11:53:28	Inicia proceso gestion de hilos
+23/10/2025 11:53:28	Monitoreo de hilos
+23/10/2025 11:53:28	Ultima interaccion actualizada
+23/10/2025 11:53:28	Cargando configuracion actual de cada hilos
+23/10/2025 11:53:28	Termina carga de configuracion de cada hilo
+23/10/2025 11:53:28	Inicia ciclo procesamiento de cada hilo
+23/10/2025 11:53:28	Hilo Campañas
+23/10/2025 11:53:28	Termina ciclo procesamiento de cada hilo
+23/10/2025 11:53:28	Termina hilo gestion de hilos
+23/10/2025 11:53:36	Terminando hilo THCampania
+23/10/2025 11:53:48	Inicia proceso gestion de hilos
+23/10/2025 11:53:48	Monitoreo de hilos
+23/10/2025 11:53:48	Ultima interaccion actualizada
+23/10/2025 11:53:48	Cargando configuracion actual de cada hilos
+23/10/2025 11:53:49	Termina carga de configuracion de cada hilo
+23/10/2025 11:53:49	Inicia ciclo procesamiento de cada hilo
+23/10/2025 11:53:49	Hilo Campañas
+23/10/2025 11:53:49	Termina ciclo procesamiento de cada hilo
+23/10/2025 11:53:49	Termina hilo gestion de hilos
+23/10/2025 11:54:07	Inicinado actualizacion de conteo
+23/10/2025 11:54:07	Obteniendo informacion de conteo de: 2025-10-13
+23/10/2025 11:54:28	Obteniendo informacion de conteo de: 2025-10-14
+23/10/2025 11:54:54	********** INICIA APLICACION **********
+23/10/2025 11:54:54	A1
+23/10/2025 11:54:54	Esperando para iniciar 5 segundos
+23/10/2025 11:54:54	A2
+23/10/2025 11:54:54	A3
+23/10/2025 11:54:55	A4
+23/10/2025 11:54:55	T1
+23/10/2025 11:54:55	T2
+23/10/2025 11:54:55	A FIN
+23/10/2025 11:54:59	B1
+23/10/2025 11:54:59	B2
+23/10/2025 11:54:59	Creando hilos
+23/10/2025 11:54:59	Inicializando la configuracion
+23/10/2025 11:54:59	Validar el archivo de conexion TNSNAMES
+23/10/2025 11:54:59	Creando conexiones
+23/10/2025 11:55:00	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+23/10/2025 11:55:00	La tabla TJM_JSON_TEMP ya existe
+23/10/2025 11:55:00	Descargfar guardian
+23/10/2025 11:55:00	Tarea terminada
+23/10/2025 11:55:00	Descargando
+23/10/2025 11:55:01	Descargado
+23/10/2025 11:55:01	Guardian Iniciado
+23/10/2025 11:55:01	AutoActualizador iniciado
+23/10/2025 11:55:01	Conexiones creadas
+23/10/2025 11:55:01	Configuraciones iniciales cargadas
+23/10/2025 11:55:01	Creando Hilos
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Alertas Creado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Alertas Creado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Tickets Creado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Acumulados Creado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Sincronizacion Creado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Sincronizacion Acum CreadoCreado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Acumulados Creado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:01	Hilo de Acumulados Creado
+23/10/2025 11:55:01	Hilo en cola
+23/10/2025 11:55:02	Hilo de Acumulados Creado
+23/10/2025 11:55:02	Hilo en cola
+23/10/2025 11:55:02	Hilo de Acumulados Creado
+23/10/2025 11:55:02	Hilo en cola
+23/10/2025 11:55:02	Hilo de Acumulados Creado
+23/10/2025 11:55:02	Hilo en cola
+23/10/2025 11:55:02	Hilo de Acumulados Creado
+23/10/2025 11:55:02	Hilo en cola
+23/10/2025 11:55:02	Hilo de Acumulados Creado
+23/10/2025 11:55:02	Hilo en cola
+23/10/2025 11:55:02	Hilo de Acumulados Creado
+23/10/2025 11:55:02	Hilo de Resurtido Creado
+23/10/2025 11:55:02	Hilo en cola
+23/10/2025 11:55:02	Hilo de Acumulados Creado
+23/10/2025 11:55:02	Hilo en cola
+23/10/2025 11:55:02	Hilo de Alertas Creado
+23/10/2025 11:55:02	Termina Timer Inicial
+23/10/2025 11:55:02	B FIN
+23/10/2025 11:55:02	Auto Actualzar
+23/10/2025 11:55:02	Esperando siguiente ejeucion de autoactualizar
+23/10/2025 11:55:22	Inicia proceso gestion de hilos
+23/10/2025 11:55:22	Monitoreo de hilos
+23/10/2025 11:55:22	Ultima interaccion actualizada
+23/10/2025 11:55:22	Cargando configuracion actual de cada hilos
+23/10/2025 11:55:22	Termina carga de configuracion de cada hilo
+23/10/2025 11:55:22	Inicia ciclo procesamiento de cada hilo
+23/10/2025 11:55:22	Hilo Agente
+23/10/2025 11:55:22	Termina ciclo procesamiento de cada hilo
+23/10/2025 11:55:22	Termina hilo gestion de hilos
+23/10/2025 11:55:42	Inicia proceso gestion de hilos
+23/10/2025 11:55:42	Monitoreo de hilos
+23/10/2025 11:55:42	Ultima interaccion actualizada
+23/10/2025 11:55:42	Cargando configuracion actual de cada hilos
+23/10/2025 11:55:43	Termina carga de configuracion de cada hilo
+23/10/2025 11:55:43	Inicia ciclo procesamiento de cada hilo
+23/10/2025 11:55:43	Hilo Agente
+23/10/2025 11:55:43	Termina ciclo procesamiento de cada hilo
+23/10/2025 11:55:43	Termina hilo gestion de hilos
+23/10/2025 11:56:01	Inicinado actualizacion de conteo
+23/10/2025 11:56:01	Obteniendo informacion de conteo de: 2025-10-13
+23/10/2025 11:56:22	Obteniendo informacion de conteo de: 2025-10-14
+23/10/2025 11:56:43	Obteniendo informacion de conteo de: 2025-10-15
+23/10/2025 11:57:04	Obteniendo informacion de conteo de: 2025-10-16
+23/10/2025 11:57:25	Obteniendo informacion de conteo de: 2025-10-17
+23/10/2025 11:57:47	Obteniendo informacion de conteo de: 2025-10-18
+23/10/2025 11:58:08	Obteniendo informacion de conteo de: 2025-10-19
+23/10/2025 11:58:29	Obteniendo informacion de conteo de: 2025-10-20
+23/10/2025 11:58:50	Obteniendo informacion de conteo de: 2025-10-21
+23/10/2025 11:59:11	Obteniendo informacion de conteo de: 2025-10-22
+23/10/2025 11:59:32	Obteniendo informacion de conteo de: 2025-10-23
+23/10/2025 11:59:53	INICIA SINCRONIZACION DE CONTEO
+23/10/2025 11:59:53	ERROR: ERROR sin datos de sitio
+23/10/2025 11:59:53	TERMINAL SINCRONIZACION DE CONTEO
+23/10/2025 11:59:53	Inicia proceso gestion de hilos
+23/10/2025 11:59:53	Monitoreo de hilos
+23/10/2025 11:59:53	Ultima interaccion actualizada
+23/10/2025 11:59:53	Cargando configuracion actual de cada hilos
+23/10/2025 11:59:54	Termina carga de configuracion de cada hilo
+23/10/2025 11:59:54	Inicia ciclo procesamiento de cada hilo
+23/10/2025 11:59:54	Hilo Agente
+23/10/2025 11:59:54	Termina ciclo procesamiento de cada hilo
+23/10/2025 11:59:54	Termina hilo gestion de hilos
+23/10/2025 12:00:01	Validacion de version
+23/10/2025 12:00:01	No hay versiones nuevas
+23/10/2025 12:00:14	Inicia proceso gestion de hilos
+23/10/2025 12:00:14	Monitoreo de hilos
+23/10/2025 12:00:14	Ultima interaccion actualizada
+23/10/2025 12:00:14	Cargando configuracion actual de cada hilos
+23/10/2025 12:00:14	Termina carga de configuracion de cada hilo
+23/10/2025 12:00:14	Inicia ciclo procesamiento de cada hilo
+23/10/2025 12:00:14	Hilo Agente
+23/10/2025 12:00:14	Termina ciclo procesamiento de cada hilo
+23/10/2025 12:00:14	Termina hilo gestion de hilos
+23/10/2025 13:11:41	********** INICIA APLICACION **********
+23/10/2025 13:11:41	A1
+23/10/2025 13:11:41	Esperando para iniciar 5 segundos
+23/10/2025 13:11:41	A2
+23/10/2025 13:11:41	A3
+23/10/2025 13:11:41	A4
+23/10/2025 13:11:41	T1
+23/10/2025 13:11:41	T2
+23/10/2025 13:11:41	A FIN
+23/10/2025 15:18:39	********** INICIA APLICACION **********
+23/10/2025 15:18:39	A1
+23/10/2025 15:18:39	Esperando para iniciar 5 segundos
+23/10/2025 15:18:39	A2
+23/10/2025 15:18:39	A3
+23/10/2025 15:18:39	A4
+23/10/2025 15:18:39	T1
+23/10/2025 15:18:39	T2
+23/10/2025 15:18:39	A FIN

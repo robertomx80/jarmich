@@ -1,0 +1,459 @@
+26/01/2025 11:21:02	********** INICIA APLICACION **********
+26/01/2025 11:22:31	Inicia proceso gestion de hilos
+26/01/2025 11:22:31	Monitoreo de hilos
+26/01/2025 11:22:31	Ultima interaccion actualizada
+26/01/2025 11:22:31	Cargando configuracion actual de cada hilos
+26/01/2025 11:22:31	Termina carfa de configuracion de cada hilo
+26/01/2025 11:22:31	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:22:31	Hilo Abasto
+26/01/2025 11:22:31	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:22:31	Termina hilo gestion de hilos
+26/01/2025 11:22:52	Inicia proceso gestion de hilos
+26/01/2025 11:22:52	Monitoreo de hilos
+26/01/2025 11:22:52	Ultima interaccion actualizada
+26/01/2025 11:22:52	Cargando configuracion actual de cada hilos
+26/01/2025 11:22:54	Termina carfa de configuracion de cada hilo
+26/01/2025 11:22:54	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:22:54	Hilo Abasto
+26/01/2025 11:22:54	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:22:54	Termina hilo gestion de hilos
+26/01/2025 11:26:58	********** INICIA APLICACION **********
+26/01/2025 11:27:24	Inicia proceso gestion de hilos
+26/01/2025 11:27:24	Monitoreo de hilos
+26/01/2025 11:27:24	Ultima interaccion actualizada
+26/01/2025 11:27:24	Cargando configuracion actual de cada hilos
+26/01/2025 11:27:24	Termina carfa de configuracion de cada hilo
+26/01/2025 11:27:24	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:27:24	Hilo Abasto
+26/01/2025 11:27:24	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:27:24	Termina hilo gestion de hilos
+26/01/2025 11:27:49	Inicia proceso gestion de hilos
+26/01/2025 11:27:50	Monitoreo de hilos
+26/01/2025 11:27:50	Ultima interaccion actualizada
+26/01/2025 11:27:50	Cargando configuracion actual de cada hilos
+26/01/2025 11:27:50	Termina carfa de configuracion de cada hilo
+26/01/2025 11:27:50	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:27:50	Hilo Abasto
+26/01/2025 11:27:50	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:27:50	Termina hilo gestion de hilos
+26/01/2025 11:32:12	********** INICIA APLICACION **********
+26/01/2025 11:32:48	Inicia proceso gestion de hilos
+26/01/2025 11:32:48	Monitoreo de hilos
+26/01/2025 11:32:48	Ultima interaccion actualizada
+26/01/2025 11:32:48	Cargando configuracion actual de cada hilos
+26/01/2025 11:32:49	Termina carfa de configuracion de cada hilo
+26/01/2025 11:32:49	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:32:49	Hilo Abasto
+26/01/2025 11:32:49	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:32:49	Termina hilo gestion de hilos
+26/01/2025 11:35:20	Inicia proceso gestion de hilos
+26/01/2025 11:35:21	Monitoreo de hilos
+26/01/2025 11:35:21	Ultima interaccion actualizada
+26/01/2025 11:35:21	Cargando configuracion actual de cada hilos
+26/01/2025 11:35:21	Termina carfa de configuracion de cada hilo
+26/01/2025 11:35:21	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:35:21	Hilo Abasto
+26/01/2025 11:35:21	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:35:21	Termina hilo gestion de hilos
+26/01/2025 11:42:29	********** INICIA APLICACION **********
+26/01/2025 11:42:54	Inicia proceso gestion de hilos
+26/01/2025 11:42:54	Monitoreo de hilos
+26/01/2025 11:42:54	Ultima interaccion actualizada
+26/01/2025 11:42:54	Cargando configuracion actual de cada hilos
+26/01/2025 11:42:55	Termina carfa de configuracion de cada hilo
+26/01/2025 11:42:55	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:42:55	Hilo Abasto
+26/01/2025 11:42:55	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:42:55	Termina hilo gestion de hilos
+26/01/2025 11:43:15	Inicia proceso gestion de hilos
+26/01/2025 11:43:15	Monitoreo de hilos
+26/01/2025 11:43:15	Ultima interaccion actualizada
+26/01/2025 11:43:15	Cargando configuracion actual de cada hilos
+26/01/2025 11:43:15	Termina carfa de configuracion de cada hilo
+26/01/2025 11:43:15	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:43:15	Hilo Abasto
+26/01/2025 11:43:15	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:43:15	Termina hilo gestion de hilos
+26/01/2025 11:43:55	Inicia proceso gestion de hilos
+26/01/2025 11:43:55	Monitoreo de hilos
+26/01/2025 11:43:55	Ultima interaccion actualizada
+26/01/2025 11:43:55	Cargando configuracion actual de cada hilos
+26/01/2025 11:43:56	Termina carfa de configuracion de cada hilo
+26/01/2025 11:43:56	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:43:56	Hilo Abasto
+26/01/2025 11:43:56	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:43:56	Termina hilo gestion de hilos
+26/01/2025 11:44:16	Inicia proceso gestion de hilos
+26/01/2025 11:44:16	Monitoreo de hilos
+26/01/2025 11:44:16	Ultima interaccion actualizada
+26/01/2025 11:44:16	Cargando configuracion actual de cada hilos
+26/01/2025 11:44:16	Termina carfa de configuracion de cada hilo
+26/01/2025 11:44:16	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:44:16	Hilo Abasto
+26/01/2025 11:44:16	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:44:16	Termina hilo gestion de hilos
+26/01/2025 11:44:36	Inicia proceso gestion de hilos
+26/01/2025 11:44:36	Monitoreo de hilos
+26/01/2025 11:44:36	Ultima interaccion actualizada
+26/01/2025 11:44:36	Cargando configuracion actual de cada hilos
+26/01/2025 11:44:37	Termina carfa de configuracion de cada hilo
+26/01/2025 11:44:37	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:44:37	Hilo Abasto
+26/01/2025 11:44:37	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:44:37	Termina hilo gestion de hilos
+26/01/2025 11:44:57	Inicia proceso gestion de hilos
+26/01/2025 11:44:57	Monitoreo de hilos
+26/01/2025 11:44:57	Ultima interaccion actualizada
+26/01/2025 11:44:57	Cargando configuracion actual de cada hilos
+26/01/2025 11:44:57	Termina carfa de configuracion de cada hilo
+26/01/2025 11:44:57	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:44:57	Hilo Abasto
+26/01/2025 11:44:57	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:44:57	Termina hilo gestion de hilos
+26/01/2025 11:45:17	Inicia proceso gestion de hilos
+26/01/2025 11:45:17	Monitoreo de hilos
+26/01/2025 11:45:17	Ultima interaccion actualizada
+26/01/2025 11:45:17	Cargando configuracion actual de cada hilos
+26/01/2025 11:45:18	Termina carfa de configuracion de cada hilo
+26/01/2025 11:45:18	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:45:18	Hilo Abasto
+26/01/2025 11:45:18	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:45:18	Termina hilo gestion de hilos
+26/01/2025 11:45:38	Inicia proceso gestion de hilos
+26/01/2025 11:45:38	Monitoreo de hilos
+26/01/2025 11:45:38	Ultima interaccion actualizada
+26/01/2025 11:45:38	Cargando configuracion actual de cada hilos
+26/01/2025 11:45:38	Termina carfa de configuracion de cada hilo
+26/01/2025 11:45:38	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:45:38	Hilo Abasto
+26/01/2025 11:45:38	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:45:38	Termina hilo gestion de hilos
+26/01/2025 11:45:58	Inicia proceso gestion de hilos
+26/01/2025 11:45:58	Monitoreo de hilos
+26/01/2025 11:45:58	Ultima interaccion actualizada
+26/01/2025 11:45:58	Cargando configuracion actual de cada hilos
+26/01/2025 11:45:59	Termina carfa de configuracion de cada hilo
+26/01/2025 11:45:59	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:45:59	Hilo Abasto
+26/01/2025 11:45:59	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:45:59	Termina hilo gestion de hilos
+26/01/2025 11:46:19	Inicia proceso gestion de hilos
+26/01/2025 11:46:19	Monitoreo de hilos
+26/01/2025 11:46:19	Ultima interaccion actualizada
+26/01/2025 11:46:19	Cargando configuracion actual de cada hilos
+26/01/2025 11:46:19	Termina carfa de configuracion de cada hilo
+26/01/2025 11:46:19	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:46:19	Hilo Abasto
+26/01/2025 11:46:19	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:46:19	Termina hilo gestion de hilos
+26/01/2025 11:46:39	Inicia proceso gestion de hilos
+26/01/2025 11:46:39	Monitoreo de hilos
+26/01/2025 11:46:39	Ultima interaccion actualizada
+26/01/2025 11:46:39	Cargando configuracion actual de cada hilos
+26/01/2025 11:46:39	Termina carfa de configuracion de cada hilo
+26/01/2025 11:46:39	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:46:39	Hilo Abasto
+26/01/2025 11:46:39	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:46:39	Termina hilo gestion de hilos
+26/01/2025 11:46:59	Inicia proceso gestion de hilos
+26/01/2025 11:46:59	Monitoreo de hilos
+26/01/2025 11:46:59	Ultima interaccion actualizada
+26/01/2025 11:47:00	Cargando configuracion actual de cada hilos
+26/01/2025 11:47:00	Termina carfa de configuracion de cada hilo
+26/01/2025 11:47:00	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:47:00	Hilo Abasto
+26/01/2025 11:47:00	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:47:00	Termina hilo gestion de hilos
+26/01/2025 11:47:20	Inicia proceso gestion de hilos
+26/01/2025 11:47:20	Monitoreo de hilos
+26/01/2025 11:47:20	Ultima interaccion actualizada
+26/01/2025 11:47:20	Cargando configuracion actual de cada hilos
+26/01/2025 11:47:20	Termina carfa de configuracion de cada hilo
+26/01/2025 11:47:20	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:47:20	Hilo Abasto
+26/01/2025 11:47:20	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:47:20	Termina hilo gestion de hilos
+26/01/2025 11:47:40	Inicia proceso gestion de hilos
+26/01/2025 11:47:40	Monitoreo de hilos
+26/01/2025 11:47:40	Ultima interaccion actualizada
+26/01/2025 11:47:40	Cargando configuracion actual de cada hilos
+26/01/2025 11:47:41	Termina carfa de configuracion de cada hilo
+26/01/2025 11:47:41	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:47:41	Hilo Abasto
+26/01/2025 11:47:41	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:47:41	Termina hilo gestion de hilos
+26/01/2025 11:48:01	Inicia proceso gestion de hilos
+26/01/2025 11:48:01	Monitoreo de hilos
+26/01/2025 11:48:01	Ultima interaccion actualizada
+26/01/2025 11:48:01	Cargando configuracion actual de cada hilos
+26/01/2025 11:48:01	Termina carfa de configuracion de cada hilo
+26/01/2025 11:48:01	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:48:01	Hilo Abasto
+26/01/2025 11:48:01	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:48:01	Termina hilo gestion de hilos
+26/01/2025 11:48:21	Inicia proceso gestion de hilos
+26/01/2025 11:48:21	Monitoreo de hilos
+26/01/2025 11:48:21	Ultima interaccion actualizada
+26/01/2025 11:48:21	Cargando configuracion actual de cada hilos
+26/01/2025 11:48:21	Termina carfa de configuracion de cada hilo
+26/01/2025 11:48:21	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:48:21	Hilo Abasto
+26/01/2025 11:48:21	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:48:21	Termina hilo gestion de hilos
+26/01/2025 11:48:41	Inicia proceso gestion de hilos
+26/01/2025 11:48:41	Monitoreo de hilos
+26/01/2025 11:48:41	Ultima interaccion actualizada
+26/01/2025 11:48:41	Cargando configuracion actual de cada hilos
+26/01/2025 11:48:42	Termina carfa de configuracion de cada hilo
+26/01/2025 11:48:42	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:48:42	Hilo Abasto
+26/01/2025 11:48:42	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:48:42	Termina hilo gestion de hilos
+26/01/2025 11:49:02	Inicia proceso gestion de hilos
+26/01/2025 11:49:02	Monitoreo de hilos
+26/01/2025 11:49:02	Ultima interaccion actualizada
+26/01/2025 11:49:02	Cargando configuracion actual de cada hilos
+26/01/2025 11:49:02	Termina carfa de configuracion de cada hilo
+26/01/2025 11:49:02	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:49:02	Hilo Abasto
+26/01/2025 11:49:02	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:49:02	Termina hilo gestion de hilos
+26/01/2025 11:49:22	Inicia proceso gestion de hilos
+26/01/2025 11:49:22	Monitoreo de hilos
+26/01/2025 11:49:22	Ultima interaccion actualizada
+26/01/2025 11:49:22	Cargando configuracion actual de cada hilos
+26/01/2025 11:49:23	Termina carfa de configuracion de cada hilo
+26/01/2025 11:49:23	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:49:23	Hilo Abasto
+26/01/2025 11:49:23	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:49:23	Termina hilo gestion de hilos
+26/01/2025 11:49:43	Inicia proceso gestion de hilos
+26/01/2025 11:49:43	Monitoreo de hilos
+26/01/2025 11:49:43	Ultima interaccion actualizada
+26/01/2025 11:49:43	Cargando configuracion actual de cada hilos
+26/01/2025 11:49:43	Termina carfa de configuracion de cada hilo
+26/01/2025 11:49:43	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:49:43	Hilo Abasto
+26/01/2025 11:49:43	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:49:43	Termina hilo gestion de hilos
+26/01/2025 11:50:03	Inicia proceso gestion de hilos
+26/01/2025 11:50:03	Monitoreo de hilos
+26/01/2025 11:50:03	Ultima interaccion actualizada
+26/01/2025 11:50:03	Cargando configuracion actual de cada hilos
+26/01/2025 11:50:03	Termina carfa de configuracion de cada hilo
+26/01/2025 11:50:03	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:50:03	Hilo Abasto
+26/01/2025 11:50:03	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:50:03	Termina hilo gestion de hilos
+26/01/2025 11:50:21	********** INICIA APLICACION **********
+26/01/2025 11:50:57	Inicia proceso gestion de hilos
+26/01/2025 11:50:57	Monitoreo de hilos
+26/01/2025 11:50:57	Ultima interaccion actualizada
+26/01/2025 11:50:57	Cargando configuracion actual de cada hilos
+26/01/2025 11:50:57	Termina carfa de configuracion de cada hilo
+26/01/2025 11:50:57	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:50:57	Hilo Abasto
+26/01/2025 11:50:57	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:50:57	Termina hilo gestion de hilos
+26/01/2025 11:56:18	Inicia proceso gestion de hilos
+26/01/2025 11:56:20	Monitoreo de hilos
+26/01/2025 11:56:20	Ultima interaccion actualizada
+26/01/2025 11:56:20	Cargando configuracion actual de cada hilos
+26/01/2025 11:56:20	Termina carfa de configuracion de cada hilo
+26/01/2025 11:56:20	Inicia ciclo procesamiento de cada hilo
+26/01/2025 11:56:20	Hilo Abasto
+26/01/2025 11:56:20	Termina ciclo procesamiento de cada hilo
+26/01/2025 11:56:20	Termina hilo gestion de hilos
+26/01/2025 12:04:56	********** INICIA APLICACION **********
+26/01/2025 12:05:13	********** INICIA APLICACION **********
+26/01/2025 12:05:39	Inicia proceso gestion de hilos
+26/01/2025 12:05:39	Monitoreo de hilos
+26/01/2025 12:05:39	Ultima interaccion actualizada
+26/01/2025 12:05:39	Cargando configuracion actual de cada hilos
+26/01/2025 12:05:39	Termina carfa de configuracion de cada hilo
+26/01/2025 12:05:39	Inicia ciclo procesamiento de cada hilo
+26/01/2025 12:05:39	Hilo Abasto
+26/01/2025 12:05:39	Termina ciclo procesamiento de cada hilo
+26/01/2025 12:05:39	Termina hilo gestion de hilos
+26/01/2025 12:06:15	********** INICIA APLICACION **********
+26/01/2025 12:06:45	Inicia proceso gestion de hilos
+26/01/2025 12:06:45	Monitoreo de hilos
+26/01/2025 12:06:45	Ultima interaccion actualizada
+26/01/2025 12:06:45	Cargando configuracion actual de cada hilos
+26/01/2025 12:06:45	Termina carfa de configuracion de cada hilo
+26/01/2025 12:06:45	Inicia ciclo procesamiento de cada hilo
+26/01/2025 12:06:45	Hilo Abasto
+26/01/2025 12:06:45	Termina ciclo procesamiento de cada hilo
+26/01/2025 12:06:45	Termina hilo gestion de hilos
+26/01/2025 12:08:58	********** INICIA APLICACION **********
+26/01/2025 12:09:23	Inicia proceso gestion de hilos
+26/01/2025 12:09:23	Monitoreo de hilos
+26/01/2025 12:09:23	Ultima interaccion actualizada
+26/01/2025 12:09:23	Cargando configuracion actual de cada hilos
+26/01/2025 12:09:24	Termina carfa de configuracion de cada hilo
+26/01/2025 12:09:24	Inicia ciclo procesamiento de cada hilo
+26/01/2025 12:09:24	Hilo Abasto
+26/01/2025 12:09:24	Termina ciclo procesamiento de cada hilo
+26/01/2025 12:09:24	Termina hilo gestion de hilos
+26/01/2025 12:10:02	********** INICIA APLICACION **********
+26/01/2025 12:10:12	********** INICIA APLICACION **********
+26/01/2025 12:10:54	Inicia proceso gestion de hilos
+26/01/2025 12:10:54	Monitoreo de hilos
+26/01/2025 12:10:54	Ultima interaccion actualizada
+26/01/2025 12:10:54	Cargando configuracion actual de cada hilos
+26/01/2025 12:10:54	Termina carfa de configuracion de cada hilo
+26/01/2025 12:10:54	Inicia ciclo procesamiento de cada hilo
+26/01/2025 12:10:54	Hilo Abasto
+26/01/2025 12:10:54	Termina ciclo procesamiento de cada hilo
+26/01/2025 12:10:54	Termina hilo gestion de hilos
+26/01/2025 12:11:14	Inicia proceso gestion de hilos
+26/01/2025 12:11:14	Monitoreo de hilos
+26/01/2025 12:11:14	Ultima interaccion actualizada
+26/01/2025 12:11:14	Cargando configuracion actual de cada hilos
+26/01/2025 12:11:14	Termina carfa de configuracion de cada hilo
+26/01/2025 12:11:14	Inicia ciclo procesamiento de cada hilo
+26/01/2025 12:11:14	Hilo Abasto
+26/01/2025 12:11:14	Termina ciclo procesamiento de cada hilo
+26/01/2025 12:11:14	Termina hilo gestion de hilos
+26/01/2025 12:11:49	********** INICIA APLICACION **********
+26/01/2025 12:11:52	********** INICIA APLICACION **********
+26/01/2025 12:12:05	********** INICIA APLICACION **********
+26/01/2025 12:12:41	Inicia proceso gestion de hilos
+26/01/2025 12:12:41	Monitoreo de hilos
+26/01/2025 12:12:41	Ultima interaccion actualizada
+26/01/2025 12:12:41	Cargando configuracion actual de cada hilos
+26/01/2025 12:12:41	Termina carfa de configuracion de cada hilo
+26/01/2025 12:12:41	Inicia ciclo procesamiento de cada hilo
+26/01/2025 12:12:41	Hilo Abasto
+26/01/2025 12:12:41	Termina ciclo procesamiento de cada hilo
+26/01/2025 12:12:41	Termina hilo gestion de hilos
+26/01/2025 13:10:55	********** INICIA APLICACION **********
+26/01/2025 13:11:25	Inicia proceso gestion de hilos
+26/01/2025 13:11:25	Monitoreo de hilos
+26/01/2025 13:11:25	Ultima interaccion actualizada
+26/01/2025 13:11:25	Cargando configuracion actual de cada hilos
+26/01/2025 13:11:26	Termina carfa de configuracion de cada hilo
+26/01/2025 13:11:26	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:11:26	Hilo Abasto
+26/01/2025 13:11:26	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:11:26	Termina hilo gestion de hilos
+26/01/2025 13:11:46	Inicia proceso gestion de hilos
+26/01/2025 13:11:50	Monitoreo de hilos
+26/01/2025 13:12:08	********** INICIA APLICACION **********
+26/01/2025 13:12:33	Inicia proceso gestion de hilos
+26/01/2025 13:12:33	Monitoreo de hilos
+26/01/2025 13:12:33	Ultima interaccion actualizada
+26/01/2025 13:12:33	Cargando configuracion actual de cada hilos
+26/01/2025 13:12:34	Termina carfa de configuracion de cada hilo
+26/01/2025 13:12:34	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:12:34	Hilo Abasto
+26/01/2025 13:12:34	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:12:34	Termina hilo gestion de hilos
+26/01/2025 13:12:54	Inicia proceso gestion de hilos
+26/01/2025 13:12:54	Monitoreo de hilos
+26/01/2025 13:12:54	Ultima interaccion actualizada
+26/01/2025 13:12:54	Cargando configuracion actual de cada hilos
+26/01/2025 13:12:54	Termina carfa de configuracion de cada hilo
+26/01/2025 13:12:54	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:12:54	Hilo Abasto
+26/01/2025 13:12:54	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:12:54	Termina hilo gestion de hilos
+26/01/2025 13:13:35	Inicia proceso gestion de hilos
+26/01/2025 13:13:35	Monitoreo de hilos
+26/01/2025 13:13:35	Ultima interaccion actualizada
+26/01/2025 13:13:35	Cargando configuracion actual de cada hilos
+26/01/2025 13:13:35	Termina carfa de configuracion de cada hilo
+26/01/2025 13:13:35	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:13:35	Hilo Abasto
+26/01/2025 13:13:35	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:13:35	Termina hilo gestion de hilos
+26/01/2025 13:13:55	Inicia proceso gestion de hilos
+26/01/2025 13:13:55	Monitoreo de hilos
+26/01/2025 13:13:55	Ultima interaccion actualizada
+26/01/2025 13:13:55	Cargando configuracion actual de cada hilos
+26/01/2025 13:13:56	Termina carfa de configuracion de cada hilo
+26/01/2025 13:13:56	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:13:56	Hilo Abasto
+26/01/2025 13:13:56	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:13:56	Termina hilo gestion de hilos
+26/01/2025 13:14:16	Inicia proceso gestion de hilos
+26/01/2025 13:14:16	Monitoreo de hilos
+26/01/2025 13:14:16	Ultima interaccion actualizada
+26/01/2025 13:14:16	Cargando configuracion actual de cada hilos
+26/01/2025 13:14:16	Termina carfa de configuracion de cada hilo
+26/01/2025 13:14:16	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:14:16	Hilo Abasto
+26/01/2025 13:14:16	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:14:16	Termina hilo gestion de hilos
+26/01/2025 13:14:36	Inicia proceso gestion de hilos
+26/01/2025 13:14:36	Monitoreo de hilos
+26/01/2025 13:14:36	Ultima interaccion actualizada
+26/01/2025 13:14:36	Cargando configuracion actual de cada hilos
+26/01/2025 13:14:36	Termina carfa de configuracion de cada hilo
+26/01/2025 13:14:36	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:14:36	Hilo Abasto
+26/01/2025 13:14:36	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:14:36	Termina hilo gestion de hilos
+26/01/2025 13:14:56	Inicia proceso gestion de hilos
+26/01/2025 13:14:56	Monitoreo de hilos
+26/01/2025 13:14:56	Ultima interaccion actualizada
+26/01/2025 13:14:56	Cargando configuracion actual de cada hilos
+26/01/2025 13:14:57	Termina carfa de configuracion de cada hilo
+26/01/2025 13:14:57	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:14:57	Hilo Abasto
+26/01/2025 13:14:57	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:14:57	Termina hilo gestion de hilos
+26/01/2025 13:15:17	Inicia proceso gestion de hilos
+26/01/2025 13:15:17	Monitoreo de hilos
+26/01/2025 13:15:17	Ultima interaccion actualizada
+26/01/2025 13:15:17	Cargando configuracion actual de cada hilos
+26/01/2025 13:15:17	Termina carfa de configuracion de cada hilo
+26/01/2025 13:15:17	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:15:17	Hilo Abasto
+26/01/2025 13:15:17	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:15:17	Termina hilo gestion de hilos
+26/01/2025 13:15:37	Inicia proceso gestion de hilos
+26/01/2025 13:15:37	Monitoreo de hilos
+26/01/2025 13:15:37	Ultima interaccion actualizada
+26/01/2025 13:15:37	Cargando configuracion actual de cada hilos
+26/01/2025 13:15:37	Termina carfa de configuracion de cada hilo
+26/01/2025 13:15:37	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:15:37	Hilo Abasto
+26/01/2025 13:15:37	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:15:37	Termina hilo gestion de hilos
+26/01/2025 13:15:57	Inicia proceso gestion de hilos
+26/01/2025 13:15:57	Monitoreo de hilos
+26/01/2025 13:15:57	Ultima interaccion actualizada
+26/01/2025 13:15:57	Cargando configuracion actual de cada hilos
+26/01/2025 13:15:58	Termina carfa de configuracion de cada hilo
+26/01/2025 13:15:58	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:15:58	Hilo Abasto
+26/01/2025 13:15:58	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:15:58	Termina hilo gestion de hilos
+26/01/2025 13:16:18	Inicia proceso gestion de hilos
+26/01/2025 13:16:18	Monitoreo de hilos
+26/01/2025 13:16:18	Ultima interaccion actualizada
+26/01/2025 13:16:18	Cargando configuracion actual de cada hilos
+26/01/2025 13:16:18	Termina carfa de configuracion de cada hilo
+26/01/2025 13:16:18	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:16:18	Hilo Abasto
+26/01/2025 13:16:18	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:16:18	Termina hilo gestion de hilos
+26/01/2025 13:16:38	Inicia proceso gestion de hilos
+26/01/2025 13:16:38	Monitoreo de hilos
+26/01/2025 13:16:38	Ultima interaccion actualizada
+26/01/2025 13:16:38	Cargando configuracion actual de cada hilos
+26/01/2025 13:16:38	Termina carfa de configuracion de cada hilo
+26/01/2025 13:16:38	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:16:38	Hilo Abasto
+26/01/2025 13:16:38	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:16:38	Termina hilo gestion de hilos
+26/01/2025 13:16:58	Inicia proceso gestion de hilos
+26/01/2025 13:16:58	Monitoreo de hilos
+26/01/2025 13:16:58	Ultima interaccion actualizada
+26/01/2025 13:16:58	Cargando configuracion actual de cada hilos
+26/01/2025 13:16:59	Termina carfa de configuracion de cada hilo
+26/01/2025 13:16:59	Inicia ciclo procesamiento de cada hilo
+26/01/2025 13:16:59	Hilo Abasto
+26/01/2025 13:16:59	Termina ciclo procesamiento de cada hilo
+26/01/2025 13:16:59	Termina hilo gestion de hilos

@@ -1,0 +1,14 @@
+ select rel_emp_sitio,rel_emp_num,rel_tipo,emp_codbarra from treloj left outer join  templeado on rel_emp_sitio=emp_sitio and rel_emp_num=emp_num left outer join tpuesto on emp_pue_id=pue_id
+where emp_activo='SI' and pue_id in (101,115,102,99,5,88,89,4) and rel_fecha='2025-01-08'
+and emp_codbarra in ('40'
+,
+'ttjg'
+,
+'ugqu'
+,
+'ucta'
+,
+'mgok'
+,
+'fxab'
+)

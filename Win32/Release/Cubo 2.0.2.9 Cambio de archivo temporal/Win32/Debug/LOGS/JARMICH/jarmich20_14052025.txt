@@ -1,0 +1,670 @@
+14/05/2025 08:45:07	********** INICIA APLICACION **********
+14/05/2025 08:45:07	A1
+14/05/2025 08:45:07	Esperando para iniciar 5 segundos
+14/05/2025 08:45:08	A2
+14/05/2025 08:45:08	A3
+14/05/2025 08:45:08	A4
+14/05/2025 08:45:08	T1
+14/05/2025 08:45:08	T2
+14/05/2025 08:45:08	A FIN
+14/05/2025 08:45:16	B1
+14/05/2025 08:45:18	B2
+14/05/2025 08:45:19	Creando hilos
+14/05/2025 08:45:20	Inicializando la configuracion
+14/05/2025 08:45:22	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:45:22	Creando conexiones
+14/05/2025 08:45:43	********** INICIA APLICACION **********
+14/05/2025 08:45:43	A1
+14/05/2025 08:45:43	Esperando para iniciar 5 segundos
+14/05/2025 08:45:43	A2
+14/05/2025 08:45:43	A3
+14/05/2025 08:45:43	A4
+14/05/2025 08:45:43	T1
+14/05/2025 08:45:43	T2
+14/05/2025 08:45:43	A FIN
+14/05/2025 08:45:58	B1
+14/05/2025 08:46:02	B2
+14/05/2025 08:46:02	Creando hilos
+14/05/2025 08:46:02	Inicializando la configuracion
+14/05/2025 08:46:02	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:46:02	Creando conexiones
+14/05/2025 08:48:50	********** INICIA APLICACION **********
+14/05/2025 08:48:50	A1
+14/05/2025 08:48:50	Esperando para iniciar 5 segundos
+14/05/2025 08:48:50	A2
+14/05/2025 08:48:50	A3
+14/05/2025 08:48:50	A4
+14/05/2025 08:48:50	T1
+14/05/2025 08:48:50	T2
+14/05/2025 08:48:50	A FIN
+14/05/2025 08:48:59	B1
+14/05/2025 08:49:01	B2
+14/05/2025 08:49:01	Creando hilos
+14/05/2025 08:49:02	Inicializando la configuracion
+14/05/2025 08:49:03	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:49:03	Creando conexiones
+14/05/2025 08:49:06	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 08:49:09	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 08:49:12	Descargfar guardian
+14/05/2025 08:49:12	Tarea terminada
+14/05/2025 08:49:12	Descargando
+14/05/2025 08:49:24	Descargado
+14/05/2025 08:49:24	Guardian Iniciado
+14/05/2025 08:51:11	********** INICIA APLICACION **********
+14/05/2025 08:51:11	A1
+14/05/2025 08:51:11	Esperando para iniciar 5 segundos
+14/05/2025 08:51:11	A2
+14/05/2025 08:51:11	A3
+14/05/2025 08:51:11	A4
+14/05/2025 08:51:11	T1
+14/05/2025 08:51:11	T2
+14/05/2025 08:51:11	A FIN
+14/05/2025 08:51:18	B1
+14/05/2025 08:51:20	B2
+14/05/2025 08:51:20	Creando hilos
+14/05/2025 08:51:21	Inicializando la configuracion
+14/05/2025 08:51:22	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:51:22	Creando conexiones
+14/05/2025 08:51:24	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 08:51:26	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 08:51:32	Descargfar guardian
+14/05/2025 08:51:32	Tarea terminada
+14/05/2025 08:51:32	Descargando
+14/05/2025 08:51:33	Descargado
+14/05/2025 08:51:33	Guardian Iniciado
+14/05/2025 08:51:57	********** INICIA APLICACION **********
+14/05/2025 08:51:57	A1
+14/05/2025 08:51:57	Esperando para iniciar 5 segundos
+14/05/2025 08:51:57	A2
+14/05/2025 08:51:57	A3
+14/05/2025 08:51:57	A4
+14/05/2025 08:51:57	T1
+14/05/2025 08:51:57	T2
+14/05/2025 08:51:57	A FIN
+14/05/2025 08:52:04	B1
+14/05/2025 08:52:04	B2
+14/05/2025 08:52:04	Creando hilos
+14/05/2025 08:52:04	Inicializando la configuracion
+14/05/2025 08:52:04	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:52:04	Creando conexiones
+14/05/2025 08:52:04	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 08:52:04	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 08:52:10	Descargfar guardian
+14/05/2025 08:52:11	Tarea terminada
+14/05/2025 08:52:37	Descargando
+14/05/2025 08:52:46	Descargado
+14/05/2025 08:52:50	Guardian Iniciado
+14/05/2025 08:53:09	Error en el timer inicial: External exception C0000008
+14/05/2025 08:53:09	B FIN
+14/05/2025 08:53:13	********** INICIA APLICACION **********
+14/05/2025 08:53:13	A1
+14/05/2025 08:53:13	Esperando para iniciar 5 segundos
+14/05/2025 08:53:13	A2
+14/05/2025 08:53:13	A3
+14/05/2025 08:53:14	A4
+14/05/2025 08:53:14	T1
+14/05/2025 08:53:14	T2
+14/05/2025 08:53:14	A FIN
+14/05/2025 08:53:20	B1
+14/05/2025 08:53:20	B2
+14/05/2025 08:53:20	Creando hilos
+14/05/2025 08:53:20	Inicializando la configuracion
+14/05/2025 08:53:20	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:53:20	Creando conexiones
+14/05/2025 08:53:20	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 08:53:20	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 08:53:22	Descargfar guardian
+14/05/2025 08:53:22	Tarea terminada
+14/05/2025 08:53:25	Descargando
+14/05/2025 08:53:27	Descargado
+14/05/2025 08:53:27	Guardian Iniciado
+14/05/2025 08:53:38	********** INICIA APLICACION **********
+14/05/2025 08:53:38	A1
+14/05/2025 08:53:38	Esperando para iniciar 5 segundos
+14/05/2025 08:53:38	A2
+14/05/2025 08:53:38	A3
+14/05/2025 08:53:38	A4
+14/05/2025 08:53:38	T1
+14/05/2025 08:53:38	T2
+14/05/2025 08:53:38	A FIN
+14/05/2025 08:53:47	B1
+14/05/2025 08:53:47	B2
+14/05/2025 08:53:47	Creando hilos
+14/05/2025 08:53:47	Inicializando la configuracion
+14/05/2025 08:53:47	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:53:47	Creando conexiones
+14/05/2025 08:53:47	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 08:53:47	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 08:53:48	Descargfar guardian
+14/05/2025 08:53:49	Tarea terminada
+14/05/2025 08:53:57	Descargando
+14/05/2025 08:53:58	Descargado
+14/05/2025 08:53:58	Guardian Iniciado
+14/05/2025 08:55:36	********** INICIA APLICACION **********
+14/05/2025 08:55:36	A1
+14/05/2025 08:55:36	Esperando para iniciar 5 segundos
+14/05/2025 08:55:36	A2
+14/05/2025 08:55:36	A3
+14/05/2025 08:55:36	A4
+14/05/2025 08:55:36	T1
+14/05/2025 08:55:36	T2
+14/05/2025 08:55:36	A FIN
+14/05/2025 08:55:56	B1
+14/05/2025 08:55:56	B2
+14/05/2025 08:55:56	Creando hilos
+14/05/2025 08:55:56	Inicializando la configuracion
+14/05/2025 08:55:56	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:55:56	Creando conexiones
+14/05/2025 08:55:56	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 08:55:56	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 08:55:58	Descargfar guardian
+14/05/2025 08:55:58	Tarea terminada
+14/05/2025 08:56:27	Descargando
+14/05/2025 08:56:28	Descargado
+14/05/2025 08:56:28	Guardian Iniciado
+14/05/2025 08:57:06	********** INICIA APLICACION **********
+14/05/2025 08:57:06	A1
+14/05/2025 08:57:06	Esperando para iniciar 5 segundos
+14/05/2025 08:57:06	A2
+14/05/2025 08:57:06	A3
+14/05/2025 08:57:06	A4
+14/05/2025 08:57:06	T1
+14/05/2025 08:57:06	T2
+14/05/2025 08:57:06	A FIN
+14/05/2025 08:57:13	B1
+14/05/2025 08:57:13	B2
+14/05/2025 08:57:13	Creando hilos
+14/05/2025 08:57:13	Inicializando la configuracion
+14/05/2025 08:57:13	Validar el archivo de conexion TNSNAMES
+14/05/2025 08:57:13	Creando conexiones
+14/05/2025 08:57:13	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 08:57:13	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 08:57:25	Descargfar guardian
+14/05/2025 08:57:25	Tarea terminada
+14/05/2025 08:57:32	Descargando
+14/05/2025 08:57:33	Descargado
+14/05/2025 08:57:33	Guardian Iniciado
+14/05/2025 09:02:23	********** INICIA APLICACION **********
+14/05/2025 09:02:23	A1
+14/05/2025 09:02:23	Esperando para iniciar 5 segundos
+14/05/2025 09:02:23	A2
+14/05/2025 09:02:23	A3
+14/05/2025 09:02:23	A4
+14/05/2025 09:02:23	T1
+14/05/2025 09:02:23	T2
+14/05/2025 09:02:23	A FIN
+14/05/2025 09:02:31	B1
+14/05/2025 09:02:31	B2
+14/05/2025 09:02:31	Creando hilos
+14/05/2025 09:02:31	Inicializando la configuracion
+14/05/2025 09:02:31	Validar el archivo de conexion TNSNAMES
+14/05/2025 09:02:31	Creando conexiones
+14/05/2025 09:02:31	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 09:02:31	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 09:02:33	Descargfar guardian
+14/05/2025 09:02:33	Tarea terminada
+14/05/2025 09:02:34	Descargando
+14/05/2025 09:02:44	Descargado
+14/05/2025 09:02:44	Guardian Iniciado
+14/05/2025 09:03:02	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 09:03:02	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 09:03:02	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 09:03:02	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 09:03:04	AutoActualizador iniciado
+14/05/2025 09:03:04	Conexiones creadas
+14/05/2025 09:03:04	Configuraciones iniciales cargadas
+14/05/2025 09:03:04	Creando Hilos
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Alertas Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Tickets Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Sincronizacion Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Hilo de Resurtido Creado
+14/05/2025 09:03:04	Hilo en cola
+14/05/2025 09:03:04	Hilo de Acumulados Creado
+14/05/2025 09:03:04	Termina Timer Inicial
+14/05/2025 09:03:04	B FIN
+14/05/2025 09:03:04	Auto Actualzar
+14/05/2025 09:03:04	Esperando siguiente ejeucion de autoactualizar
+14/05/2025 09:13:10	********** INICIA APLICACION **********
+14/05/2025 09:13:10	A1
+14/05/2025 09:13:10	Esperando para iniciar 5 segundos
+14/05/2025 09:13:10	A2
+14/05/2025 09:13:10	A3
+14/05/2025 09:13:10	A4
+14/05/2025 09:13:10	T1
+14/05/2025 09:13:10	T2
+14/05/2025 09:13:10	A FIN
+14/05/2025 09:13:15	B1
+14/05/2025 09:13:15	B2
+14/05/2025 09:13:15	Creando hilos
+14/05/2025 09:13:15	Inicializando la configuracion
+14/05/2025 09:13:15	Validar el archivo de conexion TNSNAMES
+14/05/2025 09:13:15	Creando conexiones
+14/05/2025 09:13:15	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 09:13:15	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 09:13:15	Descargfar guardian
+14/05/2025 09:13:15	Tarea terminada
+14/05/2025 09:13:15	Descargando
+14/05/2025 09:13:17	Descargado
+14/05/2025 09:13:17	Guardian Iniciado
+14/05/2025 09:13:17	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 09:13:17	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 09:13:17	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 09:13:17	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 09:13:17	AutoActualizador iniciado
+14/05/2025 09:13:17	Conexiones creadas
+14/05/2025 09:13:17	Configuraciones iniciales cargadas
+14/05/2025 09:13:17	Creando Hilos
+14/05/2025 09:13:17	Hilo en cola
+14/05/2025 09:13:17	Hilo de Alertas Creado
+14/05/2025 09:13:17	Hilo en cola
+14/05/2025 09:13:17	Hilo de Tickets Creado
+14/05/2025 09:13:17	Hilo en cola
+14/05/2025 09:13:17	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Sincronizacion Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Hilo de Resurtido Creado
+14/05/2025 09:13:18	Hilo en cola
+14/05/2025 09:13:18	Hilo de Acumulados Creado
+14/05/2025 09:13:18	Termina Timer Inicial
+14/05/2025 09:13:18	B FIN
+14/05/2025 09:13:18	Auto Actualzar
+14/05/2025 09:13:18	Esperando siguiente ejeucion de autoactualizar
+14/05/2025 09:13:38	Inicia proceso gestion de hilos
+14/05/2025 09:13:38	Monitoreo de hilos
+14/05/2025 09:13:38	Ultima interaccion actualizada
+14/05/2025 09:13:38	Cargando configuracion actual de cada hilos
+14/05/2025 09:13:39	Termina carfa de configuracion de cada hilo
+14/05/2025 09:13:39	Inicia ciclo procesamiento de cada hilo
+14/05/2025 09:13:39	Hilo Alertas
+14/05/2025 09:13:39	Hillo Tickets
+14/05/2025 09:13:39	Hilo Acumulados
+14/05/2025 09:13:39	Hilo Cierres
+14/05/2025 09:13:39	Hilo Campañas
+14/05/2025 09:13:39	Hilo Documentosm de pago
+14/05/2025 09:13:39	Hilo Posciones hoy
+14/05/2025 09:13:39	Hilo Olimpiadas
+14/05/2025 09:13:39	Hilo Egresos
+14/05/2025 09:13:39	Hilo Resurtido
+14/05/2025 09:13:39	Hilo Abasto
+14/05/2025 09:13:39	Termina ciclo procesamiento de cada hilo
+14/05/2025 09:13:39	Termina hilo gestion de hilos
+14/05/2025 13:18:39	********** INICIA APLICACION **********
+14/05/2025 13:18:39	A1
+14/05/2025 13:18:39	Esperando para iniciar 5 segundos
+14/05/2025 13:18:39	A2
+14/05/2025 13:18:39	A3
+14/05/2025 13:18:39	A4
+14/05/2025 13:18:39	T1
+14/05/2025 13:18:39	T2
+14/05/2025 13:18:39	A FIN
+14/05/2025 13:18:44	B1
+14/05/2025 13:18:44	B2
+14/05/2025 13:18:44	Creando hilos
+14/05/2025 13:18:44	Inicializando la configuracion
+14/05/2025 13:18:44	Validar el archivo de conexion TNSNAMES
+14/05/2025 13:18:44	Creando conexiones
+14/05/2025 13:18:44	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 13:18:44	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 13:18:44	Descargfar guardian
+14/05/2025 13:18:44	Tarea terminada
+14/05/2025 13:18:44	Descargando
+14/05/2025 13:18:45	Descargado
+14/05/2025 13:18:45	Guardian Iniciado
+14/05/2025 13:18:45	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:18:45	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:18:45	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:18:45	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:18:45	AutoActualizador iniciado
+14/05/2025 13:18:45	Conexiones creadas
+14/05/2025 13:18:45	Configuraciones iniciales cargadas
+14/05/2025 13:18:45	Creando Hilos
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Alertas Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Tickets Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Acumulados Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Sincronizacion Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Acumulados Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Acumulados Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Acumulados Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Acumulados Creado
+14/05/2025 13:18:45	Hilo en cola
+14/05/2025 13:18:45	Hilo de Acumulados Creado
+14/05/2025 13:18:46	Hilo en cola
+14/05/2025 13:18:46	Hilo de Acumulados Creado
+14/05/2025 13:18:46	Hilo en cola
+14/05/2025 13:18:46	Hilo de Acumulados Creado
+14/05/2025 13:18:46	Hilo en cola
+14/05/2025 13:18:46	Hilo de Acumulados Creado
+14/05/2025 13:18:46	Hilo de Resurtido Creado
+14/05/2025 13:18:46	Hilo en cola
+14/05/2025 13:18:46	Hilo de Acumulados Creado
+14/05/2025 13:18:46	Termina Timer Inicial
+14/05/2025 13:18:46	B FIN
+14/05/2025 13:18:46	Auto Actualzar
+14/05/2025 13:18:46	Esperando siguiente ejeucion de autoactualizar
+14/05/2025 13:19:06	Inicia proceso gestion de hilos
+14/05/2025 13:19:06	Monitoreo de hilos
+14/05/2025 13:19:06	Ultima interaccion actualizada
+14/05/2025 13:19:06	Cargando configuracion actual de cada hilos
+14/05/2025 13:19:06	Termina carfa de configuracion de cada hilo
+14/05/2025 13:19:06	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:19:06	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:19:06	Termina hilo gestion de hilos
+14/05/2025 13:19:26	Inicia proceso gestion de hilos
+14/05/2025 13:19:26	Monitoreo de hilos
+14/05/2025 13:19:26	Ultima interaccion actualizada
+14/05/2025 13:19:26	Cargando configuracion actual de cada hilos
+14/05/2025 13:19:26	Termina carfa de configuracion de cada hilo
+14/05/2025 13:19:26	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:19:26	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:19:26	Termina hilo gestion de hilos
+14/05/2025 13:19:45	Inicinado actualizacion de conteo
+14/05/2025 13:19:45	Obteniendo informacion de conteo de: 2025-05-14
+14/05/2025 13:20:06	INICIA SINCRONIZACION DE CONTEO
+14/05/2025 13:35:26	********** INICIA APLICACION **********
+14/05/2025 13:35:26	A1
+14/05/2025 13:35:26	Esperando para iniciar 5 segundos
+14/05/2025 13:35:26	A2
+14/05/2025 13:35:26	A3
+14/05/2025 13:35:26	A4
+14/05/2025 13:35:26	T1
+14/05/2025 13:35:26	T2
+14/05/2025 13:35:26	A FIN
+14/05/2025 13:35:31	B1
+14/05/2025 13:35:31	B2
+14/05/2025 13:35:31	Creando hilos
+14/05/2025 13:35:31	Inicializando la configuracion
+14/05/2025 13:35:31	Validar el archivo de conexion TNSNAMES
+14/05/2025 13:35:31	Creando conexiones
+14/05/2025 13:35:31	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 13:35:31	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 13:35:32	Descargfar guardian
+14/05/2025 13:35:32	Tarea terminada
+14/05/2025 13:35:32	Descargando
+14/05/2025 13:35:32	Descargado
+14/05/2025 13:35:32	Guardian Iniciado
+14/05/2025 13:35:33	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:35:33	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:35:33	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:35:33	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:35:33	AutoActualizador iniciado
+14/05/2025 13:35:33	Conexiones creadas
+14/05/2025 13:35:33	Configuraciones iniciales cargadas
+14/05/2025 13:35:33	Creando Hilos
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Alertas Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Tickets Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Sincronizacion Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Hilo de Resurtido Creado
+14/05/2025 13:35:33	Hilo en cola
+14/05/2025 13:35:33	Hilo de Acumulados Creado
+14/05/2025 13:35:33	Termina Timer Inicial
+14/05/2025 13:35:33	B FIN
+14/05/2025 13:35:33	Auto Actualzar
+14/05/2025 13:35:33	Esperando siguiente ejeucion de autoactualizar
+14/05/2025 13:35:53	Inicia proceso gestion de hilos
+14/05/2025 13:35:53	Monitoreo de hilos
+14/05/2025 13:35:53	Ultima interaccion actualizada
+14/05/2025 13:35:53	Cargando configuracion actual de cada hilos
+14/05/2025 13:35:54	Termina carfa de configuracion de cada hilo
+14/05/2025 13:35:54	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:35:54	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:35:54	Termina hilo gestion de hilos
+14/05/2025 13:36:14	Inicia proceso gestion de hilos
+14/05/2025 13:36:14	Monitoreo de hilos
+14/05/2025 13:36:14	Ultima interaccion actualizada
+14/05/2025 13:36:14	Cargando configuracion actual de cada hilos
+14/05/2025 13:36:14	Termina carfa de configuracion de cada hilo
+14/05/2025 13:36:14	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:36:14	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:36:14	Termina hilo gestion de hilos
+14/05/2025 13:36:33	Inicinado actualizacion de conteo
+14/05/2025 13:36:33	Obteniendo informacion de conteo de: 2025-05-14
+14/05/2025 13:36:54	INICIA SINCRONIZACION DE CONTEO
+14/05/2025 13:44:08	********** INICIA APLICACION **********
+14/05/2025 13:44:08	A1
+14/05/2025 13:44:08	Esperando para iniciar 5 segundos
+14/05/2025 13:44:08	A2
+14/05/2025 13:44:08	A3
+14/05/2025 13:44:08	A4
+14/05/2025 13:44:08	T1
+14/05/2025 13:44:08	T2
+14/05/2025 13:44:08	A FIN
+14/05/2025 13:44:13	B1
+14/05/2025 13:44:13	B2
+14/05/2025 13:44:13	Creando hilos
+14/05/2025 13:44:13	Inicializando la configuracion
+14/05/2025 13:44:13	Validar el archivo de conexion TNSNAMES
+14/05/2025 13:44:13	Creando conexiones
+14/05/2025 13:44:13	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 13:44:13	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 13:44:13	Descargfar guardian
+14/05/2025 13:44:13	Tarea terminada
+14/05/2025 13:44:13	Descargando
+14/05/2025 13:44:14	Descargado
+14/05/2025 13:44:14	Guardian Iniciado
+14/05/2025 13:44:14	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:44:14	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:44:14	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:44:14	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:44:14	AutoActualizador iniciado
+14/05/2025 13:44:14	Conexiones creadas
+14/05/2025 13:44:14	Configuraciones iniciales cargadas
+14/05/2025 13:44:14	Creando Hilos
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Alertas Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Tickets Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Sincronizacion Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Hilo de Resurtido Creado
+14/05/2025 13:44:14	Hilo en cola
+14/05/2025 13:44:14	Hilo de Acumulados Creado
+14/05/2025 13:44:14	Termina Timer Inicial
+14/05/2025 13:44:14	B FIN
+14/05/2025 13:44:14	Auto Actualzar
+14/05/2025 13:44:14	Esperando siguiente ejeucion de autoactualizar
+14/05/2025 13:44:34	Inicia proceso gestion de hilos
+14/05/2025 13:44:34	Monitoreo de hilos
+14/05/2025 13:44:34	Ultima interaccion actualizada
+14/05/2025 13:44:34	Cargando configuracion actual de cada hilos
+14/05/2025 13:44:35	Termina carfa de configuracion de cada hilo
+14/05/2025 13:44:35	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:44:35	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:44:35	Termina hilo gestion de hilos
+14/05/2025 13:44:55	Inicia proceso gestion de hilos
+14/05/2025 13:44:55	Monitoreo de hilos
+14/05/2025 13:44:55	Ultima interaccion actualizada
+14/05/2025 13:44:55	Cargando configuracion actual de cada hilos
+14/05/2025 13:44:55	Termina carfa de configuracion de cada hilo
+14/05/2025 13:44:55	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:44:55	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:44:55	Termina hilo gestion de hilos
+14/05/2025 13:45:14	Inicinado actualizacion de conteo
+14/05/2025 13:45:14	Obteniendo informacion de conteo de: 2025-05-14
+14/05/2025 13:45:35	INICIA SINCRONIZACION DE CONTEO
+14/05/2025 13:57:03	********** INICIA APLICACION **********
+14/05/2025 13:57:03	A1
+14/05/2025 13:57:03	Esperando para iniciar 5 segundos
+14/05/2025 13:57:03	A2
+14/05/2025 13:57:03	A3
+14/05/2025 13:57:03	A4
+14/05/2025 13:57:03	T1
+14/05/2025 13:57:03	T2
+14/05/2025 13:57:03	A FIN
+14/05/2025 13:57:08	B1
+14/05/2025 13:57:08	B2
+14/05/2025 13:57:08	Creando hilos
+14/05/2025 13:57:08	Inicializando la configuracion
+14/05/2025 13:57:08	Validar el archivo de conexion TNSNAMES
+14/05/2025 13:57:08	Creando conexiones
+14/05/2025 13:57:08	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+14/05/2025 13:57:08	La tabla TJM_JSON_TEMP ya existe
+14/05/2025 13:57:08	Descargfar guardian
+14/05/2025 13:57:08	Tarea terminada
+14/05/2025 13:57:08	Descargando
+14/05/2025 13:57:09	Descargado
+14/05/2025 13:57:09	Guardian Iniciado
+14/05/2025 13:57:09	Error al descargar base  BINARIOS Cannot create file "F:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:57:09	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:57:09	Error al descargar base  MTTO Cannot create file "F:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+14/05/2025 13:57:09	No se encontro el archivo de configuracion de base de datos de firebird
+14/05/2025 13:57:09	AutoActualizador iniciado
+14/05/2025 13:57:09	Conexiones creadas
+14/05/2025 13:57:09	Configuraciones iniciales cargadas
+14/05/2025 13:57:09	Creando Hilos
+14/05/2025 13:57:09	Hilo en cola
+14/05/2025 13:57:09	Hilo de Alertas Creado
+14/05/2025 13:57:09	Hilo en cola
+14/05/2025 13:57:09	Hilo de Tickets Creado
+14/05/2025 13:57:09	Hilo en cola
+14/05/2025 13:57:09	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Sincronizacion Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Hilo de Resurtido Creado
+14/05/2025 13:57:10	Hilo en cola
+14/05/2025 13:57:10	Hilo de Acumulados Creado
+14/05/2025 13:57:10	Termina Timer Inicial
+14/05/2025 13:57:10	B FIN
+14/05/2025 13:57:10	Auto Actualzar
+14/05/2025 13:57:10	Esperando siguiente ejeucion de autoactualizar
+14/05/2025 13:57:23	Ocurrio un error al enviar la notificacion jarmich: Read timed out.
+14/05/2025 13:57:23	Ocurrio un error al enviar la notificacion jarmich: Read timed out.
+14/05/2025 13:57:24	Ocurrio un error al enviar la notificacion jarmich: Read timed out.
+14/05/2025 13:57:24	Ocurrio un error al enviar la notificacion jarmich: Read timed out.
+14/05/2025 13:57:30	Inicia proceso gestion de hilos
+14/05/2025 13:57:30	Monitoreo de hilos
+14/05/2025 13:57:30	Ultima interaccion actualizada
+14/05/2025 13:57:30	Cargando configuracion actual de cada hilos
+14/05/2025 13:57:30	Termina carfa de configuracion de cada hilo
+14/05/2025 13:57:30	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:57:30	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:57:30	Termina hilo gestion de hilos
+14/05/2025 13:57:45	Ocurrio un error al enviar la notificacion jarmich: Read timed out.
+14/05/2025 13:57:45	Ocurrio un error al enviar la notificacion jarmich: Read timed out.
+14/05/2025 13:57:50	Inicia proceso gestion de hilos
+14/05/2025 13:57:50	Monitoreo de hilos
+14/05/2025 13:57:50	Ultima interaccion actualizada
+14/05/2025 13:57:50	Cargando configuracion actual de cada hilos
+14/05/2025 13:57:51	Termina carfa de configuracion de cada hilo
+14/05/2025 13:57:51	Inicia ciclo procesamiento de cada hilo
+14/05/2025 13:57:51	Termina ciclo procesamiento de cada hilo
+14/05/2025 13:57:51	Termina hilo gestion de hilos
+14/05/2025 13:58:09	Inicinado actualizacion de conteo
+14/05/2025 13:58:09	Obteniendo informacion de conteo de: 2025-05-14
+14/05/2025 13:58:30	INICIA SINCRONIZACION DE CONTEO
+14/05/2025 14:02:11	Error la subir sincronizacion de conteo: intento 1 Socket Error # 10054
+Connection reset by peer.
+14/05/2025 14:04:03	Error la subir sincronizacion de conteo: intento 2 Socket Error # 10054
+Connection reset by peer.

@@ -1,0 +1,1922 @@
+17/04/2025 01:51:25	********** INICIA APLICACION **********
+17/04/2025 01:51:25	A1
+17/04/2025 01:51:25	Esperando para iniciar 60 segundos
+17/04/2025 01:51:25	A2
+17/04/2025 01:51:25	A3
+17/04/2025 01:51:25	A4
+17/04/2025 01:51:25	T1
+17/04/2025 01:51:25	T2
+17/04/2025 01:51:25	A FIN
+17/04/2025 01:52:25	B1
+17/04/2025 01:52:25	B2
+17/04/2025 01:52:25	Creando hilos
+17/04/2025 01:52:25	Inicializando la configuracion
+17/04/2025 01:52:25	Validar el archivo de conexion TNSNAMES
+17/04/2025 01:52:25	Creando conexiones
+17/04/2025 01:52:25	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 01:52:25	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 01:52:25	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 01:52:25	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 01:52:25	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 01:52:25	AutoActualizador iniciado
+17/04/2025 01:52:26	Conexiones creadas
+17/04/2025 01:52:26	Configuraciones iniciales cargadas
+17/04/2025 01:52:26	Creando Hilos
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Alertas Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Tickets Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Sincronizacion Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Hilo de Resurtido Creado
+17/04/2025 01:52:26	Hilo en cola
+17/04/2025 01:52:26	Hilo de Acumulados Creado
+17/04/2025 01:52:26	Termina Timer Inicial
+17/04/2025 01:52:26	B FIN
+17/04/2025 01:52:26	Auto Actualzar
+17/04/2025 01:52:26	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 01:52:46	Inicia proceso gestion de hilos
+17/04/2025 01:52:46	Monitoreo de hilos
+17/04/2025 01:52:46	Ultima interaccion actualizada
+17/04/2025 01:52:46	Cargando configuracion actual de cada hilos
+17/04/2025 01:52:46	Termina carfa de configuracion de cada hilo
+17/04/2025 01:52:46	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:52:46	Hilo Egresos
+17/04/2025 01:52:47	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:52:47	Termina hilo gestion de hilos
+17/04/2025 01:53:07	Inicia proceso gestion de hilos
+17/04/2025 01:53:07	Monitoreo de hilos
+17/04/2025 01:53:07	Ultima interaccion actualizada
+17/04/2025 01:53:07	Cargando configuracion actual de cada hilos
+17/04/2025 01:53:07	Termina carfa de configuracion de cada hilo
+17/04/2025 01:53:07	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:53:07	Hilo Egresos
+17/04/2025 01:53:07	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:53:07	Termina hilo gestion de hilos
+17/04/2025 01:53:26	Inicinado actualizacion de conteo
+17/04/2025 01:53:26	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 01:53:45	********** INICIA APLICACION **********
+17/04/2025 01:53:45	A1
+17/04/2025 01:53:45	Esperando para iniciar 60 segundos
+17/04/2025 01:53:45	A2
+17/04/2025 01:53:45	A3
+17/04/2025 01:53:45	A4
+17/04/2025 01:53:45	T1
+17/04/2025 01:53:45	T2
+17/04/2025 01:53:45	A FIN
+17/04/2025 01:54:45	B1
+17/04/2025 01:54:45	B2
+17/04/2025 01:54:45	Creando hilos
+17/04/2025 01:54:45	Inicializando la configuracion
+17/04/2025 01:54:45	Validar el archivo de conexion TNSNAMES
+17/04/2025 01:54:45	Creando conexiones
+17/04/2025 01:54:46	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 01:54:46	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 01:54:46	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 01:54:46	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 01:54:46	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 01:54:46	AutoActualizador iniciado
+17/04/2025 01:54:46	Conexiones creadas
+17/04/2025 01:54:46	Configuraciones iniciales cargadas
+17/04/2025 01:54:46	Creando Hilos
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Alertas Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Tickets Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Sincronizacion Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:46	Hilo en cola
+17/04/2025 01:54:46	Hilo de Acumulados Creado
+17/04/2025 01:54:47	Hilo de Resurtido Creado
+17/04/2025 01:54:47	Hilo en cola
+17/04/2025 01:54:47	Hilo de Acumulados Creado
+17/04/2025 01:54:47	Termina Timer Inicial
+17/04/2025 01:54:47	B FIN
+17/04/2025 01:54:47	Auto Actualzar
+17/04/2025 01:54:47	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 01:55:07	Inicia proceso gestion de hilos
+17/04/2025 01:55:07	Monitoreo de hilos
+17/04/2025 01:55:07	Ultima interaccion actualizada
+17/04/2025 01:55:07	Cargando configuracion actual de cada hilos
+17/04/2025 01:55:07	Termina carfa de configuracion de cada hilo
+17/04/2025 01:55:07	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:55:07	Hilo Egresos
+17/04/2025 01:55:07	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:55:07	Termina hilo gestion de hilos
+17/04/2025 01:56:20	********** INICIA APLICACION **********
+17/04/2025 01:56:20	A1
+17/04/2025 01:56:20	Esperando para iniciar 60 segundos
+17/04/2025 01:56:20	A2
+17/04/2025 01:56:20	A3
+17/04/2025 01:56:20	A4
+17/04/2025 01:56:20	T1
+17/04/2025 01:56:20	T2
+17/04/2025 01:56:20	A FIN
+17/04/2025 01:57:20	B1
+17/04/2025 01:57:20	B2
+17/04/2025 01:57:20	Creando hilos
+17/04/2025 01:57:20	Inicializando la configuracion
+17/04/2025 01:57:20	Validar el archivo de conexion TNSNAMES
+17/04/2025 01:57:20	Creando conexiones
+17/04/2025 01:57:21	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 01:57:21	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 01:57:21	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 01:57:21	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 01:57:21	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 01:57:21	AutoActualizador iniciado
+17/04/2025 01:57:21	Conexiones creadas
+17/04/2025 01:57:21	Configuraciones iniciales cargadas
+17/04/2025 01:57:21	Creando Hilos
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Alertas Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Tickets Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Sincronizacion Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Hilo de Resurtido Creado
+17/04/2025 01:57:21	Hilo en cola
+17/04/2025 01:57:21	Hilo de Acumulados Creado
+17/04/2025 01:57:21	Termina Timer Inicial
+17/04/2025 01:57:21	B FIN
+17/04/2025 01:57:21	Auto Actualzar
+17/04/2025 01:57:22	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 01:57:41	Inicia proceso gestion de hilos
+17/04/2025 01:57:41	Monitoreo de hilos
+17/04/2025 01:57:41	Ultima interaccion actualizada
+17/04/2025 01:57:42	Cargando configuracion actual de cada hilos
+17/04/2025 01:57:42	Termina carfa de configuracion de cada hilo
+17/04/2025 01:57:42	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:57:42	Hilo Egresos
+17/04/2025 01:57:42	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:57:42	Termina hilo gestion de hilos
+17/04/2025 01:58:02	Inicia proceso gestion de hilos
+17/04/2025 01:58:02	Monitoreo de hilos
+17/04/2025 01:58:02	Ultima interaccion actualizada
+17/04/2025 01:58:02	Cargando configuracion actual de cada hilos
+17/04/2025 01:58:03	Termina carfa de configuracion de cada hilo
+17/04/2025 01:58:03	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:58:03	Hilo Egresos
+17/04/2025 01:58:03	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:58:03	Termina hilo gestion de hilos
+17/04/2025 01:58:21	Inicinado actualizacion de conteo
+17/04/2025 01:58:21	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 01:58:42	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 01:58:42	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 01:58:42	ERROR: ERROR sin datos de sitio
+17/04/2025 01:58:42	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 01:58:42	Inicia proceso gestion de hilos
+17/04/2025 01:58:42	Monitoreo de hilos
+17/04/2025 01:58:42	Ultima interaccion actualizada
+17/04/2025 01:58:42	Cargando configuracion actual de cada hilos
+17/04/2025 01:58:43	Termina carfa de configuracion de cada hilo
+17/04/2025 01:58:43	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:58:43	Hilo Egresos
+17/04/2025 01:58:43	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:58:43	Termina hilo gestion de hilos
+17/04/2025 01:59:03	Inicia proceso gestion de hilos
+17/04/2025 01:59:03	Monitoreo de hilos
+17/04/2025 01:59:03	Ultima interaccion actualizada
+17/04/2025 01:59:03	Cargando configuracion actual de cada hilos
+17/04/2025 01:59:03	Termina carfa de configuracion de cada hilo
+17/04/2025 01:59:03	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:59:03	Hilo Egresos
+17/04/2025 01:59:03	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:59:03	Termina hilo gestion de hilos
+17/04/2025 01:59:23	Inicia proceso gestion de hilos
+17/04/2025 01:59:23	Monitoreo de hilos
+17/04/2025 01:59:23	Ultima interaccion actualizada
+17/04/2025 01:59:23	Cargando configuracion actual de cada hilos
+17/04/2025 01:59:24	Termina carfa de configuracion de cada hilo
+17/04/2025 01:59:24	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:59:24	Hilo Egresos
+17/04/2025 01:59:24	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:59:24	Termina hilo gestion de hilos
+17/04/2025 01:59:44	Inicia proceso gestion de hilos
+17/04/2025 01:59:44	Monitoreo de hilos
+17/04/2025 01:59:44	Ultima interaccion actualizada
+17/04/2025 01:59:44	Cargando configuracion actual de cada hilos
+17/04/2025 01:59:45	Termina carfa de configuracion de cada hilo
+17/04/2025 01:59:45	Inicia ciclo procesamiento de cada hilo
+17/04/2025 01:59:45	Hilo Egresos
+17/04/2025 01:59:45	Termina ciclo procesamiento de cada hilo
+17/04/2025 01:59:45	Termina hilo gestion de hilos
+17/04/2025 02:00:05	Inicia proceso gestion de hilos
+17/04/2025 02:00:05	Monitoreo de hilos
+17/04/2025 02:00:05	Ultima interaccion actualizada
+17/04/2025 02:00:05	Cargando configuracion actual de cada hilos
+17/04/2025 02:00:05	Termina carfa de configuracion de cada hilo
+17/04/2025 02:00:05	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:00:05	Hilo Egresos
+17/04/2025 02:00:05	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:00:05	Termina hilo gestion de hilos
+17/04/2025 02:00:25	Inicia proceso gestion de hilos
+17/04/2025 02:00:25	Monitoreo de hilos
+17/04/2025 02:00:25	Ultima interaccion actualizada
+17/04/2025 02:00:25	Cargando configuracion actual de cada hilos
+17/04/2025 02:00:26	Termina carfa de configuracion de cada hilo
+17/04/2025 02:00:26	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:00:26	Hilo Egresos
+17/04/2025 02:00:26	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:00:26	Termina hilo gestion de hilos
+17/04/2025 02:00:46	Inicia proceso gestion de hilos
+17/04/2025 02:00:46	Monitoreo de hilos
+17/04/2025 02:00:46	Ultima interaccion actualizada
+17/04/2025 02:00:46	Cargando configuracion actual de cada hilos
+17/04/2025 02:00:46	Termina carfa de configuracion de cada hilo
+17/04/2025 02:00:46	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:00:46	Hilo Egresos
+17/04/2025 02:00:46	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:00:46	Termina hilo gestion de hilos
+17/04/2025 02:01:06	Inicia proceso gestion de hilos
+17/04/2025 02:01:06	Monitoreo de hilos
+17/04/2025 02:01:06	Ultima interaccion actualizada
+17/04/2025 02:01:06	Cargando configuracion actual de cada hilos
+17/04/2025 02:01:07	Termina carfa de configuracion de cada hilo
+17/04/2025 02:01:07	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:01:07	Hilo Egresos
+17/04/2025 02:01:07	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:01:07	Termina hilo gestion de hilos
+17/04/2025 02:01:22	********** INICIA APLICACION **********
+17/04/2025 02:01:22	A1
+17/04/2025 02:01:22	Esperando para iniciar 60 segundos
+17/04/2025 02:01:22	A2
+17/04/2025 02:01:22	A3
+17/04/2025 02:01:22	A4
+17/04/2025 02:01:22	T1
+17/04/2025 02:01:22	T2
+17/04/2025 02:01:22	A FIN
+17/04/2025 02:02:22	B1
+17/04/2025 02:02:22	B2
+17/04/2025 02:02:22	Creando hilos
+17/04/2025 02:02:22	Inicializando la configuracion
+17/04/2025 02:02:22	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:02:22	Creando conexiones
+17/04/2025 02:02:22	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:02:22	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:02:22	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:02:22	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:02:22	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:02:22	AutoActualizador iniciado
+17/04/2025 02:02:22	Conexiones creadas
+17/04/2025 02:02:22	Configuraciones iniciales cargadas
+17/04/2025 02:02:22	Creando Hilos
+17/04/2025 02:02:22	Hilo en cola
+17/04/2025 02:02:22	Hilo de Alertas Creado
+17/04/2025 02:02:22	Hilo en cola
+17/04/2025 02:02:22	Hilo de Tickets Creado
+17/04/2025 02:02:22	Hilo en cola
+17/04/2025 02:02:22	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Sincronizacion Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Hilo de Resurtido Creado
+17/04/2025 02:02:23	Hilo en cola
+17/04/2025 02:02:23	Hilo de Acumulados Creado
+17/04/2025 02:02:23	Termina Timer Inicial
+17/04/2025 02:02:23	B FIN
+17/04/2025 02:02:23	Auto Actualzar
+17/04/2025 02:02:23	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:02:43	Inicia proceso gestion de hilos
+17/04/2025 02:02:43	Monitoreo de hilos
+17/04/2025 02:02:43	Ultima interaccion actualizada
+17/04/2025 02:02:43	Cargando configuracion actual de cada hilos
+17/04/2025 02:02:43	Termina carfa de configuracion de cada hilo
+17/04/2025 02:02:43	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:02:43	Hilo Egresos
+17/04/2025 02:02:43	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:02:43	Termina hilo gestion de hilos
+17/04/2025 02:03:03	Inicia proceso gestion de hilos
+17/04/2025 02:03:03	Monitoreo de hilos
+17/04/2025 02:03:04	Ultima interaccion actualizada
+17/04/2025 02:03:04	Cargando configuracion actual de cada hilos
+17/04/2025 02:03:04	Termina carfa de configuracion de cada hilo
+17/04/2025 02:03:04	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:03:04	Hilo Egresos
+17/04/2025 02:03:04	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:03:04	Termina hilo gestion de hilos
+17/04/2025 02:03:22	Inicinado actualizacion de conteo
+17/04/2025 02:03:22	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:03:43	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:03:43	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:03:44	ERROR: ERROR sin datos de sitio
+17/04/2025 02:03:44	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:03:44	Inicia proceso gestion de hilos
+17/04/2025 02:03:44	Monitoreo de hilos
+17/04/2025 02:03:44	Ultima interaccion actualizada
+17/04/2025 02:03:44	Cargando configuracion actual de cada hilos
+17/04/2025 02:03:44	Termina carfa de configuracion de cada hilo
+17/04/2025 02:03:44	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:03:44	Hilo Egresos
+17/04/2025 02:03:44	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:03:44	Termina hilo gestion de hilos
+17/04/2025 02:04:21	********** INICIA APLICACION **********
+17/04/2025 02:04:21	A1
+17/04/2025 02:04:21	Esperando para iniciar 5 segundos
+17/04/2025 02:04:21	A2
+17/04/2025 02:04:21	A3
+17/04/2025 02:04:21	A4
+17/04/2025 02:04:21	T1
+17/04/2025 02:04:21	T2
+17/04/2025 02:04:21	A FIN
+17/04/2025 02:04:26	B1
+17/04/2025 02:04:26	B2
+17/04/2025 02:04:26	Creando hilos
+17/04/2025 02:04:26	Inicializando la configuracion
+17/04/2025 02:04:26	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:04:26	Creando conexiones
+17/04/2025 02:04:26	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:04:26	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:04:26	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:04:26	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:04:26	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:04:26	AutoActualizador iniciado
+17/04/2025 02:04:26	Conexiones creadas
+17/04/2025 02:04:26	Configuraciones iniciales cargadas
+17/04/2025 02:04:26	Creando Hilos
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Alertas Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Tickets Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Sincronizacion Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Hilo de Resurtido Creado
+17/04/2025 02:04:27	Hilo en cola
+17/04/2025 02:04:27	Hilo de Acumulados Creado
+17/04/2025 02:04:27	Termina Timer Inicial
+17/04/2025 02:04:27	B FIN
+17/04/2025 02:04:27	Auto Actualzar
+17/04/2025 02:04:27	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:04:47	Inicia proceso gestion de hilos
+17/04/2025 02:04:47	Monitoreo de hilos
+17/04/2025 02:04:47	Ultima interaccion actualizada
+17/04/2025 02:04:47	Cargando configuracion actual de cada hilos
+17/04/2025 02:04:47	Termina carfa de configuracion de cada hilo
+17/04/2025 02:04:47	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:04:48	Hilo Egresos
+17/04/2025 02:04:48	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:04:48	Termina hilo gestion de hilos
+17/04/2025 02:05:08	Inicia proceso gestion de hilos
+17/04/2025 02:05:08	Monitoreo de hilos
+17/04/2025 02:05:08	Ultima interaccion actualizada
+17/04/2025 02:05:08	Cargando configuracion actual de cada hilos
+17/04/2025 02:05:08	Termina carfa de configuracion de cada hilo
+17/04/2025 02:05:08	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:05:08	Hilo Egresos
+17/04/2025 02:05:08	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:05:08	Termina hilo gestion de hilos
+17/04/2025 02:05:26	Inicinado actualizacion de conteo
+17/04/2025 02:05:27	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:05:48	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:05:48	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:05:48	ERROR: ERROR sin datos de sitio
+17/04/2025 02:05:48	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:05:48	Inicia proceso gestion de hilos
+17/04/2025 02:05:48	Monitoreo de hilos
+17/04/2025 02:05:48	Ultima interaccion actualizada
+17/04/2025 02:05:48	Cargando configuracion actual de cada hilos
+17/04/2025 02:05:48	Termina carfa de configuracion de cada hilo
+17/04/2025 02:05:48	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:05:48	Hilo Egresos
+17/04/2025 02:05:48	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:05:48	Termina hilo gestion de hilos
+17/04/2025 02:06:08	Inicia proceso gestion de hilos
+17/04/2025 02:06:08	Monitoreo de hilos
+17/04/2025 02:06:09	Ultima interaccion actualizada
+17/04/2025 02:06:09	Cargando configuracion actual de cada hilos
+17/04/2025 02:06:09	Termina carfa de configuracion de cada hilo
+17/04/2025 02:06:09	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:06:09	Hilo Egresos
+17/04/2025 02:06:09	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:06:09	Termina hilo gestion de hilos
+17/04/2025 02:06:29	Inicia proceso gestion de hilos
+17/04/2025 02:06:29	Monitoreo de hilos
+17/04/2025 02:06:29	Ultima interaccion actualizada
+17/04/2025 02:06:29	Cargando configuracion actual de cada hilos
+17/04/2025 02:06:29	Termina carfa de configuracion de cada hilo
+17/04/2025 02:06:29	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:06:29	Hilo Egresos
+17/04/2025 02:06:29	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:06:29	Termina hilo gestion de hilos
+17/04/2025 02:06:49	Inicia proceso gestion de hilos
+17/04/2025 02:06:49	Monitoreo de hilos
+17/04/2025 02:06:49	Ultima interaccion actualizada
+17/04/2025 02:06:49	Cargando configuracion actual de cada hilos
+17/04/2025 02:06:50	Termina carfa de configuracion de cada hilo
+17/04/2025 02:06:50	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:06:50	Hilo Egresos
+17/04/2025 02:06:50	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:06:50	Termina hilo gestion de hilos
+17/04/2025 02:07:10	Inicia proceso gestion de hilos
+17/04/2025 02:07:10	Monitoreo de hilos
+17/04/2025 02:07:10	Ultima interaccion actualizada
+17/04/2025 02:07:10	Cargando configuracion actual de cada hilos
+17/04/2025 02:07:10	Termina carfa de configuracion de cada hilo
+17/04/2025 02:07:10	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:07:10	Hilo Egresos
+17/04/2025 02:07:10	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:07:10	Termina hilo gestion de hilos
+17/04/2025 02:07:30	Inicia proceso gestion de hilos
+17/04/2025 02:07:30	Monitoreo de hilos
+17/04/2025 02:07:30	Ultima interaccion actualizada
+17/04/2025 02:07:30	Cargando configuracion actual de cada hilos
+17/04/2025 02:07:31	Termina carfa de configuracion de cada hilo
+17/04/2025 02:07:31	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:07:31	Hilo Egresos
+17/04/2025 02:07:31	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:07:31	Termina hilo gestion de hilos
+17/04/2025 02:07:51	Inicia proceso gestion de hilos
+17/04/2025 02:07:51	Monitoreo de hilos
+17/04/2025 02:07:51	Ultima interaccion actualizada
+17/04/2025 02:07:51	Cargando configuracion actual de cada hilos
+17/04/2025 02:07:51	Termina carfa de configuracion de cada hilo
+17/04/2025 02:07:51	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:07:51	Hilo Egresos
+17/04/2025 02:07:51	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:07:51	Termina hilo gestion de hilos
+17/04/2025 02:08:11	Inicia proceso gestion de hilos
+17/04/2025 02:08:11	Monitoreo de hilos
+17/04/2025 02:08:11	Ultima interaccion actualizada
+17/04/2025 02:08:11	Cargando configuracion actual de cada hilos
+17/04/2025 02:08:12	Termina carfa de configuracion de cada hilo
+17/04/2025 02:08:12	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:08:12	Hilo Egresos
+17/04/2025 02:08:12	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:08:12	Termina hilo gestion de hilos
+17/04/2025 02:08:32	Inicia proceso gestion de hilos
+17/04/2025 02:08:32	Monitoreo de hilos
+17/04/2025 02:08:32	Ultima interaccion actualizada
+17/04/2025 02:08:32	Cargando configuracion actual de cada hilos
+17/04/2025 02:08:32	Termina carfa de configuracion de cada hilo
+17/04/2025 02:08:32	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:08:32	Hilo Egresos
+17/04/2025 02:08:32	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:08:32	Termina hilo gestion de hilos
+17/04/2025 02:08:52	Inicia proceso gestion de hilos
+17/04/2025 02:08:52	Monitoreo de hilos
+17/04/2025 02:08:52	Ultima interaccion actualizada
+17/04/2025 02:08:52	Cargando configuracion actual de cada hilos
+17/04/2025 02:08:53	Termina carfa de configuracion de cada hilo
+17/04/2025 02:08:53	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:08:53	Hilo Egresos
+17/04/2025 02:08:53	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:08:53	Termina hilo gestion de hilos
+17/04/2025 02:09:13	Inicia proceso gestion de hilos
+17/04/2025 02:09:13	Monitoreo de hilos
+17/04/2025 02:09:13	Ultima interaccion actualizada
+17/04/2025 02:09:13	Cargando configuracion actual de cada hilos
+17/04/2025 02:09:13	Termina carfa de configuracion de cada hilo
+17/04/2025 02:09:13	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:09:13	Hilo Egresos
+17/04/2025 02:09:13	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:09:13	Termina hilo gestion de hilos
+17/04/2025 02:09:26	Validacion de version
+17/04/2025 02:09:26	No hay versiones nuevas
+17/04/2025 02:09:33	Inicia proceso gestion de hilos
+17/04/2025 02:09:33	Monitoreo de hilos
+17/04/2025 02:09:33	Ultima interaccion actualizada
+17/04/2025 02:09:33	Cargando configuracion actual de cada hilos
+17/04/2025 02:09:34	Termina carfa de configuracion de cada hilo
+17/04/2025 02:09:34	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:09:34	Hilo Egresos
+17/04/2025 02:09:34	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:09:34	Termina hilo gestion de hilos
+17/04/2025 02:09:54	Inicia proceso gestion de hilos
+17/04/2025 02:09:54	Monitoreo de hilos
+17/04/2025 02:09:54	Ultima interaccion actualizada
+17/04/2025 02:09:54	Cargando configuracion actual de cada hilos
+17/04/2025 02:09:54	Termina carfa de configuracion de cada hilo
+17/04/2025 02:09:54	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:09:54	Hilo Egresos
+17/04/2025 02:09:54	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:09:54	Termina hilo gestion de hilos
+17/04/2025 02:10:14	Inicia proceso gestion de hilos
+17/04/2025 02:10:14	Monitoreo de hilos
+17/04/2025 02:10:14	Ultima interaccion actualizada
+17/04/2025 02:10:14	Cargando configuracion actual de cada hilos
+17/04/2025 02:10:15	Termina carfa de configuracion de cada hilo
+17/04/2025 02:10:15	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:10:15	Hilo Egresos
+17/04/2025 02:10:15	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:10:15	Termina hilo gestion de hilos
+17/04/2025 02:10:35	Inicia proceso gestion de hilos
+17/04/2025 02:10:35	Monitoreo de hilos
+17/04/2025 02:10:35	Ultima interaccion actualizada
+17/04/2025 02:10:35	Cargando configuracion actual de cada hilos
+17/04/2025 02:10:35	Termina carfa de configuracion de cada hilo
+17/04/2025 02:10:35	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:10:35	Hilo Egresos
+17/04/2025 02:10:35	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:10:35	Termina hilo gestion de hilos
+17/04/2025 02:10:55	Inicia proceso gestion de hilos
+17/04/2025 02:10:55	Monitoreo de hilos
+17/04/2025 02:10:55	Ultima interaccion actualizada
+17/04/2025 02:10:55	Cargando configuracion actual de cada hilos
+17/04/2025 02:10:56	Termina carfa de configuracion de cada hilo
+17/04/2025 02:10:56	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:10:56	Hilo Egresos
+17/04/2025 02:10:56	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:10:56	Termina hilo gestion de hilos
+17/04/2025 02:11:04	********** INICIA APLICACION **********
+17/04/2025 02:11:04	A1
+17/04/2025 02:11:04	Esperando para iniciar 5 segundos
+17/04/2025 02:11:04	A2
+17/04/2025 02:11:04	A3
+17/04/2025 02:11:04	A4
+17/04/2025 02:11:04	T1
+17/04/2025 02:11:04	T2
+17/04/2025 02:11:04	A FIN
+17/04/2025 02:11:09	B1
+17/04/2025 02:11:09	B2
+17/04/2025 02:11:09	Creando hilos
+17/04/2025 02:11:09	Inicializando la configuracion
+17/04/2025 02:11:09	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:11:09	Creando conexiones
+17/04/2025 02:11:09	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:11:09	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:11:09	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:11:09	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:11:09	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:11:09	AutoActualizador iniciado
+17/04/2025 02:11:09	Conexiones creadas
+17/04/2025 02:11:09	Configuraciones iniciales cargadas
+17/04/2025 02:11:09	Creando Hilos
+17/04/2025 02:11:09	Hilo en cola
+17/04/2025 02:11:09	Hilo de Alertas Creado
+17/04/2025 02:11:09	Hilo en cola
+17/04/2025 02:11:09	Hilo de Tickets Creado
+17/04/2025 02:11:09	Hilo en cola
+17/04/2025 02:11:09	Hilo de Acumulados Creado
+17/04/2025 02:11:09	Hilo en cola
+17/04/2025 02:11:09	Hilo de Sincronizacion Creado
+17/04/2025 02:11:09	Hilo en cola
+17/04/2025 02:11:09	Hilo de Acumulados Creado
+17/04/2025 02:11:09	Hilo en cola
+17/04/2025 02:11:09	Hilo de Acumulados Creado
+17/04/2025 02:11:09	Hilo en cola
+17/04/2025 02:11:09	Hilo de Acumulados Creado
+17/04/2025 02:11:10	Hilo en cola
+17/04/2025 02:11:10	Hilo de Acumulados Creado
+17/04/2025 02:11:10	Hilo en cola
+17/04/2025 02:11:10	Hilo de Acumulados Creado
+17/04/2025 02:11:10	Hilo en cola
+17/04/2025 02:11:10	Hilo de Acumulados Creado
+17/04/2025 02:11:10	Hilo en cola
+17/04/2025 02:11:10	Hilo de Acumulados Creado
+17/04/2025 02:11:10	Hilo en cola
+17/04/2025 02:11:10	Hilo de Acumulados Creado
+17/04/2025 02:11:10	Hilo de Resurtido Creado
+17/04/2025 02:11:10	Hilo en cola
+17/04/2025 02:11:10	Hilo de Acumulados Creado
+17/04/2025 02:11:10	Termina Timer Inicial
+17/04/2025 02:11:10	B FIN
+17/04/2025 02:11:10	Auto Actualzar
+17/04/2025 02:11:10	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:11:30	Inicia proceso gestion de hilos
+17/04/2025 02:11:30	Monitoreo de hilos
+17/04/2025 02:11:30	Ultima interaccion actualizada
+17/04/2025 02:11:30	Cargando configuracion actual de cada hilos
+17/04/2025 02:11:30	Termina carfa de configuracion de cada hilo
+17/04/2025 02:11:30	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:11:30	Hilo Egresos
+17/04/2025 02:11:30	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:11:30	Termina hilo gestion de hilos
+17/04/2025 02:19:54	Inicia proceso gestion de hilos
+17/04/2025 02:19:54	Monitoreo de hilos
+17/04/2025 02:19:54	Ultima interaccion actualizada
+17/04/2025 02:19:54	Cargando configuracion actual de cada hilos
+17/04/2025 02:19:56	Termina carfa de configuracion de cada hilo
+17/04/2025 02:19:56	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:19:56	Hilo Egresos
+17/04/2025 02:19:56	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:19:56	Termina hilo gestion de hilos
+17/04/2025 02:19:56	Inicinado actualizacion de conteo
+17/04/2025 02:19:56	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:20:30	********** INICIA APLICACION **********
+17/04/2025 02:20:30	A1
+17/04/2025 02:20:30	Esperando para iniciar 5 segundos
+17/04/2025 02:20:30	A2
+17/04/2025 02:20:30	A3
+17/04/2025 02:20:30	A4
+17/04/2025 02:20:31	T1
+17/04/2025 02:20:31	T2
+17/04/2025 02:20:31	A FIN
+17/04/2025 02:20:35	B1
+17/04/2025 02:20:35	B2
+17/04/2025 02:20:35	Creando hilos
+17/04/2025 02:20:35	Inicializando la configuracion
+17/04/2025 02:20:35	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:20:35	Creando conexiones
+17/04/2025 02:20:36	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:20:36	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:20:36	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:20:36	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:20:36	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:20:36	AutoActualizador iniciado
+17/04/2025 02:20:36	Conexiones creadas
+17/04/2025 02:20:36	Configuraciones iniciales cargadas
+17/04/2025 02:20:36	Creando Hilos
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Alertas Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Tickets Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Acumulados Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Sincronizacion Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Acumulados Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Acumulados Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Acumulados Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Acumulados Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Acumulados Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:36	Hilo de Acumulados Creado
+17/04/2025 02:20:36	Hilo en cola
+17/04/2025 02:20:37	Hilo de Acumulados Creado
+17/04/2025 02:20:37	Hilo en cola
+17/04/2025 02:20:37	Hilo de Acumulados Creado
+17/04/2025 02:20:37	Hilo de Resurtido Creado
+17/04/2025 02:20:37	Hilo en cola
+17/04/2025 02:20:37	Hilo de Acumulados Creado
+17/04/2025 02:20:37	Termina Timer Inicial
+17/04/2025 02:20:37	B FIN
+17/04/2025 02:20:37	Auto Actualzar
+17/04/2025 02:20:37	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:20:57	Inicia proceso gestion de hilos
+17/04/2025 02:20:57	Monitoreo de hilos
+17/04/2025 02:20:57	Ultima interaccion actualizada
+17/04/2025 02:20:57	Cargando configuracion actual de cada hilos
+17/04/2025 02:20:57	Termina carfa de configuracion de cada hilo
+17/04/2025 02:20:57	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:20:57	Hilo Egresos
+17/04/2025 02:20:57	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:20:57	Termina hilo gestion de hilos
+17/04/2025 02:21:17	Inicia proceso gestion de hilos
+17/04/2025 02:21:17	Monitoreo de hilos
+17/04/2025 02:21:17	Ultima interaccion actualizada
+17/04/2025 02:21:17	Cargando configuracion actual de cada hilos
+17/04/2025 02:21:18	Termina carfa de configuracion de cada hilo
+17/04/2025 02:21:18	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:21:18	Hilo Egresos
+17/04/2025 02:21:18	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:21:18	Termina hilo gestion de hilos
+17/04/2025 02:21:36	Inicinado actualizacion de conteo
+17/04/2025 02:21:36	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:21:57	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:21:57	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:21:57	ERROR: ERROR sin datos de sitio
+17/04/2025 02:21:57	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:21:57	Inicia proceso gestion de hilos
+17/04/2025 02:21:58	Monitoreo de hilos
+17/04/2025 02:21:58	Ultima interaccion actualizada
+17/04/2025 02:21:58	Cargando configuracion actual de cada hilos
+17/04/2025 02:21:58	Termina carfa de configuracion de cada hilo
+17/04/2025 02:21:58	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:21:58	Hilo Egresos
+17/04/2025 02:21:58	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:21:58	Termina hilo gestion de hilos
+17/04/2025 02:22:18	Inicia proceso gestion de hilos
+17/04/2025 02:22:18	Monitoreo de hilos
+17/04/2025 02:22:18	Ultima interaccion actualizada
+17/04/2025 02:22:18	Cargando configuracion actual de cada hilos
+17/04/2025 02:22:18	Termina carfa de configuracion de cada hilo
+17/04/2025 02:22:18	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:22:18	Hilo Egresos
+17/04/2025 02:22:18	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:22:19	Termina hilo gestion de hilos
+17/04/2025 02:22:38	Inicia proceso gestion de hilos
+17/04/2025 02:22:39	Monitoreo de hilos
+17/04/2025 02:22:39	Ultima interaccion actualizada
+17/04/2025 02:22:39	Cargando configuracion actual de cada hilos
+17/04/2025 02:22:39	Termina carfa de configuracion de cada hilo
+17/04/2025 02:22:39	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:22:39	Hilo Egresos
+17/04/2025 02:22:39	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:22:39	Termina hilo gestion de hilos
+17/04/2025 02:22:59	Inicia proceso gestion de hilos
+17/04/2025 02:22:59	Monitoreo de hilos
+17/04/2025 02:22:59	Ultima interaccion actualizada
+17/04/2025 02:22:59	Cargando configuracion actual de cada hilos
+17/04/2025 02:23:00	Termina carfa de configuracion de cada hilo
+17/04/2025 02:23:00	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:23:00	Hilo Egresos
+17/04/2025 02:23:00	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:23:00	Termina hilo gestion de hilos
+17/04/2025 02:23:20	Inicia proceso gestion de hilos
+17/04/2025 02:23:20	Monitoreo de hilos
+17/04/2025 02:23:20	Ultima interaccion actualizada
+17/04/2025 02:23:20	Cargando configuracion actual de cada hilos
+17/04/2025 02:23:20	Termina carfa de configuracion de cada hilo
+17/04/2025 02:23:20	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:23:20	Hilo Egresos
+17/04/2025 02:23:20	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:23:20	Termina hilo gestion de hilos
+17/04/2025 02:23:32	********** INICIA APLICACION **********
+17/04/2025 02:23:32	A1
+17/04/2025 02:23:33	Esperando para iniciar 5 segundos
+17/04/2025 02:23:33	A2
+17/04/2025 02:23:33	A3
+17/04/2025 02:23:33	A4
+17/04/2025 02:23:33	T1
+17/04/2025 02:23:33	T2
+17/04/2025 02:23:33	A FIN
+17/04/2025 02:23:37	B1
+17/04/2025 02:23:37	B2
+17/04/2025 02:23:37	Creando hilos
+17/04/2025 02:23:38	Inicializando la configuracion
+17/04/2025 02:23:38	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:23:38	Creando conexiones
+17/04/2025 02:23:38	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:23:38	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:23:38	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:23:38	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:23:38	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:23:38	AutoActualizador iniciado
+17/04/2025 02:23:38	Conexiones creadas
+17/04/2025 02:23:38	Configuraciones iniciales cargadas
+17/04/2025 02:23:38	Creando Hilos
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Alertas Creado
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Tickets Creado
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Acumulados Creado
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Sincronizacion Creado
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Acumulados Creado
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Acumulados Creado
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Acumulados Creado
+17/04/2025 02:23:38	Hilo en cola
+17/04/2025 02:23:38	Hilo de Acumulados Creado
+17/04/2025 02:23:39	Hilo en cola
+17/04/2025 02:23:39	Hilo de Acumulados Creado
+17/04/2025 02:23:39	Hilo en cola
+17/04/2025 02:23:39	Hilo de Acumulados Creado
+17/04/2025 02:23:39	Hilo en cola
+17/04/2025 02:23:39	Hilo de Acumulados Creado
+17/04/2025 02:23:39	Hilo en cola
+17/04/2025 02:23:39	Hilo de Acumulados Creado
+17/04/2025 02:23:39	Hilo de Resurtido Creado
+17/04/2025 02:23:39	Hilo en cola
+17/04/2025 02:23:39	Hilo de Acumulados Creado
+17/04/2025 02:23:39	Termina Timer Inicial
+17/04/2025 02:23:39	B FIN
+17/04/2025 02:23:39	Auto Actualzar
+17/04/2025 02:23:39	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:23:59	Inicia proceso gestion de hilos
+17/04/2025 02:23:59	Monitoreo de hilos
+17/04/2025 02:23:59	Ultima interaccion actualizada
+17/04/2025 02:23:59	Cargando configuracion actual de cada hilos
+17/04/2025 02:23:59	Termina carfa de configuracion de cada hilo
+17/04/2025 02:23:59	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:23:59	Hilo Egresos
+17/04/2025 02:23:59	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:23:59	Termina hilo gestion de hilos
+17/04/2025 02:24:19	Inicia proceso gestion de hilos
+17/04/2025 02:24:19	Monitoreo de hilos
+17/04/2025 02:24:19	Ultima interaccion actualizada
+17/04/2025 02:24:19	Cargando configuracion actual de cada hilos
+17/04/2025 02:24:20	Termina carfa de configuracion de cada hilo
+17/04/2025 02:24:20	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:24:20	Hilo Egresos
+17/04/2025 02:24:20	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:24:20	Termina hilo gestion de hilos
+17/04/2025 02:24:38	Inicinado actualizacion de conteo
+17/04/2025 02:24:38	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:24:59	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:24:59	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:24:59	ERROR: ERROR sin datos de sitio
+17/04/2025 02:24:59	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:25:00	Inicia proceso gestion de hilos
+17/04/2025 02:25:00	Monitoreo de hilos
+17/04/2025 02:25:00	Ultima interaccion actualizada
+17/04/2025 02:25:00	Cargando configuracion actual de cada hilos
+17/04/2025 02:25:00	Termina carfa de configuracion de cada hilo
+17/04/2025 02:25:00	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:25:00	Hilo Egresos
+17/04/2025 02:25:00	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:25:00	Termina hilo gestion de hilos
+17/04/2025 02:25:20	Inicia proceso gestion de hilos
+17/04/2025 02:25:20	Monitoreo de hilos
+17/04/2025 02:25:20	Ultima interaccion actualizada
+17/04/2025 02:25:20	Cargando configuracion actual de cada hilos
+17/04/2025 02:25:21	Termina carfa de configuracion de cada hilo
+17/04/2025 02:25:21	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:25:21	Hilo Egresos
+17/04/2025 02:25:21	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:25:21	Termina hilo gestion de hilos
+17/04/2025 02:25:41	Inicia proceso gestion de hilos
+17/04/2025 02:25:41	Monitoreo de hilos
+17/04/2025 02:25:41	Ultima interaccion actualizada
+17/04/2025 02:25:41	Cargando configuracion actual de cada hilos
+17/04/2025 02:25:41	Termina carfa de configuracion de cada hilo
+17/04/2025 02:25:41	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:25:41	Hilo Egresos
+17/04/2025 02:25:41	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:25:41	Termina hilo gestion de hilos
+17/04/2025 02:26:01	Inicia proceso gestion de hilos
+17/04/2025 02:26:01	Monitoreo de hilos
+17/04/2025 02:26:01	Ultima interaccion actualizada
+17/04/2025 02:26:01	Cargando configuracion actual de cada hilos
+17/04/2025 02:26:02	Termina carfa de configuracion de cada hilo
+17/04/2025 02:26:02	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:26:02	Hilo Egresos
+17/04/2025 02:26:02	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:26:02	Termina hilo gestion de hilos
+17/04/2025 02:26:22	Inicia proceso gestion de hilos
+17/04/2025 02:26:22	Monitoreo de hilos
+17/04/2025 02:26:22	Ultima interaccion actualizada
+17/04/2025 02:26:22	Cargando configuracion actual de cada hilos
+17/04/2025 02:26:22	Termina carfa de configuracion de cada hilo
+17/04/2025 02:26:22	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:26:22	Hilo Egresos
+17/04/2025 02:26:22	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:26:22	Termina hilo gestion de hilos
+17/04/2025 02:26:42	Inicia proceso gestion de hilos
+17/04/2025 02:26:42	Monitoreo de hilos
+17/04/2025 02:26:42	Ultima interaccion actualizada
+17/04/2025 02:26:42	Cargando configuracion actual de cada hilos
+17/04/2025 02:26:43	Termina carfa de configuracion de cada hilo
+17/04/2025 02:26:43	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:26:43	Hilo Egresos
+17/04/2025 02:26:43	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:26:43	Termina hilo gestion de hilos
+17/04/2025 02:27:03	Inicia proceso gestion de hilos
+17/04/2025 02:27:03	Monitoreo de hilos
+17/04/2025 02:27:03	Ultima interaccion actualizada
+17/04/2025 02:27:03	Cargando configuracion actual de cada hilos
+17/04/2025 02:27:03	Termina carfa de configuracion de cada hilo
+17/04/2025 02:27:03	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:27:03	Hilo Egresos
+17/04/2025 02:27:03	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:27:03	Termina hilo gestion de hilos
+17/04/2025 02:27:23	Inicia proceso gestion de hilos
+17/04/2025 02:27:23	Monitoreo de hilos
+17/04/2025 02:27:23	Ultima interaccion actualizada
+17/04/2025 02:27:23	Cargando configuracion actual de cada hilos
+17/04/2025 02:27:24	Termina carfa de configuracion de cada hilo
+17/04/2025 02:27:24	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:27:24	Hilo Egresos
+17/04/2025 02:27:24	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:27:24	Termina hilo gestion de hilos
+17/04/2025 02:27:44	Inicia proceso gestion de hilos
+17/04/2025 02:27:44	Monitoreo de hilos
+17/04/2025 02:27:44	Ultima interaccion actualizada
+17/04/2025 02:27:44	Cargando configuracion actual de cada hilos
+17/04/2025 02:27:44	Termina carfa de configuracion de cada hilo
+17/04/2025 02:27:44	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:27:44	Hilo Egresos
+17/04/2025 02:27:44	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:27:44	Termina hilo gestion de hilos
+17/04/2025 02:28:04	Inicia proceso gestion de hilos
+17/04/2025 02:28:04	Monitoreo de hilos
+17/04/2025 02:28:04	Ultima interaccion actualizada
+17/04/2025 02:28:04	Cargando configuracion actual de cada hilos
+17/04/2025 02:28:05	Termina carfa de configuracion de cada hilo
+17/04/2025 02:28:05	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:28:05	Hilo Egresos
+17/04/2025 02:28:05	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:28:05	Termina hilo gestion de hilos
+17/04/2025 02:28:25	Inicia proceso gestion de hilos
+17/04/2025 02:28:25	Monitoreo de hilos
+17/04/2025 02:28:25	Ultima interaccion actualizada
+17/04/2025 02:28:25	Cargando configuracion actual de cada hilos
+17/04/2025 02:28:25	Termina carfa de configuracion de cada hilo
+17/04/2025 02:28:25	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:28:25	Hilo Egresos
+17/04/2025 02:28:25	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:28:25	Termina hilo gestion de hilos
+17/04/2025 02:28:38	Validacion de version
+17/04/2025 02:28:38	No hay versiones nuevas
+17/04/2025 02:28:45	Inicia proceso gestion de hilos
+17/04/2025 02:28:45	Monitoreo de hilos
+17/04/2025 02:28:45	Ultima interaccion actualizada
+17/04/2025 02:28:45	Cargando configuracion actual de cada hilos
+17/04/2025 02:28:46	Termina carfa de configuracion de cada hilo
+17/04/2025 02:28:46	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:28:46	Hilo Egresos
+17/04/2025 02:28:46	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:28:46	Termina hilo gestion de hilos
+17/04/2025 02:29:06	Inicia proceso gestion de hilos
+17/04/2025 02:29:06	Monitoreo de hilos
+17/04/2025 02:29:06	Ultima interaccion actualizada
+17/04/2025 02:29:06	Cargando configuracion actual de cada hilos
+17/04/2025 02:29:06	Termina carfa de configuracion de cada hilo
+17/04/2025 02:29:06	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:29:06	Hilo Egresos
+17/04/2025 02:29:06	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:29:06	Termina hilo gestion de hilos
+17/04/2025 02:29:20	********** INICIA APLICACION **********
+17/04/2025 02:29:20	A1
+17/04/2025 02:29:20	Esperando para iniciar 5 segundos
+17/04/2025 02:29:20	A2
+17/04/2025 02:29:20	A3
+17/04/2025 02:29:21	A4
+17/04/2025 02:29:21	T1
+17/04/2025 02:29:21	T2
+17/04/2025 02:29:21	A FIN
+17/04/2025 02:29:25	B1
+17/04/2025 02:29:25	B2
+17/04/2025 02:29:25	Creando hilos
+17/04/2025 02:29:25	Inicializando la configuracion
+17/04/2025 02:29:25	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:29:25	Creando conexiones
+17/04/2025 02:29:26	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:29:26	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:29:26	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:29:26	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:29:26	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:29:26	AutoActualizador iniciado
+17/04/2025 02:29:26	Conexiones creadas
+17/04/2025 02:29:26	Configuraciones iniciales cargadas
+17/04/2025 02:29:26	Creando Hilos
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Alertas Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Tickets Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Sincronizacion Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:26	Hilo en cola
+17/04/2025 02:29:26	Hilo de Acumulados Creado
+17/04/2025 02:29:27	Hilo de Resurtido Creado
+17/04/2025 02:29:27	Hilo en cola
+17/04/2025 02:29:27	Hilo de Acumulados Creado
+17/04/2025 02:29:27	Termina Timer Inicial
+17/04/2025 02:29:27	B FIN
+17/04/2025 02:29:27	Auto Actualzar
+17/04/2025 02:29:27	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:29:47	Inicia proceso gestion de hilos
+17/04/2025 02:29:47	Monitoreo de hilos
+17/04/2025 02:29:47	Ultima interaccion actualizada
+17/04/2025 02:29:47	Cargando configuracion actual de cada hilos
+17/04/2025 02:29:47	Termina carfa de configuracion de cada hilo
+17/04/2025 02:29:47	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:29:47	Hilo Egresos
+17/04/2025 02:29:47	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:29:47	Termina hilo gestion de hilos
+17/04/2025 02:30:07	Inicia proceso gestion de hilos
+17/04/2025 02:30:07	Monitoreo de hilos
+17/04/2025 02:30:07	Ultima interaccion actualizada
+17/04/2025 02:30:07	Cargando configuracion actual de cada hilos
+17/04/2025 02:30:08	Termina carfa de configuracion de cada hilo
+17/04/2025 02:30:08	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:30:08	Hilo Egresos
+17/04/2025 02:30:08	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:30:08	Termina hilo gestion de hilos
+17/04/2025 02:30:26	Inicinado actualizacion de conteo
+17/04/2025 02:30:26	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:30:47	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:30:47	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:30:47	ERROR: ERROR sin datos de sitio
+17/04/2025 02:30:47	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:30:47	Inicia proceso gestion de hilos
+17/04/2025 02:30:48	Monitoreo de hilos
+17/04/2025 02:30:48	Ultima interaccion actualizada
+17/04/2025 02:30:48	Cargando configuracion actual de cada hilos
+17/04/2025 02:30:48	Termina carfa de configuracion de cada hilo
+17/04/2025 02:30:48	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:30:48	Hilo Egresos
+17/04/2025 02:30:48	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:30:48	Termina hilo gestion de hilos
+17/04/2025 02:31:08	Inicia proceso gestion de hilos
+17/04/2025 02:31:08	Monitoreo de hilos
+17/04/2025 02:31:08	Ultima interaccion actualizada
+17/04/2025 02:31:08	Cargando configuracion actual de cada hilos
+17/04/2025 02:31:08	Termina carfa de configuracion de cada hilo
+17/04/2025 02:31:08	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:31:08	Hilo Egresos
+17/04/2025 02:31:08	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:31:08	Termina hilo gestion de hilos
+17/04/2025 02:31:28	Inicia proceso gestion de hilos
+17/04/2025 02:31:28	Monitoreo de hilos
+17/04/2025 02:31:28	Ultima interaccion actualizada
+17/04/2025 02:31:29	Cargando configuracion actual de cada hilos
+17/04/2025 02:31:29	Termina carfa de configuracion de cada hilo
+17/04/2025 02:31:29	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:31:29	Hilo Egresos
+17/04/2025 02:31:29	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:31:29	Termina hilo gestion de hilos
+17/04/2025 02:31:49	Inicia proceso gestion de hilos
+17/04/2025 02:31:49	Monitoreo de hilos
+17/04/2025 02:31:49	Ultima interaccion actualizada
+17/04/2025 02:31:49	Cargando configuracion actual de cada hilos
+17/04/2025 02:31:49	Termina carfa de configuracion de cada hilo
+17/04/2025 02:31:49	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:31:49	Hilo Egresos
+17/04/2025 02:31:49	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:31:49	Termina hilo gestion de hilos
+17/04/2025 02:32:09	Inicia proceso gestion de hilos
+17/04/2025 02:32:09	Monitoreo de hilos
+17/04/2025 02:32:09	Ultima interaccion actualizada
+17/04/2025 02:32:09	Cargando configuracion actual de cada hilos
+17/04/2025 02:32:10	Termina carfa de configuracion de cada hilo
+17/04/2025 02:32:10	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:32:10	Hilo Egresos
+17/04/2025 02:32:10	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:32:10	Termina hilo gestion de hilos
+17/04/2025 02:32:31	********** INICIA APLICACION **********
+17/04/2025 02:32:31	A1
+17/04/2025 02:32:31	Esperando para iniciar 5 segundos
+17/04/2025 02:32:31	A2
+17/04/2025 02:32:31	A3
+17/04/2025 02:32:31	A4
+17/04/2025 02:32:31	T1
+17/04/2025 02:32:31	T2
+17/04/2025 02:32:31	A FIN
+17/04/2025 02:32:36	B1
+17/04/2025 02:32:36	B2
+17/04/2025 02:32:36	Creando hilos
+17/04/2025 02:32:36	Inicializando la configuracion
+17/04/2025 02:32:36	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:32:36	Creando conexiones
+17/04/2025 02:32:36	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:32:36	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:32:36	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:32:36	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:32:36	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:32:36	AutoActualizador iniciado
+17/04/2025 02:32:36	Conexiones creadas
+17/04/2025 02:32:36	Configuraciones iniciales cargadas
+17/04/2025 02:32:37	Creando Hilos
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Alertas Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Tickets Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Sincronizacion Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Hilo de Resurtido Creado
+17/04/2025 02:32:37	Hilo en cola
+17/04/2025 02:32:37	Hilo de Acumulados Creado
+17/04/2025 02:32:37	Termina Timer Inicial
+17/04/2025 02:32:37	B FIN
+17/04/2025 02:32:37	Auto Actualzar
+17/04/2025 02:32:37	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:32:57	Inicia proceso gestion de hilos
+17/04/2025 02:32:57	Monitoreo de hilos
+17/04/2025 02:32:57	Ultima interaccion actualizada
+17/04/2025 02:32:57	Cargando configuracion actual de cada hilos
+17/04/2025 02:32:57	Termina carfa de configuracion de cada hilo
+17/04/2025 02:32:57	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:32:57	Hilo Egresos
+17/04/2025 02:32:58	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:32:58	Termina hilo gestion de hilos
+17/04/2025 02:33:18	Inicia proceso gestion de hilos
+17/04/2025 02:33:18	Monitoreo de hilos
+17/04/2025 02:33:18	Ultima interaccion actualizada
+17/04/2025 02:33:18	Cargando configuracion actual de cada hilos
+17/04/2025 02:33:18	Termina carfa de configuracion de cada hilo
+17/04/2025 02:33:18	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:33:18	Hilo Egresos
+17/04/2025 02:33:18	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:33:18	Termina hilo gestion de hilos
+17/04/2025 02:33:36	Inicinado actualizacion de conteo
+17/04/2025 02:33:37	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:33:58	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:33:58	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:33:58	ERROR: ERROR sin datos de sitio
+17/04/2025 02:33:58	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:33:58	Inicia proceso gestion de hilos
+17/04/2025 02:33:58	Monitoreo de hilos
+17/04/2025 02:33:58	Ultima interaccion actualizada
+17/04/2025 02:33:58	Cargando configuracion actual de cada hilos
+17/04/2025 02:33:58	Termina carfa de configuracion de cada hilo
+17/04/2025 02:33:58	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:33:58	Hilo Egresos
+17/04/2025 02:33:58	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:33:58	Termina hilo gestion de hilos
+17/04/2025 02:34:18	Inicia proceso gestion de hilos
+17/04/2025 02:34:18	Monitoreo de hilos
+17/04/2025 02:34:19	Ultima interaccion actualizada
+17/04/2025 02:34:19	Cargando configuracion actual de cada hilos
+17/04/2025 02:34:19	Termina carfa de configuracion de cada hilo
+17/04/2025 02:34:19	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:34:19	Hilo Egresos
+17/04/2025 02:34:19	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:34:19	Termina hilo gestion de hilos
+17/04/2025 02:34:39	Inicia proceso gestion de hilos
+17/04/2025 02:34:39	Monitoreo de hilos
+17/04/2025 02:34:39	Ultima interaccion actualizada
+17/04/2025 02:34:39	Cargando configuracion actual de cada hilos
+17/04/2025 02:34:39	Termina carfa de configuracion de cada hilo
+17/04/2025 02:34:39	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:34:39	Hilo Egresos
+17/04/2025 02:34:39	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:34:39	Termina hilo gestion de hilos
+17/04/2025 02:34:59	Inicia proceso gestion de hilos
+17/04/2025 02:34:59	Monitoreo de hilos
+17/04/2025 02:34:59	Ultima interaccion actualizada
+17/04/2025 02:34:59	Cargando configuracion actual de cada hilos
+17/04/2025 02:35:00	Termina carfa de configuracion de cada hilo
+17/04/2025 02:35:00	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:35:00	Hilo Egresos
+17/04/2025 02:35:00	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:35:00	Termina hilo gestion de hilos
+17/04/2025 02:35:20	Inicia proceso gestion de hilos
+17/04/2025 02:35:20	Monitoreo de hilos
+17/04/2025 02:35:20	Ultima interaccion actualizada
+17/04/2025 02:35:20	Cargando configuracion actual de cada hilos
+17/04/2025 02:35:20	Termina carfa de configuracion de cada hilo
+17/04/2025 02:35:20	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:35:20	Hilo Egresos
+17/04/2025 02:35:20	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:35:20	Termina hilo gestion de hilos
+17/04/2025 02:35:40	Inicia proceso gestion de hilos
+17/04/2025 02:35:40	Monitoreo de hilos
+17/04/2025 02:35:40	Ultima interaccion actualizada
+17/04/2025 02:35:40	Cargando configuracion actual de cada hilos
+17/04/2025 02:35:41	Termina carfa de configuracion de cada hilo
+17/04/2025 02:35:41	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:35:41	Hilo Egresos
+17/04/2025 02:35:41	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:35:41	Termina hilo gestion de hilos
+17/04/2025 02:36:01	Inicia proceso gestion de hilos
+17/04/2025 02:36:01	Monitoreo de hilos
+17/04/2025 02:36:01	Ultima interaccion actualizada
+17/04/2025 02:36:01	Cargando configuracion actual de cada hilos
+17/04/2025 02:36:01	Termina carfa de configuracion de cada hilo
+17/04/2025 02:36:01	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:36:01	Hilo Egresos
+17/04/2025 02:36:01	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:36:01	Termina hilo gestion de hilos
+17/04/2025 02:36:21	Inicia proceso gestion de hilos
+17/04/2025 02:36:21	Monitoreo de hilos
+17/04/2025 02:36:21	Ultima interaccion actualizada
+17/04/2025 02:36:21	Cargando configuracion actual de cada hilos
+17/04/2025 02:36:22	Termina carfa de configuracion de cada hilo
+17/04/2025 02:36:22	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:36:22	Hilo Egresos
+17/04/2025 02:36:22	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:36:22	Termina hilo gestion de hilos
+17/04/2025 02:36:42	Inicia proceso gestion de hilos
+17/04/2025 02:36:42	Monitoreo de hilos
+17/04/2025 02:36:42	Ultima interaccion actualizada
+17/04/2025 02:36:42	Cargando configuracion actual de cada hilos
+17/04/2025 02:36:42	Termina carfa de configuracion de cada hilo
+17/04/2025 02:36:42	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:36:42	Hilo Egresos
+17/04/2025 02:36:42	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:36:42	Termina hilo gestion de hilos
+17/04/2025 02:37:02	Inicia proceso gestion de hilos
+17/04/2025 02:37:02	Monitoreo de hilos
+17/04/2025 02:37:02	Ultima interaccion actualizada
+17/04/2025 02:37:02	Cargando configuracion actual de cada hilos
+17/04/2025 02:37:02	Termina carfa de configuracion de cada hilo
+17/04/2025 02:37:02	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:37:02	Hilo Egresos
+17/04/2025 02:37:02	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:37:02	Termina hilo gestion de hilos
+17/04/2025 02:37:22	Inicia proceso gestion de hilos
+17/04/2025 02:37:22	Monitoreo de hilos
+17/04/2025 02:37:23	Ultima interaccion actualizada
+17/04/2025 02:37:23	Cargando configuracion actual de cada hilos
+17/04/2025 02:37:23	Termina carfa de configuracion de cada hilo
+17/04/2025 02:37:23	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:37:23	Hilo Egresos
+17/04/2025 02:37:23	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:37:23	Termina hilo gestion de hilos
+17/04/2025 02:37:36	Validacion de version
+17/04/2025 02:37:36	No hay versiones nuevas
+17/04/2025 02:37:43	Inicia proceso gestion de hilos
+17/04/2025 02:37:43	Monitoreo de hilos
+17/04/2025 02:37:43	Ultima interaccion actualizada
+17/04/2025 02:37:43	Cargando configuracion actual de cada hilos
+17/04/2025 02:37:43	Termina carfa de configuracion de cada hilo
+17/04/2025 02:37:43	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:37:43	Hilo Egresos
+17/04/2025 02:37:43	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:37:43	Termina hilo gestion de hilos
+17/04/2025 02:38:03	Inicia proceso gestion de hilos
+17/04/2025 02:38:03	Monitoreo de hilos
+17/04/2025 02:38:03	Ultima interaccion actualizada
+17/04/2025 02:38:03	Cargando configuracion actual de cada hilos
+17/04/2025 02:38:04	Termina carfa de configuracion de cada hilo
+17/04/2025 02:38:04	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:38:04	Hilo Egresos
+17/04/2025 02:38:04	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:38:04	Termina hilo gestion de hilos
+17/04/2025 02:38:24	Inicia proceso gestion de hilos
+17/04/2025 02:38:24	Monitoreo de hilos
+17/04/2025 02:38:24	Ultima interaccion actualizada
+17/04/2025 02:38:24	Cargando configuracion actual de cada hilos
+17/04/2025 02:38:24	Termina carfa de configuracion de cada hilo
+17/04/2025 02:38:24	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:38:24	Hilo Egresos
+17/04/2025 02:38:24	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:38:24	Termina hilo gestion de hilos
+17/04/2025 02:38:44	Inicia proceso gestion de hilos
+17/04/2025 02:38:44	Monitoreo de hilos
+17/04/2025 02:38:44	Ultima interaccion actualizada
+17/04/2025 02:38:44	Cargando configuracion actual de cada hilos
+17/04/2025 02:38:45	Termina carfa de configuracion de cada hilo
+17/04/2025 02:38:45	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:38:45	Hilo Egresos
+17/04/2025 02:38:45	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:38:45	Termina hilo gestion de hilos
+17/04/2025 02:39:05	Inicia proceso gestion de hilos
+17/04/2025 02:39:05	Monitoreo de hilos
+17/04/2025 02:39:05	Ultima interaccion actualizada
+17/04/2025 02:39:05	Cargando configuracion actual de cada hilos
+17/04/2025 02:39:05	Termina carfa de configuracion de cada hilo
+17/04/2025 02:39:05	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:39:05	Hilo Egresos
+17/04/2025 02:39:05	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:39:05	Termina hilo gestion de hilos
+17/04/2025 02:39:25	Inicia proceso gestion de hilos
+17/04/2025 02:39:25	Monitoreo de hilos
+17/04/2025 02:39:25	Ultima interaccion actualizada
+17/04/2025 02:39:25	Cargando configuracion actual de cada hilos
+17/04/2025 02:39:26	Termina carfa de configuracion de cada hilo
+17/04/2025 02:39:26	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:39:26	Hilo Egresos
+17/04/2025 02:39:26	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:39:26	Termina hilo gestion de hilos
+17/04/2025 02:39:46	Inicia proceso gestion de hilos
+17/04/2025 02:39:46	Monitoreo de hilos
+17/04/2025 02:39:46	Ultima interaccion actualizada
+17/04/2025 02:39:46	Cargando configuracion actual de cada hilos
+17/04/2025 02:39:46	Termina carfa de configuracion de cada hilo
+17/04/2025 02:39:46	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:39:46	Hilo Egresos
+17/04/2025 02:39:46	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:39:46	Termina hilo gestion de hilos
+17/04/2025 02:39:58	********** INICIA APLICACION **********
+17/04/2025 02:39:58	A1
+17/04/2025 02:39:58	Esperando para iniciar 5 segundos
+17/04/2025 02:39:58	A2
+17/04/2025 02:39:58	A3
+17/04/2025 02:39:58	A4
+17/04/2025 02:39:58	T1
+17/04/2025 02:39:58	T2
+17/04/2025 02:39:58	A FIN
+17/04/2025 02:40:03	B1
+17/04/2025 02:40:03	B2
+17/04/2025 02:40:03	Creando hilos
+17/04/2025 02:40:03	Inicializando la configuracion
+17/04/2025 02:40:03	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:40:03	Creando conexiones
+17/04/2025 02:40:03	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:40:03	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:40:03	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:40:03	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:40:03	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:40:03	AutoActualizador iniciado
+17/04/2025 02:40:03	Conexiones creadas
+17/04/2025 02:40:03	Configuraciones iniciales cargadas
+17/04/2025 02:40:03	Creando Hilos
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:03	Hilo de Alertas Creado
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:03	Hilo de Tickets Creado
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:03	Hilo de Acumulados Creado
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:03	Hilo de Sincronizacion Creado
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:03	Hilo de Acumulados Creado
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:03	Hilo de Acumulados Creado
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:03	Hilo de Acumulados Creado
+17/04/2025 02:40:03	Hilo en cola
+17/04/2025 02:40:04	Hilo de Acumulados Creado
+17/04/2025 02:40:04	Hilo en cola
+17/04/2025 02:40:04	Hilo de Acumulados Creado
+17/04/2025 02:40:04	Hilo en cola
+17/04/2025 02:40:04	Hilo de Acumulados Creado
+17/04/2025 02:40:04	Hilo en cola
+17/04/2025 02:40:04	Hilo de Acumulados Creado
+17/04/2025 02:40:04	Hilo en cola
+17/04/2025 02:40:04	Hilo de Acumulados Creado
+17/04/2025 02:40:04	Hilo de Resurtido Creado
+17/04/2025 02:40:04	Hilo en cola
+17/04/2025 02:40:04	Hilo de Acumulados Creado
+17/04/2025 02:40:04	Termina Timer Inicial
+17/04/2025 02:40:04	B FIN
+17/04/2025 02:40:04	Auto Actualzar
+17/04/2025 02:40:04	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:40:24	Inicia proceso gestion de hilos
+17/04/2025 02:40:24	Monitoreo de hilos
+17/04/2025 02:40:24	Ultima interaccion actualizada
+17/04/2025 02:40:24	Cargando configuracion actual de cada hilos
+17/04/2025 02:40:24	Termina carfa de configuracion de cada hilo
+17/04/2025 02:40:24	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:40:24	Hilo Egresos
+17/04/2025 02:40:24	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:40:24	Termina hilo gestion de hilos
+17/04/2025 02:44:13	Inicia proceso gestion de hilos
+17/04/2025 02:44:13	Monitoreo de hilos
+17/04/2025 02:44:13	Ultima interaccion actualizada
+17/04/2025 02:44:13	Cargando configuracion actual de cada hilos
+17/04/2025 02:44:21	Termina carfa de configuracion de cada hilo
+17/04/2025 02:44:21	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:44:21	Hilo Egresos
+17/04/2025 02:44:21	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:44:21	Termina hilo gestion de hilos
+17/04/2025 02:44:31	Inicinado actualizacion de conteo
+17/04/2025 02:44:31	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:45:27	********** INICIA APLICACION **********
+17/04/2025 02:45:27	A1
+17/04/2025 02:45:27	Esperando para iniciar 5 segundos
+17/04/2025 02:45:27	A2
+17/04/2025 02:45:27	A3
+17/04/2025 02:45:27	A4
+17/04/2025 02:45:27	T1
+17/04/2025 02:45:27	T2
+17/04/2025 02:45:27	A FIN
+17/04/2025 02:45:32	B1
+17/04/2025 02:45:32	B2
+17/04/2025 02:45:32	Creando hilos
+17/04/2025 02:45:32	Inicializando la configuracion
+17/04/2025 02:45:32	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:45:32	Creando conexiones
+17/04/2025 02:45:32	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:45:32	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:45:32	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:45:32	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:45:32	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:45:32	AutoActualizador iniciado
+17/04/2025 02:45:32	Conexiones creadas
+17/04/2025 02:45:32	Configuraciones iniciales cargadas
+17/04/2025 02:45:32	Creando Hilos
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Alertas Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Tickets Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Sincronizacion Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Hilo de Resurtido Creado
+17/04/2025 02:45:32	Hilo en cola
+17/04/2025 02:45:32	Hilo de Acumulados Creado
+17/04/2025 02:45:32	Termina Timer Inicial
+17/04/2025 02:45:32	B FIN
+17/04/2025 02:45:32	Auto Actualzar
+17/04/2025 02:45:32	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:45:52	Inicia proceso gestion de hilos
+17/04/2025 02:45:52	Monitoreo de hilos
+17/04/2025 02:45:52	Ultima interaccion actualizada
+17/04/2025 02:45:52	Cargando configuracion actual de cada hilos
+17/04/2025 02:45:53	Termina carfa de configuracion de cada hilo
+17/04/2025 02:45:53	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:45:53	Hilo Egresos
+17/04/2025 02:45:53	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:45:53	Termina hilo gestion de hilos
+17/04/2025 02:46:14	********** INICIA APLICACION **********
+17/04/2025 02:46:14	A1
+17/04/2025 02:46:14	Esperando para iniciar 5 segundos
+17/04/2025 02:46:14	A2
+17/04/2025 02:46:14	A3
+17/04/2025 02:46:14	A4
+17/04/2025 02:46:14	T1
+17/04/2025 02:46:14	T2
+17/04/2025 02:46:14	A FIN
+17/04/2025 02:46:19	B1
+17/04/2025 02:46:19	B2
+17/04/2025 02:46:19	Creando hilos
+17/04/2025 02:46:19	Inicializando la configuracion
+17/04/2025 02:46:19	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:46:19	Creando conexiones
+17/04/2025 02:46:19	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:46:19	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:46:19	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:46:19	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:46:19	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:46:19	AutoActualizador iniciado
+17/04/2025 02:46:19	Conexiones creadas
+17/04/2025 02:46:19	Configuraciones iniciales cargadas
+17/04/2025 02:46:19	Creando Hilos
+17/04/2025 02:46:19	Hilo en cola
+17/04/2025 02:46:19	Hilo de Alertas Creado
+17/04/2025 02:46:19	Hilo en cola
+17/04/2025 02:46:19	Hilo de Tickets Creado
+17/04/2025 02:46:19	Hilo en cola
+17/04/2025 02:46:19	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Sincronizacion Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Hilo de Resurtido Creado
+17/04/2025 02:46:20	Hilo en cola
+17/04/2025 02:46:20	Hilo de Acumulados Creado
+17/04/2025 02:46:20	Termina Timer Inicial
+17/04/2025 02:46:20	B FIN
+17/04/2025 02:46:20	Auto Actualzar
+17/04/2025 02:46:20	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:46:40	Inicia proceso gestion de hilos
+17/04/2025 02:46:40	Monitoreo de hilos
+17/04/2025 02:46:40	Ultima interaccion actualizada
+17/04/2025 02:46:40	Cargando configuracion actual de cada hilos
+17/04/2025 02:46:40	Termina carfa de configuracion de cada hilo
+17/04/2025 02:46:40	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:46:40	Hilo Egresos
+17/04/2025 02:46:40	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:46:40	Termina hilo gestion de hilos
+17/04/2025 02:46:52	********** INICIA APLICACION **********
+17/04/2025 02:46:52	A1
+17/04/2025 02:46:52	Esperando para iniciar 5 segundos
+17/04/2025 02:46:52	A2
+17/04/2025 02:46:52	A3
+17/04/2025 02:46:52	A4
+17/04/2025 02:46:52	T1
+17/04/2025 02:46:52	T2
+17/04/2025 02:46:52	A FIN
+17/04/2025 02:46:57	B1
+17/04/2025 02:46:57	B2
+17/04/2025 02:46:57	Creando hilos
+17/04/2025 02:46:57	Inicializando la configuracion
+17/04/2025 02:46:57	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:46:57	Creando conexiones
+17/04/2025 02:46:57	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:46:57	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:46:57	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:46:57	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:46:57	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:46:57	AutoActualizador iniciado
+17/04/2025 02:46:57	Conexiones creadas
+17/04/2025 02:46:57	Configuraciones iniciales cargadas
+17/04/2025 02:46:57	Creando Hilos
+17/04/2025 02:46:57	Hilo en cola
+17/04/2025 02:46:57	Hilo de Alertas Creado
+17/04/2025 02:46:57	Hilo en cola
+17/04/2025 02:46:57	Hilo de Tickets Creado
+17/04/2025 02:46:57	Hilo en cola
+17/04/2025 02:46:57	Hilo de Acumulados Creado
+17/04/2025 02:46:57	Hilo en cola
+17/04/2025 02:46:57	Hilo de Sincronizacion Creado
+17/04/2025 02:46:57	Hilo en cola
+17/04/2025 02:46:57	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Hilo de Resurtido Creado
+17/04/2025 02:46:58	Hilo en cola
+17/04/2025 02:46:58	Hilo de Acumulados Creado
+17/04/2025 02:46:58	Termina Timer Inicial
+17/04/2025 02:46:58	B FIN
+17/04/2025 02:46:58	Auto Actualzar
+17/04/2025 02:46:58	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:47:18	Inicia proceso gestion de hilos
+17/04/2025 02:47:18	Monitoreo de hilos
+17/04/2025 02:47:18	Ultima interaccion actualizada
+17/04/2025 02:47:18	Cargando configuracion actual de cada hilos
+17/04/2025 02:47:18	Termina carfa de configuracion de cada hilo
+17/04/2025 02:47:18	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:47:18	Hilo Egresos
+17/04/2025 02:47:18	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:47:18	Termina hilo gestion de hilos
+17/04/2025 02:47:38	Inicia proceso gestion de hilos
+17/04/2025 02:47:38	Monitoreo de hilos
+17/04/2025 02:47:38	Ultima interaccion actualizada
+17/04/2025 02:47:38	Cargando configuracion actual de cada hilos
+17/04/2025 02:47:38	Termina carfa de configuracion de cada hilo
+17/04/2025 02:47:38	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:47:38	Hilo Egresos
+17/04/2025 02:47:38	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:47:38	Termina hilo gestion de hilos
+17/04/2025 02:47:57	Inicinado actualizacion de conteo
+17/04/2025 02:47:57	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:48:18	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:48:18	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:48:20	ERROR: ERROR sin datos de sitio
+17/04/2025 02:48:20	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:48:20	Inicia proceso gestion de hilos
+17/04/2025 02:48:20	Monitoreo de hilos
+17/04/2025 02:48:20	Ultima interaccion actualizada
+17/04/2025 02:48:20	Cargando configuracion actual de cada hilos
+17/04/2025 02:48:21	Termina carfa de configuracion de cada hilo
+17/04/2025 02:48:21	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:48:21	Hilo Egresos
+17/04/2025 02:48:21	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:48:21	Termina hilo gestion de hilos
+17/04/2025 02:50:42	********** INICIA APLICACION **********
+17/04/2025 02:50:42	A1
+17/04/2025 02:50:42	Esperando para iniciar 5 segundos
+17/04/2025 02:50:42	A2
+17/04/2025 02:50:42	A3
+17/04/2025 02:50:42	A4
+17/04/2025 02:50:42	T1
+17/04/2025 02:50:42	T2
+17/04/2025 02:50:42	A FIN
+17/04/2025 02:50:47	B1
+17/04/2025 02:50:47	B2
+17/04/2025 02:50:47	Creando hilos
+17/04/2025 02:50:47	Inicializando la configuracion
+17/04/2025 02:50:47	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:50:47	Creando conexiones
+17/04/2025 02:50:47	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:50:47	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:50:47	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:50:47	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:50:47	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:50:47	AutoActualizador iniciado
+17/04/2025 02:50:47	Conexiones creadas
+17/04/2025 02:50:47	No se puede conectar a la base SISTEMA: Error al conectar con la base SISTEMA: no permission for read-write access to database SISTEMA
+17/04/2025 02:50:47	Id de sitio no disponible
+17/04/2025 02:50:47	El valor de la configuracion de intervalo de hilos no es valida
+17/04/2025 02:50:47	El valor del numero maximo de hilos no es valida
+17/04/2025 02:50:47	Termina Timer Inicial
+17/04/2025 02:50:47	B FIN
+17/04/2025 02:50:47	Auto Actualzar
+17/04/2025 02:50:47	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:51:47	Inicinado actualizacion de conteo
+17/04/2025 02:51:47	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 02:52:08	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 02:52:08	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 02:52:10	ERROR: ERROR sin datos de sitio
+17/04/2025 02:52:10	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 02:52:40	********** INICIA APLICACION **********
+17/04/2025 02:52:40	A1
+17/04/2025 02:52:40	Esperando para iniciar 5 segundos
+17/04/2025 02:52:40	A2
+17/04/2025 02:52:40	A3
+17/04/2025 02:52:40	A4
+17/04/2025 02:52:40	T1
+17/04/2025 02:52:40	T2
+17/04/2025 02:52:40	A FIN
+17/04/2025 02:52:45	B1
+17/04/2025 02:52:45	B2
+17/04/2025 02:52:45	Creando hilos
+17/04/2025 02:52:45	Inicializando la configuracion
+17/04/2025 02:52:45	Validar el archivo de conexion TNSNAMES
+17/04/2025 02:52:45	Creando conexiones
+17/04/2025 02:52:45	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 02:52:45	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:52:45	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:52:45	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 02:52:45	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 02:52:45	AutoActualizador iniciado
+17/04/2025 02:52:45	Conexiones creadas
+17/04/2025 02:52:45	Configuraciones iniciales cargadas
+17/04/2025 02:52:46	Creando Hilos
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Alertas Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Tickets Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Sincronizacion Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Hilo de Resurtido Creado
+17/04/2025 02:52:46	Hilo en cola
+17/04/2025 02:52:46	Hilo de Acumulados Creado
+17/04/2025 02:52:46	Termina Timer Inicial
+17/04/2025 02:52:46	B FIN
+17/04/2025 02:52:46	Auto Actualzar
+17/04/2025 02:52:46	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 02:53:06	Inicia proceso gestion de hilos
+17/04/2025 02:53:06	Monitoreo de hilos
+17/04/2025 02:53:06	Ultima interaccion actualizada
+17/04/2025 02:53:06	Cargando configuracion actual de cada hilos
+17/04/2025 02:53:07	Termina carfa de configuracion de cada hilo
+17/04/2025 02:53:07	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:53:07	Hilo Egresos
+17/04/2025 02:53:07	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:53:07	Termina hilo gestion de hilos
+17/04/2025 02:53:27	Inicia proceso gestion de hilos
+17/04/2025 02:53:27	Monitoreo de hilos
+17/04/2025 02:53:27	Ultima interaccion actualizada
+17/04/2025 02:53:27	Cargando configuracion actual de cada hilos
+17/04/2025 02:53:27	Termina carfa de configuracion de cada hilo
+17/04/2025 02:53:27	Inicia ciclo procesamiento de cada hilo
+17/04/2025 02:53:27	Hilo Egresos
+17/04/2025 02:53:27	Termina ciclo procesamiento de cada hilo
+17/04/2025 02:53:27	Termina hilo gestion de hilos
+17/04/2025 03:08:19	Inicinado actualizacion de conteo
+17/04/2025 03:08:20	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 11:03:41	********** INICIA APLICACION **********
+17/04/2025 11:03:41	A1
+17/04/2025 11:03:41	Esperando para iniciar 5 segundos
+17/04/2025 11:03:41	A2
+17/04/2025 11:03:41	A3
+17/04/2025 11:03:41	A4
+17/04/2025 11:03:41	T1
+17/04/2025 11:03:41	T2
+17/04/2025 11:03:41	A FIN
+17/04/2025 11:03:46	B1
+17/04/2025 11:03:46	B2
+17/04/2025 11:03:46	Creando hilos
+17/04/2025 11:03:46	Inicializando la configuracion
+17/04/2025 11:03:46	Validar el archivo de conexion TNSNAMES
+17/04/2025 11:03:46	Creando conexiones
+17/04/2025 11:03:46	La tabla TJM_JSON_TEMP ya existe
+17/04/2025 11:03:46	Ocurrio un error al descargar EGRESOBIN.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\EGRESOBIN.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 11:03:46	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 11:03:46	Ocurrio un error al descargar MTTO.FDBMensake del Sistema: Cannot create file "D:\KeySystemDBs\MTTO.FDB". El sistema no puede encontrar la ruta especificada
+17/04/2025 11:03:46	No se encontro el archivo de configuracion de base de datos de firebird
+17/04/2025 11:03:46	AutoActualizador iniciado
+17/04/2025 11:03:46	Conexiones creadas
+17/04/2025 11:03:46	Configuraciones iniciales cargadas
+17/04/2025 11:03:46	Creando Hilos
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Alertas Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Tickets Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Sincronizacion Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Hilo de Resurtido Creado
+17/04/2025 11:03:47	Hilo en cola
+17/04/2025 11:03:47	Hilo de Acumulados Creado
+17/04/2025 11:03:47	Termina Timer Inicial
+17/04/2025 11:03:47	B FIN
+17/04/2025 11:03:47	Auto Actualzar
+17/04/2025 11:03:47	Esperando siguiente ejeucion de autoactualizar
+17/04/2025 11:04:07	Inicia proceso gestion de hilos
+17/04/2025 11:04:07	Monitoreo de hilos
+17/04/2025 11:04:07	Ultima interaccion actualizada
+17/04/2025 11:04:07	Cargando configuracion actual de cada hilos
+17/04/2025 11:04:07	Termina carfa de configuracion de cada hilo
+17/04/2025 11:04:07	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:04:07	Hilo Egresos
+17/04/2025 11:04:07	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:04:07	Termina hilo gestion de hilos
+17/04/2025 11:15:26	Inicia proceso gestion de hilos
+17/04/2025 11:15:26	Monitoreo de hilos
+17/04/2025 11:15:26	Ultima interaccion actualizada
+17/04/2025 11:15:26	Cargando configuracion actual de cada hilos
+17/04/2025 11:15:27	Termina carfa de configuracion de cada hilo
+17/04/2025 11:15:27	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:15:27	Hilo Egresos
+17/04/2025 11:15:27	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:15:27	Termina hilo gestion de hilos
+17/04/2025 11:15:27	Inicinado actualizacion de conteo
+17/04/2025 11:15:27	Obteniendo informacion de conteo de: 2025-03-11
+17/04/2025 11:15:48	Error al obtener datos de conteo, posible error de conexion con la camara: Access violation at address 006424EB in module 'Jarmich.exe'. Read of address 00000000
+17/04/2025 11:15:48	INICIA SINCRONIZACION DE CONTEO
+17/04/2025 11:15:48	ERROR: ERROR sin datos de sitio
+17/04/2025 11:15:48	TERMINAL SINCRONIZACION DE CONTEO
+17/04/2025 11:15:48	Validacion de version
+17/04/2025 11:15:48	No hay versiones nuevas
+17/04/2025 11:15:48	Inicia proceso gestion de hilos
+17/04/2025 11:15:48	Monitoreo de hilos
+17/04/2025 11:15:48	Ultima interaccion actualizada
+17/04/2025 11:15:48	Cargando configuracion actual de cada hilos
+17/04/2025 11:15:48	Termina carfa de configuracion de cada hilo
+17/04/2025 11:15:48	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:15:48	Hilo Egresos
+17/04/2025 11:15:48	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:15:48	Termina hilo gestion de hilos
+17/04/2025 11:16:08	Inicia proceso gestion de hilos
+17/04/2025 11:16:08	Monitoreo de hilos
+17/04/2025 11:16:08	Ultima interaccion actualizada
+17/04/2025 11:16:08	Cargando configuracion actual de cada hilos
+17/04/2025 11:16:09	Termina carfa de configuracion de cada hilo
+17/04/2025 11:16:09	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:16:09	Hilo Egresos
+17/04/2025 11:16:09	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:16:09	Termina hilo gestion de hilos
+17/04/2025 11:16:29	Inicia proceso gestion de hilos
+17/04/2025 11:16:29	Monitoreo de hilos
+17/04/2025 11:16:29	Ultima interaccion actualizada
+17/04/2025 11:16:29	Cargando configuracion actual de cada hilos
+17/04/2025 11:16:29	Termina carfa de configuracion de cada hilo
+17/04/2025 11:16:29	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:16:29	Hilo Egresos
+17/04/2025 11:16:29	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:16:29	Termina hilo gestion de hilos
+17/04/2025 11:16:49	Inicia proceso gestion de hilos
+17/04/2025 11:16:49	Monitoreo de hilos
+17/04/2025 11:16:49	Ultima interaccion actualizada
+17/04/2025 11:16:49	Cargando configuracion actual de cada hilos
+17/04/2025 11:16:49	Termina carfa de configuracion de cada hilo
+17/04/2025 11:16:49	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:16:49	Hilo Egresos
+17/04/2025 11:16:49	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:16:49	Termina hilo gestion de hilos
+17/04/2025 11:17:09	Inicia proceso gestion de hilos
+17/04/2025 11:17:09	Monitoreo de hilos
+17/04/2025 11:17:09	Ultima interaccion actualizada
+17/04/2025 11:17:09	Cargando configuracion actual de cada hilos
+17/04/2025 11:17:10	Termina carfa de configuracion de cada hilo
+17/04/2025 11:17:10	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:17:10	Hilo Egresos
+17/04/2025 11:17:10	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:17:10	Termina hilo gestion de hilos
+17/04/2025 11:17:30	Inicia proceso gestion de hilos
+17/04/2025 11:17:30	Monitoreo de hilos
+17/04/2025 11:17:30	Ultima interaccion actualizada
+17/04/2025 11:17:30	Cargando configuracion actual de cada hilos
+17/04/2025 11:17:30	Termina carfa de configuracion de cada hilo
+17/04/2025 11:17:30	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:17:30	Hilo Egresos
+17/04/2025 11:17:30	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:17:30	Termina hilo gestion de hilos
+17/04/2025 11:17:50	Inicia proceso gestion de hilos
+17/04/2025 11:17:50	Monitoreo de hilos
+17/04/2025 11:17:50	Ultima interaccion actualizada
+17/04/2025 11:17:50	Cargando configuracion actual de cada hilos
+17/04/2025 11:17:50	Termina carfa de configuracion de cada hilo
+17/04/2025 11:17:50	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:17:50	Hilo Egresos
+17/04/2025 11:17:50	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:17:50	Termina hilo gestion de hilos
+17/04/2025 11:18:10	Inicia proceso gestion de hilos
+17/04/2025 11:18:10	Monitoreo de hilos
+17/04/2025 11:18:10	Ultima interaccion actualizada
+17/04/2025 11:18:10	Cargando configuracion actual de cada hilos
+17/04/2025 11:18:11	Termina carfa de configuracion de cada hilo
+17/04/2025 11:18:11	Inicia ciclo procesamiento de cada hilo
+17/04/2025 11:18:11	Hilo Egresos
+17/04/2025 11:18:11	Termina ciclo procesamiento de cada hilo
+17/04/2025 11:18:11	Termina hilo gestion de hilos

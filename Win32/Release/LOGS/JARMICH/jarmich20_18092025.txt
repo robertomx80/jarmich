@@ -1,0 +1,707 @@
+18/09/2025 13:36:51	********** INICIA APLICACION **********
+18/09/2025 13:36:51	A1
+18/09/2025 13:36:51	Esperando para iniciar 5 segundos
+18/09/2025 13:36:51	A2
+18/09/2025 13:36:51	A3
+18/09/2025 13:36:51	A4
+18/09/2025 13:36:51	T1
+18/09/2025 13:36:51	T2
+18/09/2025 13:36:51	A FIN
+18/09/2025 13:36:56	B1
+18/09/2025 13:36:56	B2
+18/09/2025 13:36:56	Creando hilos
+18/09/2025 13:36:56	Inicializando la configuracion
+18/09/2025 13:36:56	Validar el archivo de conexion TNSNAMES
+18/09/2025 13:36:56	Creando conexiones
+18/09/2025 13:36:57	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+18/09/2025 13:36:57	La tabla TJM_JSON_TEMP ya existe
+18/09/2025 13:36:57	Descargfar guardian
+18/09/2025 13:36:57	Tarea terminada
+18/09/2025 13:36:57	Descargando
+18/09/2025 13:37:05	Descargado
+18/09/2025 13:37:05	Guardian Iniciado
+18/09/2025 13:37:05	AutoActualizador iniciado
+18/09/2025 13:37:05	Conexiones creadas
+18/09/2025 13:37:05	Configuraciones iniciales cargadas
+18/09/2025 13:37:05	Creando Hilos
+18/09/2025 13:37:05	Hilo en cola
+18/09/2025 13:37:05	Hilo de Alertas Creado
+18/09/2025 13:37:05	Hilo en cola
+18/09/2025 13:37:05	Hilo de Alertas Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Tickets Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Sincronizacion Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Sincronizacion Acum CreadoCreado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Hilo de Resurtido Creado
+18/09/2025 13:37:06	Hilo en cola
+18/09/2025 13:37:06	Hilo de Acumulados Creado
+18/09/2025 13:37:06	Termina Timer Inicial
+18/09/2025 13:37:06	B FIN
+18/09/2025 13:37:06	Auto Actualzar
+18/09/2025 13:37:06	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 13:37:26	Inicia proceso gestion de hilos
+18/09/2025 13:37:26	Monitoreo de hilos
+18/09/2025 13:37:26	Ultima interaccion actualizada
+18/09/2025 13:37:26	Cargando configuracion actual de cada hilos
+18/09/2025 13:37:27	Termina carga de configuracion de cada hilo
+18/09/2025 13:37:27	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:37:27	Hilo Cierres
+18/09/2025 13:37:27	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:37:27	Termina hilo gestion de hilos
+18/09/2025 13:37:47	Inicia proceso gestion de hilos
+18/09/2025 13:37:47	Monitoreo de hilos
+18/09/2025 13:37:47	Ultima interaccion actualizada
+18/09/2025 13:37:47	Cargando configuracion actual de cada hilos
+18/09/2025 13:37:48	Termina carga de configuracion de cada hilo
+18/09/2025 13:37:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:37:48	Hilo Cierres
+18/09/2025 13:37:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:37:48	Termina hilo gestion de hilos
+18/09/2025 13:38:05	Inicinado actualizacion de conteo
+18/09/2025 13:38:05	Obteniendo informacion de conteo de: 2025-09-18
+18/09/2025 13:38:27	INICIA SINCRONIZACION DE CONTEO
+18/09/2025 13:38:27	ERROR: ERROR sin datos de sitio
+18/09/2025 13:38:27	TERMINAL SINCRONIZACION DE CONTEO
+18/09/2025 13:38:27	Inicia proceso gestion de hilos
+18/09/2025 13:38:27	Monitoreo de hilos
+18/09/2025 13:38:27	Ultima interaccion actualizada
+18/09/2025 13:38:27	Cargando configuracion actual de cada hilos
+18/09/2025 13:38:28	Termina carga de configuracion de cada hilo
+18/09/2025 13:38:28	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:38:28	Hilo Cierres
+18/09/2025 13:38:28	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:38:28	Termina hilo gestion de hilos
+18/09/2025 13:38:48	Inicia proceso gestion de hilos
+18/09/2025 13:38:48	Monitoreo de hilos
+18/09/2025 13:38:48	Ultima interaccion actualizada
+18/09/2025 13:38:48	Cargando configuracion actual de cada hilos
+18/09/2025 13:38:49	Termina carga de configuracion de cada hilo
+18/09/2025 13:38:49	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:38:49	Hilo Cierres
+18/09/2025 13:38:49	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:38:49	Termina hilo gestion de hilos
+18/09/2025 13:39:09	Inicia proceso gestion de hilos
+18/09/2025 13:39:09	Monitoreo de hilos
+18/09/2025 13:39:09	Ultima interaccion actualizada
+18/09/2025 13:39:09	Cargando configuracion actual de cada hilos
+18/09/2025 13:39:10	Termina carga de configuracion de cada hilo
+18/09/2025 13:39:10	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:39:10	Hilo Cierres
+18/09/2025 13:39:10	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:39:10	Termina hilo gestion de hilos
+18/09/2025 13:39:30	Inicia proceso gestion de hilos
+18/09/2025 13:39:30	Monitoreo de hilos
+18/09/2025 13:39:30	Ultima interaccion actualizada
+18/09/2025 13:39:30	Cargando configuracion actual de cada hilos
+18/09/2025 13:39:31	Termina carga de configuracion de cada hilo
+18/09/2025 13:39:31	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:39:31	Hilo Cierres
+18/09/2025 13:39:31	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:39:31	Termina hilo gestion de hilos
+18/09/2025 13:39:51	Inicia proceso gestion de hilos
+18/09/2025 13:39:51	Monitoreo de hilos
+18/09/2025 13:39:51	Ultima interaccion actualizada
+18/09/2025 13:39:51	Cargando configuracion actual de cada hilos
+18/09/2025 13:39:52	Termina carga de configuracion de cada hilo
+18/09/2025 13:39:52	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:39:52	Hilo Cierres
+18/09/2025 13:39:52	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:39:52	Termina hilo gestion de hilos
+18/09/2025 13:40:12	Inicia proceso gestion de hilos
+18/09/2025 13:40:12	Monitoreo de hilos
+18/09/2025 13:40:12	Ultima interaccion actualizada
+18/09/2025 13:40:12	Cargando configuracion actual de cada hilos
+18/09/2025 13:40:13	Termina carga de configuracion de cada hilo
+18/09/2025 13:40:13	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:40:13	Hilo Cierres
+18/09/2025 13:40:13	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:40:13	Termina hilo gestion de hilos
+18/09/2025 13:40:33	Inicia proceso gestion de hilos
+18/09/2025 13:40:33	Monitoreo de hilos
+18/09/2025 13:40:33	Ultima interaccion actualizada
+18/09/2025 13:40:33	Cargando configuracion actual de cada hilos
+18/09/2025 13:40:34	Termina carga de configuracion de cada hilo
+18/09/2025 13:40:34	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:40:34	Hilo Cierres
+18/09/2025 13:40:34	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:40:34	Termina hilo gestion de hilos
+18/09/2025 13:40:54	Inicia proceso gestion de hilos
+18/09/2025 13:40:54	Monitoreo de hilos
+18/09/2025 13:40:54	Ultima interaccion actualizada
+18/09/2025 13:40:54	Cargando configuracion actual de cada hilos
+18/09/2025 13:40:55	Termina carga de configuracion de cada hilo
+18/09/2025 13:40:55	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:40:55	Hilo Cierres
+18/09/2025 13:40:55	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:40:55	Termina hilo gestion de hilos
+18/09/2025 13:41:15	Inicia proceso gestion de hilos
+18/09/2025 13:41:15	Monitoreo de hilos
+18/09/2025 13:41:15	Ultima interaccion actualizada
+18/09/2025 13:41:15	Cargando configuracion actual de cada hilos
+18/09/2025 13:41:16	Termina carga de configuracion de cada hilo
+18/09/2025 13:41:16	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:41:16	Hilo Cierres
+18/09/2025 13:41:16	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:41:16	Termina hilo gestion de hilos
+18/09/2025 13:41:36	Inicia proceso gestion de hilos
+18/09/2025 13:41:36	Monitoreo de hilos
+18/09/2025 13:41:36	Ultima interaccion actualizada
+18/09/2025 13:41:36	Cargando configuracion actual de cada hilos
+18/09/2025 13:41:36	Termina carga de configuracion de cada hilo
+18/09/2025 13:41:36	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:41:36	Hilo Cierres
+18/09/2025 13:41:36	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:41:36	Termina hilo gestion de hilos
+18/09/2025 13:41:57	Inicia proceso gestion de hilos
+18/09/2025 13:41:57	Monitoreo de hilos
+18/09/2025 13:41:57	Ultima interaccion actualizada
+18/09/2025 13:41:57	Cargando configuracion actual de cada hilos
+18/09/2025 13:41:57	Termina carga de configuracion de cada hilo
+18/09/2025 13:41:57	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:41:57	Hilo Cierres
+18/09/2025 13:41:57	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:41:57	Termina hilo gestion de hilos
+18/09/2025 13:42:05	Validacion de version
+18/09/2025 13:42:05	No hay versiones nuevas
+18/09/2025 13:42:17	Inicia proceso gestion de hilos
+18/09/2025 13:42:17	Monitoreo de hilos
+18/09/2025 13:42:18	Ultima interaccion actualizada
+18/09/2025 13:42:18	Cargando configuracion actual de cada hilos
+18/09/2025 13:42:18	Termina carga de configuracion de cada hilo
+18/09/2025 13:42:18	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:42:18	Hilo Cierres
+18/09/2025 13:42:18	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:42:18	Termina hilo gestion de hilos
+18/09/2025 13:42:38	Inicia proceso gestion de hilos
+18/09/2025 13:42:38	Monitoreo de hilos
+18/09/2025 13:42:38	Ultima interaccion actualizada
+18/09/2025 13:42:38	Cargando configuracion actual de cada hilos
+18/09/2025 13:42:39	Termina carga de configuracion de cada hilo
+18/09/2025 13:42:39	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:42:39	Hilo Cierres
+18/09/2025 13:42:39	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:42:39	Termina hilo gestion de hilos
+18/09/2025 13:42:59	Inicia proceso gestion de hilos
+18/09/2025 13:42:59	Monitoreo de hilos
+18/09/2025 13:42:59	Ultima interaccion actualizada
+18/09/2025 13:42:59	Cargando configuracion actual de cada hilos
+18/09/2025 13:43:00	Termina carga de configuracion de cada hilo
+18/09/2025 13:43:00	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:43:00	Hilo Cierres
+18/09/2025 13:43:00	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:43:00	Termina hilo gestion de hilos
+18/09/2025 13:43:20	Inicia proceso gestion de hilos
+18/09/2025 13:43:20	Monitoreo de hilos
+18/09/2025 13:43:20	Ultima interaccion actualizada
+18/09/2025 13:43:20	Cargando configuracion actual de cada hilos
+18/09/2025 13:43:21	Termina carga de configuracion de cada hilo
+18/09/2025 13:43:21	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:43:21	Hilo Cierres
+18/09/2025 13:43:21	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:43:21	Termina hilo gestion de hilos
+18/09/2025 13:43:41	Inicia proceso gestion de hilos
+18/09/2025 13:43:41	Monitoreo de hilos
+18/09/2025 13:43:41	Ultima interaccion actualizada
+18/09/2025 13:43:41	Cargando configuracion actual de cada hilos
+18/09/2025 13:43:42	Termina carga de configuracion de cada hilo
+18/09/2025 13:43:42	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:43:42	Hilo Cierres
+18/09/2025 13:43:42	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:43:42	Termina hilo gestion de hilos
+18/09/2025 13:44:02	Inicia proceso gestion de hilos
+18/09/2025 13:44:02	Monitoreo de hilos
+18/09/2025 13:44:02	Ultima interaccion actualizada
+18/09/2025 13:44:02	Cargando configuracion actual de cada hilos
+18/09/2025 13:44:03	Termina carga de configuracion de cada hilo
+18/09/2025 13:44:03	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:44:03	Hilo Cierres
+18/09/2025 13:44:03	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:44:03	Termina hilo gestion de hilos
+18/09/2025 13:44:23	Inicia proceso gestion de hilos
+18/09/2025 13:44:23	Monitoreo de hilos
+18/09/2025 13:44:23	Ultima interaccion actualizada
+18/09/2025 13:44:23	Cargando configuracion actual de cada hilos
+18/09/2025 13:44:24	Termina carga de configuracion de cada hilo
+18/09/2025 13:44:24	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:44:24	Hilo Cierres
+18/09/2025 13:44:24	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:44:24	Termina hilo gestion de hilos
+18/09/2025 13:44:44	Inicia proceso gestion de hilos
+18/09/2025 13:44:44	Monitoreo de hilos
+18/09/2025 13:44:44	Ultima interaccion actualizada
+18/09/2025 13:44:44	Cargando configuracion actual de cada hilos
+18/09/2025 13:44:45	Termina carga de configuracion de cada hilo
+18/09/2025 13:44:45	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:44:45	Hilo Cierres
+18/09/2025 13:44:45	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:44:45	Termina hilo gestion de hilos
+18/09/2025 13:45:05	Inicia proceso gestion de hilos
+18/09/2025 13:45:05	Monitoreo de hilos
+18/09/2025 13:45:05	Ultima interaccion actualizada
+18/09/2025 13:45:05	Cargando configuracion actual de cada hilos
+18/09/2025 13:45:06	Termina carga de configuracion de cada hilo
+18/09/2025 13:45:06	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:45:06	Hilo Cierres
+18/09/2025 13:45:06	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:45:06	Termina hilo gestion de hilos
+18/09/2025 13:45:26	Inicia proceso gestion de hilos
+18/09/2025 13:45:26	Monitoreo de hilos
+18/09/2025 13:45:26	Ultima interaccion actualizada
+18/09/2025 13:45:26	Cargando configuracion actual de cada hilos
+18/09/2025 13:45:27	Termina carga de configuracion de cada hilo
+18/09/2025 13:45:27	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:45:27	Hilo Cierres
+18/09/2025 13:45:27	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:45:27	Termina hilo gestion de hilos
+18/09/2025 13:45:47	Inicia proceso gestion de hilos
+18/09/2025 13:45:47	Monitoreo de hilos
+18/09/2025 13:45:47	Ultima interaccion actualizada
+18/09/2025 13:45:47	Cargando configuracion actual de cada hilos
+18/09/2025 13:45:48	Termina carga de configuracion de cada hilo
+18/09/2025 13:45:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:45:48	Hilo Cierres
+18/09/2025 13:45:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:45:48	Termina hilo gestion de hilos
+18/09/2025 13:46:02	Terminando hilo TTProcesosCierre
+18/09/2025 13:46:08	Inicia proceso gestion de hilos
+18/09/2025 13:46:08	Monitoreo de hilos
+18/09/2025 13:46:08	Ultima interaccion actualizada
+18/09/2025 13:46:08	Cargando configuracion actual de cada hilos
+18/09/2025 13:46:09	Termina carga de configuracion de cada hilo
+18/09/2025 13:46:09	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:46:09	Hilo Cierres
+18/09/2025 13:46:09	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:46:09	Termina hilo gestion de hilos
+18/09/2025 13:46:29	Inicia proceso gestion de hilos
+18/09/2025 13:46:29	Monitoreo de hilos
+18/09/2025 13:46:29	Ultima interaccion actualizada
+18/09/2025 13:46:29	Cargando configuracion actual de cada hilos
+18/09/2025 13:46:29	Termina carga de configuracion de cada hilo
+18/09/2025 13:46:29	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:46:29	Hilo Cierres
+18/09/2025 13:46:29	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:46:29	Termina hilo gestion de hilos
+18/09/2025 13:46:49	Inicia proceso gestion de hilos
+18/09/2025 13:46:49	Monitoreo de hilos
+18/09/2025 13:46:49	Ultima interaccion actualizada
+18/09/2025 13:46:49	Cargando configuracion actual de cada hilos
+18/09/2025 13:46:50	Termina carga de configuracion de cada hilo
+18/09/2025 13:46:50	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:46:50	Hilo Cierres
+18/09/2025 13:46:50	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:46:50	Termina hilo gestion de hilos
+18/09/2025 13:47:05	Validacion de version
+18/09/2025 13:47:05	No hay versiones nuevas
+18/09/2025 13:47:10	Inicia proceso gestion de hilos
+18/09/2025 13:47:10	Monitoreo de hilos
+18/09/2025 13:47:10	Ultima interaccion actualizada
+18/09/2025 13:47:10	Cargando configuracion actual de cada hilos
+18/09/2025 13:47:11	Termina carga de configuracion de cada hilo
+18/09/2025 13:47:11	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:47:11	Hilo Cierres
+18/09/2025 13:47:11	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:47:11	Termina hilo gestion de hilos
+18/09/2025 13:47:31	Inicia proceso gestion de hilos
+18/09/2025 13:47:31	Monitoreo de hilos
+18/09/2025 13:47:31	Ultima interaccion actualizada
+18/09/2025 13:47:31	Cargando configuracion actual de cada hilos
+18/09/2025 13:47:31	Termina carga de configuracion de cada hilo
+18/09/2025 13:47:31	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:47:31	Hilo Cierres
+18/09/2025 13:47:31	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:47:32	Termina hilo gestion de hilos
+18/09/2025 13:47:52	Inicia proceso gestion de hilos
+18/09/2025 13:47:52	Monitoreo de hilos
+18/09/2025 13:47:52	Ultima interaccion actualizada
+18/09/2025 13:47:52	Cargando configuracion actual de cada hilos
+18/09/2025 13:47:52	Termina carga de configuracion de cada hilo
+18/09/2025 13:47:52	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:47:52	Hilo Cierres
+18/09/2025 13:47:52	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:47:52	Termina hilo gestion de hilos
+18/09/2025 13:48:12	Inicia proceso gestion de hilos
+18/09/2025 13:48:12	Monitoreo de hilos
+18/09/2025 13:48:12	Ultima interaccion actualizada
+18/09/2025 13:48:12	Cargando configuracion actual de cada hilos
+18/09/2025 13:48:13	Termina carga de configuracion de cada hilo
+18/09/2025 13:48:13	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:48:13	Hilo Cierres
+18/09/2025 13:48:13	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:48:13	Termina hilo gestion de hilos
+18/09/2025 13:48:33	Inicia proceso gestion de hilos
+18/09/2025 13:48:33	Monitoreo de hilos
+18/09/2025 13:48:33	Ultima interaccion actualizada
+18/09/2025 13:48:33	Cargando configuracion actual de cada hilos
+18/09/2025 13:48:33	Termina carga de configuracion de cada hilo
+18/09/2025 13:48:33	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:48:33	Hilo Cierres
+18/09/2025 13:48:33	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:48:33	Termina hilo gestion de hilos
+18/09/2025 13:48:53	Inicia proceso gestion de hilos
+18/09/2025 13:48:53	Monitoreo de hilos
+18/09/2025 13:48:54	Ultima interaccion actualizada
+18/09/2025 13:48:54	Cargando configuracion actual de cada hilos
+18/09/2025 13:48:54	Termina carga de configuracion de cada hilo
+18/09/2025 13:48:54	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:48:54	Hilo Cierres
+18/09/2025 13:48:54	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:48:54	Termina hilo gestion de hilos
+18/09/2025 13:49:14	Inicia proceso gestion de hilos
+18/09/2025 13:49:14	Monitoreo de hilos
+18/09/2025 13:49:14	Ultima interaccion actualizada
+18/09/2025 13:49:14	Cargando configuracion actual de cada hilos
+18/09/2025 13:49:15	Termina carga de configuracion de cada hilo
+18/09/2025 13:49:15	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:49:15	Hilo Cierres
+18/09/2025 13:49:15	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:49:15	Termina hilo gestion de hilos
+18/09/2025 13:49:35	Inicia proceso gestion de hilos
+18/09/2025 13:49:35	Monitoreo de hilos
+18/09/2025 13:49:35	Ultima interaccion actualizada
+18/09/2025 13:49:35	Cargando configuracion actual de cada hilos
+18/09/2025 13:49:35	Termina carga de configuracion de cada hilo
+18/09/2025 13:49:35	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:49:35	Hilo Cierres
+18/09/2025 13:49:35	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:49:35	Termina hilo gestion de hilos
+18/09/2025 13:49:55	Inicia proceso gestion de hilos
+18/09/2025 13:49:55	Monitoreo de hilos
+18/09/2025 13:49:56	Ultima interaccion actualizada
+18/09/2025 13:49:56	Cargando configuracion actual de cada hilos
+18/09/2025 13:49:56	Termina carga de configuracion de cada hilo
+18/09/2025 13:49:56	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:49:56	Hilo Cierres
+18/09/2025 13:49:56	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:49:56	Termina hilo gestion de hilos
+18/09/2025 13:50:16	Inicia proceso gestion de hilos
+18/09/2025 13:50:16	Monitoreo de hilos
+18/09/2025 13:50:16	Ultima interaccion actualizada
+18/09/2025 13:50:16	Cargando configuracion actual de cada hilos
+18/09/2025 13:50:17	Termina carga de configuracion de cada hilo
+18/09/2025 13:50:17	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:50:17	Hilo Cierres
+18/09/2025 13:50:17	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:50:17	Termina hilo gestion de hilos
+18/09/2025 13:50:37	Inicia proceso gestion de hilos
+18/09/2025 13:50:37	Monitoreo de hilos
+18/09/2025 13:50:37	Ultima interaccion actualizada
+18/09/2025 13:50:37	Cargando configuracion actual de cada hilos
+18/09/2025 13:50:37	Termina carga de configuracion de cada hilo
+18/09/2025 13:50:37	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:50:37	Hilo Cierres
+18/09/2025 13:50:37	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:50:37	Termina hilo gestion de hilos
+18/09/2025 13:50:57	Inicia proceso gestion de hilos
+18/09/2025 13:50:57	Monitoreo de hilos
+18/09/2025 13:50:58	Ultima interaccion actualizada
+18/09/2025 13:50:58	Cargando configuracion actual de cada hilos
+18/09/2025 13:50:58	Termina carga de configuracion de cada hilo
+18/09/2025 13:50:58	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:50:58	Hilo Cierres
+18/09/2025 13:50:58	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:50:58	Termina hilo gestion de hilos
+18/09/2025 13:51:18	Inicia proceso gestion de hilos
+18/09/2025 13:51:18	Monitoreo de hilos
+18/09/2025 13:51:18	Ultima interaccion actualizada
+18/09/2025 13:51:18	Cargando configuracion actual de cada hilos
+18/09/2025 13:51:19	Termina carga de configuracion de cada hilo
+18/09/2025 13:51:19	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:51:19	Hilo Cierres
+18/09/2025 13:51:19	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:51:19	Termina hilo gestion de hilos
+18/09/2025 13:51:39	Inicia proceso gestion de hilos
+18/09/2025 13:51:39	Monitoreo de hilos
+18/09/2025 13:51:39	Ultima interaccion actualizada
+18/09/2025 13:51:39	Cargando configuracion actual de cada hilos
+18/09/2025 13:51:39	Termina carga de configuracion de cada hilo
+18/09/2025 13:51:39	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:51:40	Hilo Cierres
+18/09/2025 13:51:40	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:51:40	Termina hilo gestion de hilos
+18/09/2025 13:52:00	Inicia proceso gestion de hilos
+18/09/2025 13:52:00	Monitoreo de hilos
+18/09/2025 13:52:00	Ultima interaccion actualizada
+18/09/2025 13:52:00	Cargando configuracion actual de cada hilos
+18/09/2025 13:52:00	Termina carga de configuracion de cada hilo
+18/09/2025 13:52:00	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:52:00	Hilo Cierres
+18/09/2025 13:52:00	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:52:00	Termina hilo gestion de hilos
+18/09/2025 13:52:05	Validacion de version
+18/09/2025 13:52:05	No hay versiones nuevas
+18/09/2025 13:52:07	Esperando siguiente ejeucion de autoactualizar
+18/09/2025 13:52:20	Inicia proceso gestion de hilos
+18/09/2025 13:52:20	Monitoreo de hilos
+18/09/2025 13:52:20	Ultima interaccion actualizada
+18/09/2025 13:52:20	Cargando configuracion actual de cada hilos
+18/09/2025 13:52:21	Termina carga de configuracion de cada hilo
+18/09/2025 13:52:21	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:52:21	Hilo Cierres
+18/09/2025 13:52:21	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:52:21	Termina hilo gestion de hilos
+18/09/2025 13:52:41	Inicia proceso gestion de hilos
+18/09/2025 13:52:41	Monitoreo de hilos
+18/09/2025 13:52:41	Ultima interaccion actualizada
+18/09/2025 13:52:41	Cargando configuracion actual de cada hilos
+18/09/2025 13:52:42	Termina carga de configuracion de cada hilo
+18/09/2025 13:52:42	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:52:42	Hilo Cierres
+18/09/2025 13:52:42	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:52:42	Termina hilo gestion de hilos
+18/09/2025 13:53:02	Inicia proceso gestion de hilos
+18/09/2025 13:53:02	Monitoreo de hilos
+18/09/2025 13:53:02	Ultima interaccion actualizada
+18/09/2025 13:53:02	Cargando configuracion actual de cada hilos
+18/09/2025 13:53:02	Termina carga de configuracion de cada hilo
+18/09/2025 13:53:02	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:53:02	Hilo Cierres
+18/09/2025 13:53:02	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:53:02	Termina hilo gestion de hilos
+18/09/2025 13:53:22	Inicia proceso gestion de hilos
+18/09/2025 13:53:22	Monitoreo de hilos
+18/09/2025 13:53:22	Ultima interaccion actualizada
+18/09/2025 13:53:22	Cargando configuracion actual de cada hilos
+18/09/2025 13:53:23	Termina carga de configuracion de cada hilo
+18/09/2025 13:53:23	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:53:23	Hilo Cierres
+18/09/2025 13:53:23	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:53:23	Termina hilo gestion de hilos
+18/09/2025 13:53:43	Inicia proceso gestion de hilos
+18/09/2025 13:53:43	Monitoreo de hilos
+18/09/2025 13:53:43	Ultima interaccion actualizada
+18/09/2025 13:53:43	Cargando configuracion actual de cada hilos
+18/09/2025 13:53:44	Termina carga de configuracion de cada hilo
+18/09/2025 13:53:44	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:53:44	Hilo Cierres
+18/09/2025 13:53:44	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:53:44	Termina hilo gestion de hilos
+18/09/2025 13:54:04	Inicia proceso gestion de hilos
+18/09/2025 13:54:04	Monitoreo de hilos
+18/09/2025 13:54:04	Ultima interaccion actualizada
+18/09/2025 13:54:04	Cargando configuracion actual de cada hilos
+18/09/2025 13:54:04	Termina carga de configuracion de cada hilo
+18/09/2025 13:54:04	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:54:04	Hilo Cierres
+18/09/2025 13:54:04	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:54:04	Termina hilo gestion de hilos
+18/09/2025 13:54:24	Inicia proceso gestion de hilos
+18/09/2025 13:54:24	Monitoreo de hilos
+18/09/2025 13:54:24	Ultima interaccion actualizada
+18/09/2025 13:54:24	Cargando configuracion actual de cada hilos
+18/09/2025 13:54:25	Termina carga de configuracion de cada hilo
+18/09/2025 13:54:25	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:54:25	Hilo Cierres
+18/09/2025 13:54:25	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:54:25	Termina hilo gestion de hilos
+18/09/2025 13:54:45	Inicia proceso gestion de hilos
+18/09/2025 13:54:45	Monitoreo de hilos
+18/09/2025 13:54:45	Ultima interaccion actualizada
+18/09/2025 13:54:45	Cargando configuracion actual de cada hilos
+18/09/2025 13:54:46	Termina carga de configuracion de cada hilo
+18/09/2025 13:54:46	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:54:46	Hilo Cierres
+18/09/2025 13:54:46	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:54:46	Termina hilo gestion de hilos
+18/09/2025 13:55:06	Inicia proceso gestion de hilos
+18/09/2025 13:55:06	Monitoreo de hilos
+18/09/2025 13:55:06	Ultima interaccion actualizada
+18/09/2025 13:55:06	Cargando configuracion actual de cada hilos
+18/09/2025 13:55:06	Termina carga de configuracion de cada hilo
+18/09/2025 13:55:06	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:55:06	Hilo Cierres
+18/09/2025 13:55:06	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:55:06	Termina hilo gestion de hilos
+18/09/2025 13:55:26	Inicia proceso gestion de hilos
+18/09/2025 13:55:26	Monitoreo de hilos
+18/09/2025 13:55:26	Ultima interaccion actualizada
+18/09/2025 13:55:26	Cargando configuracion actual de cada hilos
+18/09/2025 13:55:27	Termina carga de configuracion de cada hilo
+18/09/2025 13:55:27	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:55:27	Hilo Cierres
+18/09/2025 13:55:27	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:55:27	Termina hilo gestion de hilos
+18/09/2025 13:55:47	Inicia proceso gestion de hilos
+18/09/2025 13:55:47	Monitoreo de hilos
+18/09/2025 13:55:47	Ultima interaccion actualizada
+18/09/2025 13:55:47	Cargando configuracion actual de cada hilos
+18/09/2025 13:55:48	Termina carga de configuracion de cada hilo
+18/09/2025 13:55:48	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:55:48	Hilo Cierres
+18/09/2025 13:55:48	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:55:48	Termina hilo gestion de hilos
+18/09/2025 13:56:08	Inicia proceso gestion de hilos
+18/09/2025 13:56:08	Monitoreo de hilos
+18/09/2025 13:56:08	Ultima interaccion actualizada
+18/09/2025 13:56:08	Cargando configuracion actual de cada hilos
+18/09/2025 13:56:08	Termina carga de configuracion de cada hilo
+18/09/2025 13:56:08	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:56:08	Hilo Cierres
+18/09/2025 13:56:08	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:56:08	Termina hilo gestion de hilos
+18/09/2025 13:56:28	Inicia proceso gestion de hilos
+18/09/2025 13:56:28	Monitoreo de hilos
+18/09/2025 13:56:29	Ultima interaccion actualizada
+18/09/2025 13:56:29	Cargando configuracion actual de cada hilos
+18/09/2025 13:56:29	Termina carga de configuracion de cada hilo
+18/09/2025 13:56:29	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:56:29	Hilo Cierres
+18/09/2025 13:56:29	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:56:29	Termina hilo gestion de hilos
+18/09/2025 13:56:49	Inicia proceso gestion de hilos
+18/09/2025 13:56:49	Monitoreo de hilos
+18/09/2025 13:56:49	Ultima interaccion actualizada
+18/09/2025 13:56:49	Cargando configuracion actual de cada hilos
+18/09/2025 13:56:50	Termina carga de configuracion de cada hilo
+18/09/2025 13:56:50	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:56:50	Hilo Cierres
+18/09/2025 13:56:50	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:56:50	Termina hilo gestion de hilos
+18/09/2025 13:57:05	Validacion de version
+18/09/2025 13:57:05	No hay versiones nuevas
+18/09/2025 13:57:10	Inicia proceso gestion de hilos
+18/09/2025 13:57:10	Monitoreo de hilos
+18/09/2025 13:57:10	Ultima interaccion actualizada
+18/09/2025 13:57:10	Cargando configuracion actual de cada hilos
+18/09/2025 13:57:11	Termina carga de configuracion de cada hilo
+18/09/2025 13:57:11	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:57:11	Hilo Cierres
+18/09/2025 13:57:11	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:57:11	Termina hilo gestion de hilos
+18/09/2025 13:57:31	Inicia proceso gestion de hilos
+18/09/2025 13:57:31	Monitoreo de hilos
+18/09/2025 13:57:31	Ultima interaccion actualizada
+18/09/2025 13:57:31	Cargando configuracion actual de cada hilos
+18/09/2025 13:57:31	Termina carga de configuracion de cada hilo
+18/09/2025 13:57:31	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:57:31	Hilo Cierres
+18/09/2025 13:57:31	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:57:31	Termina hilo gestion de hilos
+18/09/2025 13:57:51	Inicia proceso gestion de hilos
+18/09/2025 13:57:51	Monitoreo de hilos
+18/09/2025 13:57:51	Ultima interaccion actualizada
+18/09/2025 13:57:51	Cargando configuracion actual de cada hilos
+18/09/2025 13:57:52	Termina carga de configuracion de cada hilo
+18/09/2025 13:57:52	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:57:52	Hilo Cierres
+18/09/2025 13:57:52	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:57:52	Termina hilo gestion de hilos
+18/09/2025 13:58:12	Inicia proceso gestion de hilos
+18/09/2025 13:58:12	Monitoreo de hilos
+18/09/2025 13:58:12	Ultima interaccion actualizada
+18/09/2025 13:58:12	Cargando configuracion actual de cada hilos
+18/09/2025 13:58:13	Termina carga de configuracion de cada hilo
+18/09/2025 13:58:13	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:58:13	Hilo Cierres
+18/09/2025 13:58:13	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:58:13	Termina hilo gestion de hilos
+18/09/2025 13:58:33	Inicia proceso gestion de hilos
+18/09/2025 13:58:33	Monitoreo de hilos
+18/09/2025 13:58:33	Ultima interaccion actualizada
+18/09/2025 13:58:33	Cargando configuracion actual de cada hilos
+18/09/2025 13:58:33	Termina carga de configuracion de cada hilo
+18/09/2025 13:58:33	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:58:33	Hilo Cierres
+18/09/2025 13:58:33	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:58:33	Termina hilo gestion de hilos
+18/09/2025 13:58:53	Inicia proceso gestion de hilos
+18/09/2025 13:58:53	Monitoreo de hilos
+18/09/2025 13:58:53	Ultima interaccion actualizada
+18/09/2025 13:58:53	Cargando configuracion actual de cada hilos
+18/09/2025 13:58:54	Termina carga de configuracion de cada hilo
+18/09/2025 13:58:54	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:58:54	Hilo Cierres
+18/09/2025 13:58:54	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:58:54	Termina hilo gestion de hilos
+18/09/2025 13:59:14	Inicia proceso gestion de hilos
+18/09/2025 13:59:14	Monitoreo de hilos
+18/09/2025 13:59:14	Ultima interaccion actualizada
+18/09/2025 13:59:14	Cargando configuracion actual de cada hilos
+18/09/2025 13:59:15	Termina carga de configuracion de cada hilo
+18/09/2025 13:59:15	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:59:15	Hilo Cierres
+18/09/2025 13:59:15	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:59:15	Termina hilo gestion de hilos
+18/09/2025 13:59:35	Inicia proceso gestion de hilos
+18/09/2025 13:59:35	Monitoreo de hilos
+18/09/2025 13:59:35	Ultima interaccion actualizada
+18/09/2025 13:59:35	Cargando configuracion actual de cada hilos
+18/09/2025 13:59:35	Termina carga de configuracion de cada hilo
+18/09/2025 13:59:35	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:59:35	Hilo Cierres
+18/09/2025 13:59:35	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:59:35	Termina hilo gestion de hilos
+18/09/2025 13:59:55	Inicia proceso gestion de hilos
+18/09/2025 13:59:55	Monitoreo de hilos
+18/09/2025 13:59:56	Ultima interaccion actualizada
+18/09/2025 13:59:56	Cargando configuracion actual de cada hilos
+18/09/2025 13:59:56	Termina carga de configuracion de cada hilo
+18/09/2025 13:59:56	Inicia ciclo procesamiento de cada hilo
+18/09/2025 13:59:56	Hilo Cierres
+18/09/2025 13:59:56	Termina ciclo procesamiento de cada hilo
+18/09/2025 13:59:56	Termina hilo gestion de hilos
+18/09/2025 14:00:16	Inicia proceso gestion de hilos
+18/09/2025 14:00:16	Monitoreo de hilos
+18/09/2025 14:00:16	Ultima interaccion actualizada
+18/09/2025 14:00:16	Cargando configuracion actual de cada hilos
+18/09/2025 14:00:17	Termina carga de configuracion de cada hilo
+18/09/2025 14:00:17	Inicia ciclo procesamiento de cada hilo
+18/09/2025 14:00:17	Hilo Cierres
+18/09/2025 14:00:17	Termina ciclo procesamiento de cada hilo
+18/09/2025 14:00:17	Termina hilo gestion de hilos
+18/09/2025 14:00:37	Inicia proceso gestion de hilos
+18/09/2025 14:00:37	Monitoreo de hilos
+18/09/2025 14:00:37	Ultima interaccion actualizada
+18/09/2025 14:00:37	Cargando configuracion actual de cada hilos
+18/09/2025 14:00:37	Termina carga de configuracion de cada hilo
+18/09/2025 14:00:37	Inicia ciclo procesamiento de cada hilo
+18/09/2025 14:00:37	Hilo Cierres
+18/09/2025 14:00:37	Termina ciclo procesamiento de cada hilo
+18/09/2025 14:00:38	Termina hilo gestion de hilos
+18/09/2025 14:00:58	Inicia proceso gestion de hilos
+18/09/2025 14:00:58	Monitoreo de hilos
+18/09/2025 14:00:58	Ultima interaccion actualizada
+18/09/2025 14:00:58	Cargando configuracion actual de cada hilos
+18/09/2025 14:00:58	Termina carga de configuracion de cada hilo
+18/09/2025 14:00:58	Inicia ciclo procesamiento de cada hilo
+18/09/2025 14:00:58	Hilo Cierres
+18/09/2025 14:00:58	Termina ciclo procesamiento de cada hilo
+18/09/2025 14:00:58	Termina hilo gestion de hilos
+18/09/2025 14:01:18	Inicia proceso gestion de hilos
+18/09/2025 14:01:18	Monitoreo de hilos
+18/09/2025 14:01:18	Ultima interaccion actualizada
+18/09/2025 14:01:18	Cargando configuracion actual de cada hilos
+18/09/2025 14:01:19	Termina carga de configuracion de cada hilo
+18/09/2025 14:01:19	Inicia ciclo procesamiento de cada hilo
+18/09/2025 14:01:19	Hilo Cierres
+18/09/2025 14:01:19	Termina ciclo procesamiento de cada hilo
+18/09/2025 14:01:19	Termina hilo gestion de hilos
+18/09/2025 14:01:39	Inicia proceso gestion de hilos
+18/09/2025 14:01:39	Monitoreo de hilos
+18/09/2025 14:01:39	Ultima interaccion actualizada
+18/09/2025 14:01:39	Cargando configuracion actual de cada hilos
+18/09/2025 14:01:40	Termina carga de configuracion de cada hilo
+18/09/2025 14:01:40	Inicia ciclo procesamiento de cada hilo
+18/09/2025 14:01:40	Hilo Cierres
+18/09/2025 14:01:40	Termina ciclo procesamiento de cada hilo
+18/09/2025 14:01:40	Termina hilo gestion de hilos

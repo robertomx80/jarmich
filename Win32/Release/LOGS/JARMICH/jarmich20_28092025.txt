@@ -1,0 +1,39 @@
+28/09/2025 00:05:54	********** INICIA APLICACION **********
+28/09/2025 00:05:54	A1
+28/09/2025 00:05:54	Esperando para iniciar 5 segundos
+28/09/2025 00:05:54	A2
+28/09/2025 00:05:54	A3
+28/09/2025 00:05:54	A4
+28/09/2025 00:05:54	T1
+28/09/2025 00:05:54	T2
+28/09/2025 00:05:54	A FIN
+28/09/2025 04:47:19	********** INICIA APLICACION **********
+28/09/2025 04:47:19	A1
+28/09/2025 04:47:19	Esperando para iniciar 5 segundos
+28/09/2025 04:47:19	A2
+28/09/2025 04:47:19	A3
+28/09/2025 04:47:20	A4
+28/09/2025 04:47:20	T1
+28/09/2025 04:47:20	T2
+28/09/2025 04:47:20	A FIN
+28/09/2025 04:47:24	B1
+28/09/2025 04:47:24	B2
+28/09/2025 04:47:24	Creando hilos
+28/09/2025 04:47:24	Inicializando la configuracion
+28/09/2025 04:47:24	Validar el archivo de conexion TNSNAMES
+28/09/2025 04:47:24	Creando conexiones
+28/09/2025 04:47:25	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+28/09/2025 04:47:25	La tabla TJM_JSON_TEMP ya existe
+28/09/2025 04:47:25	Descargfar guardian
+28/09/2025 04:47:25	Tarea terminada
+28/09/2025 04:47:25	Descargando
+28/09/2025 13:51:03	********** INICIA APLICACION **********
+28/09/2025 13:51:03	A1
+28/09/2025 13:51:03	Esperando para iniciar 5 segundos
+28/09/2025 13:51:03	A2
+28/09/2025 13:51:03	A3
+28/09/2025 13:51:03	A4
+28/09/2025 13:51:03	T1
+28/09/2025 13:51:03	T2
+28/09/2025 13:51:03	A FIN

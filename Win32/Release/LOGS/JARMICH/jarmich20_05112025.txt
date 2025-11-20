@@ -1,0 +1,742 @@
+05/11/2025 14:34:24	********** INICIA APLICACION **********
+05/11/2025 14:34:24	A1
+05/11/2025 14:34:24	Esperando para iniciar 5 segundos
+05/11/2025 14:34:24	A2
+05/11/2025 14:34:24	A3
+05/11/2025 14:34:24	A4
+05/11/2025 14:34:24	T1
+05/11/2025 14:34:24	T2
+05/11/2025 14:34:24	A FIN
+05/11/2025 14:34:29	B1
+05/11/2025 14:34:29	B2
+05/11/2025 14:34:29	Creando hilos
+05/11/2025 14:34:29	Inicializando la configuracion
+05/11/2025 14:34:29	Validar el archivo de conexion TNSNAMES
+05/11/2025 14:34:29	Creando conexiones
+05/11/2025 14:34:29	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+05/11/2025 14:34:29	La tabla TJM_JSON_TEMP ya existe
+05/11/2025 14:34:29	Descargfar guardian
+05/11/2025 14:34:29	Tarea terminada
+05/11/2025 14:34:29	Descargando
+05/11/2025 14:34:31	Descargado
+05/11/2025 14:34:31	Guardian Iniciado
+05/11/2025 14:34:31	AutoActualizador iniciado
+05/11/2025 14:34:31	Conexiones creadas
+05/11/2025 14:34:31	Configuraciones iniciales cargadas
+05/11/2025 14:34:31	Creando Hilos
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Alertas Creado
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Alertas Creado
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Tickets Creado
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Acumulados Creado
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Sincronizacion Creado
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Sincronizacion Acum CreadoCreado
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Acumulados Creado
+05/11/2025 14:34:31	Hilo en cola
+05/11/2025 14:34:31	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo de Resurtido Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Acumulados Creado
+05/11/2025 14:34:32	Hilo en cola
+05/11/2025 14:34:32	Hilo de Alertas Creado
+05/11/2025 14:34:32	Termina Timer Inicial
+05/11/2025 14:34:32	B FIN
+05/11/2025 14:34:32	Auto Actualzar
+05/11/2025 14:34:32	Esperando siguiente ejeucion de autoactualizar
+05/11/2025 14:34:52	Inicia proceso gestion de hilos
+05/11/2025 14:34:52	Monitoreo de hilos
+05/11/2025 14:34:52	Ultima interaccion actualizada
+05/11/2025 14:34:52	Cargando configuracion actual de cada hilos
+05/11/2025 14:34:52	Error al buscar el valor de la configuracion: Select conf_valor from tconfiguracionv2 where conf_master='TICKETS' and conf_registro='INTERVALO'
+ internal Firebird consistency check (can't continue after bugcheck)
+05/11/2025 14:34:52	Configuracion de intervalo incorrecta, se usa default
+05/11/2025 14:34:52	Error al buscar el valor de la configuracion: Select conf_valor from tconfiguracionv2 where conf_master='OLIMPIADAS' and conf_registro='TIMEOUT'
+ internal Firebird consistency check (can't continue after bugcheck)
+05/11/2025 14:34:52	Configuracion de intervalo incorrecta, se usa default
+05/11/2025 14:34:52	Termina carga de configuracion de cada hilo
+05/11/2025 14:34:52	Inicia ciclo procesamiento de cada hilo
+05/11/2025 14:34:52	Hilo Alertas
+05/11/2025 14:34:52	Hilo Eventos
+05/11/2025 14:34:52	Hillo Tickets
+05/11/2025 14:34:52	Hilo Acumulados
+05/11/2025 14:34:52	Hilo Cierres
+05/11/2025 14:34:52	Hilo Campañas
+05/11/2025 14:34:52	Hilo Documentosm de pago
+05/11/2025 14:34:53	Hilo Posciones hoy
+05/11/2025 14:34:53	Hilo Olimpiadas
+05/11/2025 14:34:53	Hilo Egresos
+05/11/2025 14:34:53	Hilo Resurtido
+05/11/2025 14:34:53	Hilo Abasto
+05/11/2025 14:34:53	Hilo Agente
+05/11/2025 14:34:53	Termina ciclo procesamiento de cada hilo
+05/11/2025 14:34:53	Termina hilo gestion de hilos
+05/11/2025 14:34:53	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:53	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:53	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+05/11/2025 14:34:53	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:53	Terminando hilo TSincroAbasto
+05/11/2025 14:34:53	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:55	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:56	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:56	Terminando hilo TTResurtido
+05/11/2025 14:34:57	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:58	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:34:59	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:00	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:01	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:02	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:03	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:04	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:05	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:06	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:07	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:08	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:09	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:10	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:11	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:12	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:24	********** INICIA APLICACION **********
+05/11/2025 14:35:24	A1
+05/11/2025 14:35:24	Esperando para iniciar 5 segundos
+05/11/2025 14:35:24	A2
+05/11/2025 14:35:24	A3
+05/11/2025 14:35:24	A4
+05/11/2025 14:35:24	T1
+05/11/2025 14:35:24	T2
+05/11/2025 14:35:24	A FIN
+05/11/2025 14:35:29	B1
+05/11/2025 14:35:29	B2
+05/11/2025 14:35:29	Creando hilos
+05/11/2025 14:35:29	Inicializando la configuracion
+05/11/2025 14:35:29	Validar el archivo de conexion TNSNAMES
+05/11/2025 14:35:29	Creando conexiones
+05/11/2025 14:35:29	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+05/11/2025 14:35:29	La tabla TJM_JSON_TEMP ya existe
+05/11/2025 14:35:29	Descargfar guardian
+05/11/2025 14:35:29	Tarea terminada
+05/11/2025 14:35:29	Descargando
+05/11/2025 14:35:30	Descargado
+05/11/2025 14:35:30	Guardian Iniciado
+05/11/2025 14:35:30	AutoActualizador iniciado
+05/11/2025 14:35:30	Conexiones creadas
+05/11/2025 14:35:30	Configuraciones iniciales cargadas
+05/11/2025 14:35:30	Creando Hilos
+05/11/2025 14:35:30	Hilo en cola
+05/11/2025 14:35:30	Hilo de Alertas Creado
+05/11/2025 14:35:30	Hilo en cola
+05/11/2025 14:35:30	Hilo de Alertas Creado
+05/11/2025 14:35:30	Hilo en cola
+05/11/2025 14:35:30	Hilo de Tickets Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Sincronizacion Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Sincronizacion Acum CreadoCreado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo de Resurtido Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Acumulados Creado
+05/11/2025 14:35:31	Hilo en cola
+05/11/2025 14:35:31	Hilo de Alertas Creado
+05/11/2025 14:35:31	Termina Timer Inicial
+05/11/2025 14:35:31	B FIN
+05/11/2025 14:35:31	Auto Actualzar
+05/11/2025 14:35:31	Esperando siguiente ejeucion de autoactualizar
+05/11/2025 14:35:51	Inicia proceso gestion de hilos
+05/11/2025 14:35:51	Monitoreo de hilos
+05/11/2025 14:35:51	Ultima interaccion actualizada
+05/11/2025 14:35:51	Cargando configuracion actual de cada hilos
+05/11/2025 14:35:51	Error al buscar el valor de la configuracion: Select conf_valor from tconfiguracionv2 where conf_master='ABASTO' and conf_registro='ACTIVO'
+ internal Firebird consistency check (can't continue after bugcheck)
+05/11/2025 14:35:52	Termina carga de configuracion de cada hilo
+05/11/2025 14:35:52	Inicia ciclo procesamiento de cada hilo
+05/11/2025 14:35:52	Hilo Alertas
+05/11/2025 14:35:52	Hilo Eventos
+05/11/2025 14:35:52	Hillo Tickets
+05/11/2025 14:35:52	Hilo Acumulados
+05/11/2025 14:35:52	Hilo Cierres
+05/11/2025 14:35:52	Hilo Campañas
+05/11/2025 14:35:52	Hilo Documentosm de pago
+05/11/2025 14:35:52	Hilo Posciones hoy
+05/11/2025 14:35:52	Hilo Olimpiadas
+05/11/2025 14:35:52	Hilo Egresos
+05/11/2025 14:35:52	Hilo Resurtido
+05/11/2025 14:35:52	Hilo Agente
+05/11/2025 14:35:52	Termina ciclo procesamiento de cada hilo
+05/11/2025 14:35:52	Termina hilo gestion de hilos
+05/11/2025 14:35:52	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+05/11/2025 14:35:52	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+05/11/2025 14:35:54	Terminando hilo TTProcesosCierre
+05/11/2025 14:35:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:54	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:55	Terminando hilo TTResurtido
+05/11/2025 14:35:56	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:56	No se puede conectar a la base JARMICH: Error al conectar con la base JARMICH: I/O error during "CreateFile (open)" operation for file "JARMICH"
+Error while trying to open file
+El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. 
+05/11/2025 14:35:57	Terminando hilo THCampania
+05/11/2025 15:12:50	********** INICIA APLICACION **********
+05/11/2025 15:12:50	A1
+05/11/2025 15:12:50	Esperando para iniciar 5 segundos
+05/11/2025 15:12:50	A2
+05/11/2025 15:12:50	A3
+05/11/2025 15:12:50	A4
+05/11/2025 15:12:50	T1
+05/11/2025 15:12:50	T2
+05/11/2025 15:12:50	A FIN
+05/11/2025 15:12:55	B1
+05/11/2025 15:12:55	B2
+05/11/2025 15:12:55	Creando hilos
+05/11/2025 15:12:55	Inicializando la configuracion
+05/11/2025 15:12:55	Validar el archivo de conexion TNSNAMES
+05/11/2025 15:12:55	Creando conexiones
+05/11/2025 15:12:55	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+05/11/2025 15:12:55	La tabla TJM_JSON_TEMP ya existe
+05/11/2025 15:12:55	Descargfar guardian
+05/11/2025 15:12:55	Tarea terminada
+05/11/2025 15:12:55	Descargando
+05/11/2025 15:12:56	Descargado
+05/11/2025 15:12:56	Guardian Iniciado
+05/11/2025 15:12:56	AutoActualizador iniciado
+05/11/2025 15:12:56	Conexiones creadas
+05/11/2025 15:12:56	No se puede conectar a la base SISTEMA: Error al conectar con la base SISTEMA: I/O error during "CreateFile (open)" operation for file "SISTEMA"
+Error while trying to open file
+El sistema no puede encontrar el archivo especificado. 
+05/11/2025 15:12:56	Id de sitio no disponible
+05/11/2025 15:12:56	El valor de la configuracion de intervalo de hilos no es valida
+05/11/2025 15:12:56	El valor del numero maximo de hilos no es valida
+05/11/2025 15:12:56	Termina Timer Inicial
+05/11/2025 15:12:56	B FIN
+05/11/2025 15:12:56	Auto Actualzar
+05/11/2025 15:12:57	Esperando siguiente ejeucion de autoactualizar
+05/11/2025 15:17:07	********** INICIA APLICACION **********
+05/11/2025 15:17:07	A1
+05/11/2025 15:17:07	Esperando para iniciar 5 segundos
+05/11/2025 15:17:07	A2
+05/11/2025 15:17:07	A3
+05/11/2025 15:17:07	A4
+05/11/2025 15:17:07	T1
+05/11/2025 15:17:07	T2
+05/11/2025 15:17:07	A FIN
+05/11/2025 15:17:12	B1
+05/11/2025 15:17:12	B2
+05/11/2025 15:17:12	Creando hilos
+05/11/2025 15:17:12	Inicializando la configuracion
+05/11/2025 15:17:12	Validar el archivo de conexion TNSNAMES
+05/11/2025 15:17:12	Creando conexiones
+05/11/2025 15:17:12	Error creando tabla tconfiguracion: unsuccessful metadata update
+Table TCONFIGURACIONV2 already exists
+05/11/2025 15:17:12	La tabla TJM_JSON_TEMP ya existe
+05/11/2025 15:17:12	Descargfar guardian
+05/11/2025 15:17:12	Tarea terminada
+05/11/2025 15:17:12	Descargando
+05/11/2025 15:17:13	Descargado
+05/11/2025 15:17:13	Guardian Iniciado
+05/11/2025 15:17:14	AutoActualizador iniciado
+05/11/2025 15:17:14	Conexiones creadas
+05/11/2025 15:17:14	Configuraciones iniciales cargadas
+05/11/2025 15:17:14	Creando Hilos
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Alertas Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Alertas Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Tickets Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Sincronizacion Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Sincronizacion Acum CreadoCreado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo de Resurtido Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Acumulados Creado
+05/11/2025 15:17:14	Hilo en cola
+05/11/2025 15:17:14	Hilo de Alertas Creado
+05/11/2025 15:17:14	Termina Timer Inicial
+05/11/2025 15:17:14	B FIN
+05/11/2025 15:17:14	Auto Actualzar
+05/11/2025 15:17:14	Esperando siguiente ejeucion de autoactualizar
+05/11/2025 15:17:34	Inicia proceso gestion de hilos
+05/11/2025 15:17:34	Monitoreo de hilos
+05/11/2025 15:17:34	Ultima interaccion actualizada
+05/11/2025 15:17:34	Cargando configuracion actual de cada hilos
+05/11/2025 15:17:35	Termina carga de configuracion de cada hilo
+05/11/2025 15:17:35	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:17:35	Hilo Alertas
+05/11/2025 15:17:36	Hilo Eventos
+05/11/2025 15:17:36	Hillo Tickets
+05/11/2025 15:17:36	Hilo Acumulados
+05/11/2025 15:17:36	Hilo Cierres
+05/11/2025 15:17:36	Hilo Campañas
+05/11/2025 15:17:36	Hilo Documentosm de pago
+05/11/2025 15:17:36	Hilo Posciones hoy
+05/11/2025 15:17:36	Hilo Olimpiadas
+05/11/2025 15:17:36	Hilo Egresos
+05/11/2025 15:17:36	Hilo Resurtido
+05/11/2025 15:17:36	Hilo Abasto
+05/11/2025 15:17:36	Hilo Agente
+05/11/2025 15:17:36	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:17:36	Termina hilo gestion de hilos
+05/11/2025 15:17:36	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+05/11/2025 15:17:36	Terminando hilo TSincroAbasto
+05/11/2025 15:17:36	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+05/11/2025 15:17:38	Terminando hilo TTProcesosCierre
+05/11/2025 15:17:39	Terminando hilo TTResurtido
+05/11/2025 15:17:40	Terminando hilo THCampania
+05/11/2025 15:17:56	Inicia proceso gestion de hilos
+05/11/2025 15:17:56	Monitoreo de hilos
+05/11/2025 15:17:56	Ultima interaccion actualizada
+05/11/2025 15:17:56	Cargando configuracion actual de cada hilos
+05/11/2025 15:17:56	Termina carga de configuracion de cada hilo
+05/11/2025 15:17:56	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:17:56	Hilo Alertas
+05/11/2025 15:17:56	Hilo Eventos
+05/11/2025 15:17:56	Hillo Tickets
+05/11/2025 15:17:56	Hilo Acumulados
+05/11/2025 15:17:56	Hilo Cierres
+05/11/2025 15:17:56	Hilo Campañas
+05/11/2025 15:17:56	Hilo Documentosm de pago
+05/11/2025 15:17:56	Hilo Posciones hoy
+05/11/2025 15:17:56	Hilo Olimpiadas
+05/11/2025 15:17:56	Hilo Egresos
+05/11/2025 15:17:56	Hilo Resurtido
+05/11/2025 15:17:56	Hilo Abasto
+05/11/2025 15:17:56	Hilo Agente
+05/11/2025 15:17:56	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:17:57	Termina hilo gestion de hilos
+05/11/2025 15:18:14	Inicinado actualizacion de conteo
+05/11/2025 15:18:14	Obteniendo informacion de conteo de: 2025-11-05
+05/11/2025 15:18:24	INICIA SINCRONIZACION DE CONTEO
+05/11/2025 15:18:24	ERROR: ERROR sin datos de sitio
+05/11/2025 15:18:24	TERMINAL SINCRONIZACION DE CONTEO
+05/11/2025 15:18:24	Inicia proceso gestion de hilos
+05/11/2025 15:18:24	Monitoreo de hilos
+05/11/2025 15:18:24	Ultima interaccion actualizada
+05/11/2025 15:18:24	Cargando configuracion actual de cada hilos
+05/11/2025 15:18:25	Termina carga de configuracion de cada hilo
+05/11/2025 15:18:25	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:18:25	Hilo Alertas
+05/11/2025 15:18:25	Hilo Eventos
+05/11/2025 15:18:25	Hillo Tickets
+05/11/2025 15:18:25	Hilo Acumulados
+05/11/2025 15:18:25	Hilo Cierres
+05/11/2025 15:18:25	Hilo Campañas
+05/11/2025 15:18:25	Hilo Documentosm de pago
+05/11/2025 15:18:25	Hilo Posciones hoy
+05/11/2025 15:18:25	Hilo Olimpiadas
+05/11/2025 15:18:25	Hilo Egresos
+05/11/2025 15:18:25	Hilo Resurtido
+05/11/2025 15:18:25	Hilo Abasto
+05/11/2025 15:18:25	Hilo Agente
+05/11/2025 15:18:25	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:18:25	Termina hilo gestion de hilos
+05/11/2025 15:18:45	Inicia proceso gestion de hilos
+05/11/2025 15:18:45	Monitoreo de hilos
+05/11/2025 15:18:45	Ultima interaccion actualizada
+05/11/2025 15:18:45	Cargando configuracion actual de cada hilos
+05/11/2025 15:18:46	Termina carga de configuracion de cada hilo
+05/11/2025 15:18:46	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:18:46	Hilo Alertas
+05/11/2025 15:18:46	Hilo Eventos
+05/11/2025 15:18:46	Hillo Tickets
+05/11/2025 15:18:46	Hilo Acumulados
+05/11/2025 15:18:46	Hilo Cierres
+05/11/2025 15:18:46	Hilo Campañas
+05/11/2025 15:18:46	Hilo Documentosm de pago
+05/11/2025 15:18:46	Hilo Posciones hoy
+05/11/2025 15:18:46	Hilo Olimpiadas
+05/11/2025 15:18:46	Hilo Egresos
+05/11/2025 15:18:46	Hilo Resurtido
+05/11/2025 15:18:46	Hilo Abasto
+05/11/2025 15:18:46	Hilo Agente
+05/11/2025 15:18:46	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:18:46	Termina hilo gestion de hilos
+05/11/2025 15:19:06	Inicia proceso gestion de hilos
+05/11/2025 15:19:06	Monitoreo de hilos
+05/11/2025 15:19:06	Ultima interaccion actualizada
+05/11/2025 15:19:06	Cargando configuracion actual de cada hilos
+05/11/2025 15:19:06	Termina carga de configuracion de cada hilo
+05/11/2025 15:19:06	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:19:06	Hilo Alertas
+05/11/2025 15:19:06	Hilo Eventos
+05/11/2025 15:19:06	Hillo Tickets
+05/11/2025 15:19:06	Hilo Acumulados
+05/11/2025 15:19:06	Hilo Cierres
+05/11/2025 15:19:06	Hilo Campañas
+05/11/2025 15:19:06	Hilo Documentosm de pago
+05/11/2025 15:19:06	Hilo Posciones hoy
+05/11/2025 15:19:06	Hilo Olimpiadas
+05/11/2025 15:19:06	Hilo Egresos
+05/11/2025 15:19:06	Hilo Resurtido
+05/11/2025 15:19:06	Hilo Abasto
+05/11/2025 15:19:07	Hilo Agente
+05/11/2025 15:19:07	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:19:07	Termina hilo gestion de hilos
+05/11/2025 15:19:27	Inicia proceso gestion de hilos
+05/11/2025 15:19:27	JARMICH DESHABILITADO - Deteniendo todos los hilos...
+05/11/2025 15:19:27	Hilos en espera. Jarmich deshabilitado correctamente.
+05/11/2025 15:19:27	JARMICH DESHABILITADO - Hilos detenidos
+05/11/2025 15:19:27	Termina hilo gestion de hilos
+05/11/2025 15:19:47	Inicia proceso gestion de hilos
+05/11/2025 15:19:47	Termina hilo gestion de hilos
+05/11/2025 15:20:07	Inicia proceso gestion de hilos
+05/11/2025 15:20:07	Termina hilo gestion de hilos
+05/11/2025 15:20:27	Inicia proceso gestion de hilos
+05/11/2025 15:20:27	Termina hilo gestion de hilos
+05/11/2025 15:20:47	Inicia proceso gestion de hilos
+05/11/2025 15:20:47	Termina hilo gestion de hilos
+05/11/2025 15:21:07	Inicia proceso gestion de hilos
+05/11/2025 15:21:07	Termina hilo gestion de hilos
+05/11/2025 15:21:24	Inicinado actualizacion de conteo
+05/11/2025 15:21:24	Obteniendo informacion de conteo de: 2025-11-05
+05/11/2025 15:21:35	INICIA SINCRONIZACION DE CONTEO
+05/11/2025 15:21:35	ERROR: ERROR sin datos de sitio
+05/11/2025 15:21:35	TERMINAL SINCRONIZACION DE CONTEO
+05/11/2025 15:21:35	Inicia proceso gestion de hilos
+05/11/2025 15:21:35	JARMICH HABILITADO - Reiniciando todos los hilos...
+05/11/2025 15:21:35	Hilos reiniciados. Jarmich habilitado y listo para operar.
+05/11/2025 15:21:35	JARMICH HABILITADO - Hilos reiniciados
+05/11/2025 15:21:35	Monitoreo de hilos
+05/11/2025 15:21:35	Ultima interaccion actualizada
+05/11/2025 15:21:35	Cargando configuracion actual de cada hilos
+05/11/2025 15:21:35	Termina carga de configuracion de cada hilo
+05/11/2025 15:21:35	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:21:35	Hilo Alertas
+05/11/2025 15:21:35	Hilo Eventos
+05/11/2025 15:21:36	Hillo Tickets
+05/11/2025 15:21:36	Hilo Acumulados
+05/11/2025 15:21:36	Hilo Cierres
+05/11/2025 15:21:36	Hilo Campañas
+05/11/2025 15:21:36	Hilo Documentosm de pago
+05/11/2025 15:21:36	Hilo Posciones hoy
+05/11/2025 15:21:36	Hilo Olimpiadas
+05/11/2025 15:21:36	Hilo Egresos
+05/11/2025 15:21:36	Hilo Resurtido
+05/11/2025 15:21:36	Hilo Abasto
+05/11/2025 15:21:36	Hilo Agente
+05/11/2025 15:21:36	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:21:36	Termina hilo gestion de hilos
+05/11/2025 15:21:56	Inicia proceso gestion de hilos
+05/11/2025 15:21:56	Monitoreo de hilos
+05/11/2025 15:21:56	Ultima interaccion actualizada
+05/11/2025 15:21:56	Cargando configuracion actual de cada hilos
+05/11/2025 15:21:56	Termina carga de configuracion de cada hilo
+05/11/2025 15:21:56	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:21:56	Hilo Alertas
+05/11/2025 15:21:56	Hilo Eventos
+05/11/2025 15:21:56	Hillo Tickets
+05/11/2025 15:21:56	Hilo Acumulados
+05/11/2025 15:21:56	Hilo Cierres
+05/11/2025 15:21:56	Hilo Campañas
+05/11/2025 15:21:56	Hilo Documentosm de pago
+05/11/2025 15:21:56	Hilo Posciones hoy
+05/11/2025 15:21:56	Hilo Olimpiadas
+05/11/2025 15:21:56	Hilo Egresos
+05/11/2025 15:21:56	Hilo Resurtido
+05/11/2025 15:21:57	Hilo Abasto
+05/11/2025 15:21:57	Hilo Agente
+05/11/2025 15:21:57	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:21:57	Termina hilo gestion de hilos
+05/11/2025 15:21:57	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+05/11/2025 15:21:57	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+05/11/2025 15:21:59	Terminando hilo TSincroAbasto
+05/11/2025 15:22:01	Terminando hilo TTResurtido
+05/11/2025 15:22:01	Terminando hilo TTProcesosCierre
+05/11/2025 15:22:02	Terminando hilo THCampania
+05/11/2025 15:22:14	Validacion de version
+05/11/2025 15:22:14	No hay versiones nuevas
+05/11/2025 15:22:17	Inicia proceso gestion de hilos
+05/11/2025 15:22:17	Monitoreo de hilos
+05/11/2025 15:22:17	Ultima interaccion actualizada
+05/11/2025 15:22:17	Cargando configuracion actual de cada hilos
+05/11/2025 15:22:17	Termina carga de configuracion de cada hilo
+05/11/2025 15:22:17	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:22:17	Hilo Alertas
+05/11/2025 15:22:17	Hilo Eventos
+05/11/2025 15:22:17	Hillo Tickets
+05/11/2025 15:22:17	Hilo Acumulados
+05/11/2025 15:22:17	Hilo Cierres
+05/11/2025 15:22:17	Hilo Campañas
+05/11/2025 15:22:17	Hilo Documentosm de pago
+05/11/2025 15:22:17	Hilo Posciones hoy
+05/11/2025 15:22:18	Hilo Olimpiadas
+05/11/2025 15:22:18	Hilo Egresos
+05/11/2025 15:22:18	Hilo Resurtido
+05/11/2025 15:22:18	Hilo Abasto
+05/11/2025 15:22:18	Hilo Agente
+05/11/2025 15:22:18	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:22:18	Termina hilo gestion de hilos
+05/11/2025 15:22:38	Inicia proceso gestion de hilos
+05/11/2025 15:22:38	JARMICH DESHABILITADO - Deteniendo todos los hilos...
+05/11/2025 15:22:38	Hilos en espera. Jarmich deshabilitado correctamente.
+05/11/2025 15:22:38	JARMICH DESHABILITADO - Hilos detenidos
+05/11/2025 15:22:38	Termina hilo gestion de hilos
+05/11/2025 15:22:58	Inicia proceso gestion de hilos
+05/11/2025 15:22:58	Termina hilo gestion de hilos
+05/11/2025 15:23:18	Inicia proceso gestion de hilos
+05/11/2025 15:23:18	Termina hilo gestion de hilos
+05/11/2025 15:23:38	Inicia proceso gestion de hilos
+05/11/2025 15:23:38	Termina hilo gestion de hilos
+05/11/2025 15:23:58	Inicia proceso gestion de hilos
+05/11/2025 15:23:58	Termina hilo gestion de hilos
+05/11/2025 15:24:18	Inicia proceso gestion de hilos
+05/11/2025 15:24:18	Termina hilo gestion de hilos
+05/11/2025 15:24:38	Inicia proceso gestion de hilos
+05/11/2025 15:24:38	Termina hilo gestion de hilos
+05/11/2025 15:24:58	Inicia proceso gestion de hilos
+05/11/2025 15:24:58	Termina hilo gestion de hilos
+05/11/2025 15:25:18	Inicia proceso gestion de hilos
+05/11/2025 15:25:18	Termina hilo gestion de hilos
+05/11/2025 15:25:38	Inicia proceso gestion de hilos
+05/11/2025 15:25:38	Termina hilo gestion de hilos
+05/11/2025 15:25:58	Inicia proceso gestion de hilos
+05/11/2025 15:25:58	JARMICH HABILITADO - Reiniciando todos los hilos...
+05/11/2025 15:25:58	Hilos reiniciados. Jarmich habilitado y listo para operar.
+05/11/2025 15:25:58	JARMICH HABILITADO - Hilos reiniciados
+05/11/2025 15:25:58	Monitoreo de hilos
+05/11/2025 15:25:58	Ultima interaccion actualizada
+05/11/2025 15:25:58	Cargando configuracion actual de cada hilos
+05/11/2025 15:26:01	Termina carga de configuracion de cada hilo
+05/11/2025 15:26:01	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:26:01	Hilo Alertas
+05/11/2025 15:26:01	Hilo Eventos
+05/11/2025 15:26:02	Hillo Tickets
+05/11/2025 15:26:02	Hilo Acumulados
+05/11/2025 15:26:02	Hilo Cierres
+05/11/2025 15:26:02	Hilo Campañas
+05/11/2025 15:26:02	Hilo Documentosm de pago
+05/11/2025 15:26:02	Hilo Posciones hoy
+05/11/2025 15:26:02	Hilo Olimpiadas
+05/11/2025 15:26:02	Hilo Egresos
+05/11/2025 15:26:02	Hilo Resurtido
+05/11/2025 15:26:02	Hilo Abasto
+05/11/2025 15:26:02	Hilo Agente
+05/11/2025 15:26:02	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:26:02	Termina hilo gestion de hilos
+05/11/2025 15:26:22	Inicia proceso gestion de hilos
+05/11/2025 15:26:22	Monitoreo de hilos
+05/11/2025 15:26:22	Ultima interaccion actualizada
+05/11/2025 15:26:22	Cargando configuracion actual de cada hilos
+05/11/2025 15:26:25	Termina carga de configuracion de cada hilo
+05/11/2025 15:26:25	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:26:25	Hilo Alertas
+05/11/2025 15:26:25	Hilo Eventos
+05/11/2025 15:26:25	Hillo Tickets
+05/11/2025 15:26:25	Hilo Acumulados
+05/11/2025 15:26:25	Hilo Cierres
+05/11/2025 15:26:25	Hilo Campañas
+05/11/2025 15:26:25	Hilo Documentosm de pago
+05/11/2025 15:26:25	Hilo Posciones hoy
+05/11/2025 15:26:25	Hilo Olimpiadas
+05/11/2025 15:26:25	Hilo Egresos
+05/11/2025 15:26:25	Hilo Resurtido
+05/11/2025 15:26:25	Hilo Abasto
+05/11/2025 15:26:25	Hilo Agente
+05/11/2025 15:26:26	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:26:26	Termina hilo gestion de hilos
+05/11/2025 15:26:26	SELECT first 50 * FROM KEVENTO order by KEV_FECHA
+
+05/11/2025 15:26:26	Estado: ERROR
+Mensaje: OcurriÃ³ un error al insertar un registro. Mensaje del servidor: 
+05/11/2025 15:26:27	Terminando hilo TSincroAbasto
+05/11/2025 15:26:30	Terminando hilo TTProcesosCierre
+05/11/2025 15:26:30	Terminando hilo TTResurtido
+05/11/2025 15:26:32	Terminando hilo THCampania
+05/11/2025 15:26:46	Inicia proceso gestion de hilos
+05/11/2025 15:26:46	Monitoreo de hilos
+05/11/2025 15:26:46	Ultima interaccion actualizada
+05/11/2025 15:26:46	Cargando configuracion actual de cada hilos
+05/11/2025 15:26:51	Termina carga de configuracion de cada hilo
+05/11/2025 15:26:51	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:26:51	Hilo Alertas
+05/11/2025 15:26:51	Hilo Eventos
+05/11/2025 15:26:51	Hillo Tickets
+05/11/2025 15:26:51	Hilo Acumulados
+05/11/2025 15:26:51	Hilo Cierres
+05/11/2025 15:26:51	Hilo Campañas
+05/11/2025 15:26:51	Hilo Documentosm de pago
+05/11/2025 15:26:51	Hilo Posciones hoy
+05/11/2025 15:26:51	Hilo Olimpiadas
+05/11/2025 15:26:51	Hilo Egresos
+05/11/2025 15:26:51	Hilo Resurtido
+05/11/2025 15:26:51	Hilo Abasto
+05/11/2025 15:26:51	Hilo Agente
+05/11/2025 15:26:51	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:26:51	Termina hilo gestion de hilos
+05/11/2025 15:27:11	Inicia proceso gestion de hilos
+05/11/2025 15:27:12	Monitoreo de hilos
+05/11/2025 15:27:12	Ultima interaccion actualizada
+05/11/2025 15:27:12	Cargando configuracion actual de cada hilos
+05/11/2025 15:27:16	Termina carga de configuracion de cada hilo
+05/11/2025 15:27:16	Inicia ciclo procesamiento de cada hilo
+05/11/2025 15:27:16	Hilo Alertas
+05/11/2025 15:27:16	Hilo Eventos
+05/11/2025 15:27:16	Hillo Tickets
+05/11/2025 15:27:16	Hilo Acumulados
+05/11/2025 15:27:16	Hilo Cierres
+05/11/2025 15:27:16	Hilo Campañas
+05/11/2025 15:27:16	Hilo Documentosm de pago
+05/11/2025 15:27:16	Hilo Posciones hoy
+05/11/2025 15:27:16	Hilo Olimpiadas
+05/11/2025 15:27:16	Hilo Egresos
+05/11/2025 15:27:16	Hilo Resurtido
+05/11/2025 15:27:16	Hilo Abasto
+05/11/2025 15:27:16	Hilo Agente
+05/11/2025 15:27:16	Termina ciclo procesamiento de cada hilo
+05/11/2025 15:27:16	Termina hilo gestion de hilos
+05/11/2025 15:27:16	Validacion de version
+05/11/2025 15:27:16	No hay versiones nuevas
+05/11/2025 15:27:35	Inicinado actualizacion de conteo
+05/11/2025 15:27:35	Obteniendo informacion de conteo de: 2025-11-05
